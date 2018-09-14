@@ -1,7 +1,7 @@
 test
 
-Reading a timeseries
---------------------
+Reading a timeseries for a point
+--------------------------------
 
 .. code-block:: python
 
