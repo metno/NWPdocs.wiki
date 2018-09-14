@@ -6,13 +6,20 @@ Finding nearest neighbour
 .. code-block:: python
 
    import netCDF4
+   import pyproj
 
    filename = "http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
    file.netCDF4.Dataset(filename, "r")
-   x = file.variables["x"]
-   y = file.variables["y"]
+   lat = 60
+   lon = 10
+   proj = pyproj.Proj(file.variables["projection_lambert"].proj4)
 
+   x = file.variables["x"][:]
+   y = file.variables["y"][:]
 
+   X, Y = proj(lon, lat)
+   Ix = np.argmin(np.abs(x - X))
+   Iy = np.argmin(np.abs(y - Y))
 
 Reading a timeseries for a point
 --------------------------------
