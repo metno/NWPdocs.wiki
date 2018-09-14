@@ -2,3 +2,6 @@ OpenDap vs https download
 Links to Netcdf and OpenDap
 
 How do you get an OpenDap URL for a dataset?
+
+Attributes that affect the data:
+"scale factor" and "offset", "_FillValue" and "missing_value"
