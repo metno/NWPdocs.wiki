@@ -1,5 +1,3 @@
-Programming examples
---------------------
 
 .. code-block:: python
 
