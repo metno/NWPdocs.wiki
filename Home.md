@@ -6,3 +6,5 @@ MET AROME Arctic covers Svalbard...
 "MET post-processed products" contains post-processed data from MEPS.
 
 Archive vs latest
+
+Raw model vs post-processed data. Currently post-processed in MEPS folder, but in future, everything in MET post-processed products
