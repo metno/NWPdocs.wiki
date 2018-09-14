@@ -8,7 +8,8 @@ Programming examples
 
    import netCDF4
 
-   file.netCDF4.Dataset("http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc", "r")
+   filename = "http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
+   file.netCDF4.Dataset(filename, "r")
    file.variables["air_temperature_2m"]
 
 .. code-block:: R
