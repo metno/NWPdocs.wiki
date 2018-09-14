@@ -42,10 +42,6 @@ Reading a timeseries for a point
 
 .. code-block:: python
 
-   import netCDF4
-
-   filename = "http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
-   file = netCDF4.Dataset(filename, "r")
    times = file.variables["time"][:]
    temperatures = file.variables["air_temperature_2m"][:, Iy, Ix]
 
