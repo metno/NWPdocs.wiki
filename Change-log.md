@@ -1,1 +1,1 @@
-For notifications please subscribe on status.met.no
+For notifications please subscribe on https://status.met.no
