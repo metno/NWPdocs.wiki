@@ -20,7 +20,7 @@ Here are the variables that are available in the dataset. The starting point is 
 | y_wind_10m | **Test product**. 10 minute average y-component (relative to the lambert projection) of wind at 10m.Downscaling using an elevation gradient method |
 | relative_humidity_2m | Instantaneous relative humidity at 2 m. Nearest neighbour. |
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. Nearest neighbour. |
-| integral_of_surface_downwelling_... | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
+| integral_of_surface_down... | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
 | cloud_area_fraction | Fraction of sky covered by cloud. Nearest neighbour. |
 
 Archive
