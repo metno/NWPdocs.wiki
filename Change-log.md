@@ -16,8 +16,8 @@ MEPS cy 41
 
 Nov 8, 2016
 -----------
-MEPS introduces
+MEPS introduced
 
-xxx x, 2015
+Nov 15, 2015
 -----------
 AROME Arctic introducted
