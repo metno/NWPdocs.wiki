@@ -1,0 +1,1 @@
+For notifications please subscribe on status.met.no
