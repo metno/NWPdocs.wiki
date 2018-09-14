@@ -14,10 +14,12 @@ Finding nearest neighbour
    lon = 10
    proj = pyproj.Proj(file.variables["projection_lambert"].proj4)
 
+   # Compute projected coordinates of lat/lon point
+   X, Y = proj(lon, lat)
+
+   # Find nearest neighbour
    x = file.variables["x"][:]
    y = file.variables["y"][:]
-
-   X, Y = proj(lon, lat)
    Ix = np.argmin(np.abs(x - X))
    Iy = np.argmin(np.abs(y - Y))
 
