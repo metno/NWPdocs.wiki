@@ -1,6 +1,8 @@
 OpenDap vs https download
 Links to Netcdf and OpenDap
 
+[[NetCDF/CF|http://cfconventions.org/]]
+
 How do you get an OpenDap URL for a dataset?
 
 Attributes that affect the data:
