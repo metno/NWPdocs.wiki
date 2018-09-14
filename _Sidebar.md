@@ -1,5 +1,5 @@
 * [[Overview|https://github.com/metno/NWPdocs/wiki]]
-* [[MEPS/AROME Arctic]]
+* MEPS/AROME Arctic
   - [[Files]]
   - [[Parameters]]
 * [[Post-processing]]
