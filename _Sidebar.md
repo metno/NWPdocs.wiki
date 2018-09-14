@@ -4,7 +4,7 @@
   - [[Parameters]]
 * [[Post-processing]]
 * [[Data access]]
-* [[Tools]]
+  - [[Tools]]
 * [[FAQ]]
   - [[To be filled out]]
   - [[Rotating x/y winds]]
