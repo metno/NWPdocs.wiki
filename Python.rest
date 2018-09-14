@@ -1,4 +1,7 @@
 
+Reading a timeseries
+--------------------
+
 .. code-block:: python
 
    import netCDF4
