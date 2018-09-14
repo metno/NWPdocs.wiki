@@ -8,8 +8,14 @@ Programming examples
 
    import netCDF4
 
-   file. netCDF4.Dataset("test.nc", "r")
+   file.netCDF4.Dataset("test.nc", "r")
    file.variables["air_temperature_2m"]
 
+.. code-block:: R
+
+   require("netCDF4")
+
+   file.netCDF4.Dataset("test.nc", "r")
+   file.variables["air_temperature_2m"]
 
 Link to example scripts
