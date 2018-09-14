@@ -9,7 +9,7 @@ Finding nearest neighbour
    import pyproj
 
    filename = "http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
-   file.netCDF4.Dataset(filename, "r")
+   file = netCDF4.Dataset(filename, "r")
    lat = 60
    lon = 10
    proj = pyproj.Proj(file.variables["projection_lambert"].proj4)
@@ -29,6 +29,6 @@ Reading a timeseries for a point
    import netCDF4
 
    filename = "http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
-   file.netCDF4.Dataset(filename, "r")
+   file = netCDF4.Dataset(filename, "r")
    file.variables["air_temperature_2m"]
 
