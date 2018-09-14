@@ -3,4 +3,5 @@ air_temperature_pl: pressure levels. The levels are defined in the variable ``pr
 
 precipitation_amount_min: Neighbourhood minimum
 
-
+"Forecast reference time", "time"
+"x", "y", "latitude", "longitude", "projection"
