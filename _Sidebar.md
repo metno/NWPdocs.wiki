@@ -2,7 +2,7 @@
 * MEPS/AROME Arctic
   - [[Files]]
   - [[Parameters]]
-* [[Post-processing]]
+* [[Post-processed products]]
 * [[Data access]]
   - [[Python]]
   - [[R]]
