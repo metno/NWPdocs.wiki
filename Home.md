@@ -8,9 +8,3 @@ MET AROME Arctic covers Svalbard...
 Archive vs latest
 
 Raw model vs post-processed data. Currently post-processed in MEPS folder, but in future, everything in MET post-processed products
-
-Standard variables
-------------------
-
-"Forecast reference time", "time"
-"x", "y", "latitude", "longitude", "projection"
