@@ -2,3 +2,5 @@ OpenDap vs https download
 Links to Netcdf and OpenDap
 
 How do you get an OpenDap URL for a dataset?
+
+[[https://github.com/WFRT/verif/wiki/images/map.jpg]]
