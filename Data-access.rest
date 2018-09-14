@@ -1,5 +1,3 @@
 OpenDap vs https download
 Links to Netcdf and OpenDap
 
-
-Link to example scripts
