@@ -7,7 +7,7 @@ Files can either be downloaded or accessed using OPeNDAP. OPeNDAP allows you to 
 Using OPeNDAP
 -------------
 
-To read the file using OPeNDAP, click the desired dataset and then the OPeNDAP link. At the top is a "Data URL" that acts as a path to the dataset.
+To read the file using OPeNDAP, click the desired dataset and then the OPeNDAP link. At the top is a "Data URL" that acts as a path to the dataset. This path can be used when reading a file in [[python|Python]] or R.
 [[images/img2.png]]
 
 
