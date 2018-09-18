@@ -43,5 +43,5 @@ Reading a timeseries for a point
 .. code-block:: python
 
    times = file.variables["time"][:]
-   temperatures = file.variables["air_temperature_2m"][:, Iy, Ix]
+   temperatures = file.variables["air_temperature_2m"][:, :, Iy, Ix]
 
