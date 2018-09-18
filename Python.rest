@@ -1,4 +1,4 @@
-Here are examples in Python:
+Here are examples in Python, which reads data using OPeNDAP.
 
 Retrieving a 2D slice
 ---------------------
