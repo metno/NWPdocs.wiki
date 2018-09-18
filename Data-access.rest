@@ -2,7 +2,13 @@ All files are stored in [[NetCDF|https://www.unidata.ucar.edu/software/netcdf/]]
 
 Files can either be downloaded or accessed using OPeNDAP. OPeNDAP allows you to access part of a file without having to download the entire file.
 
+Using OPeNDAP
+-------------
+
+[[images/img1.png]]
 How do you get an OpenDap URL for a dataset?
+
+[[images/img2.png]]
 
 Attributes that affect the data:
 "scale factor" and "offset", "_FillValue" and "missing_value"
