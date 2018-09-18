@@ -1,7 +1,6 @@
-OpenDap vs https download
-Links to Netcdf and OpenDap
+All files are stored in [[NetCDF|https://www.unidata.ucar.edu/software/netcdf/]] format and files follow the [[NetCDF/CF conventions|http://cfconventions.org/]].
 
-[[NetCDF/CF|http://cfconventions.org/]]
+Files can either be downloaded or accessed using OPeNDAP. OPeNDAP allows you to access part of a file without having to download the entire file.
 
 How do you get an OpenDap URL for a dataset?
 
