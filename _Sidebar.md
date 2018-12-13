@@ -9,6 +9,6 @@
   - [[Tools]]
 * [[FAQ]]
   - [[To be filled out]]
-  - [[Rotating x/y winds]]
+  - [[From x y wind to wind direction]]
   - [[Calculating model-level height]]
 * [[Change log]]
