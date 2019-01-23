@@ -1,8 +1,17 @@
+This page contains a list of commonly used tools for viewing and manipulating NetCDF files
+
 Ncdump
+------
 
 NCO
+---
 
 Ncview
+------
+
+Used to view NetCDF files graphically
 
 Fimex
 -----
+
+[[Fimex|https://wiki.met.no/fimex/start]] is a the File Interpolation, Manipulation and EXtraction library for gridded geospatial data.
