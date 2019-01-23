@@ -11,7 +11,7 @@ NCO
 Ncview
 ------
 
-[[Ncview|http://meteora.ucsd.edu/~pierce/ncview_home_page.html] is used to view NetCDF files graphically.
+[[Ncview|http://meteora.ucsd.edu/~pierce/ncview_home_page.html]] is used to view NetCDF files graphically.
 
 Fimex
 -----
