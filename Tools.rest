@@ -15,3 +15,8 @@ Fimex
 -----
 
 [[Fimex|https://wiki.met.no/fimex/start]] is a the File Interpolation, Manipulation and EXtraction library for gridded geospatial data.
+
+Gridpp
+------
+
+[[Gridpp|https://github.com/metno/gridpp/]] is the gridded post-processor. It includes methods for downscaling grids and bias-correcting fields.
