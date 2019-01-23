@@ -1,3 +1,5 @@
+This wiki describes the numerical weather prediction (NWP) products available from MET Norway.
+
 Explain what to find in each dataset ("Which dataset is right for me?")
 
 Add image that shows the two domains (arctic and metcoop)
