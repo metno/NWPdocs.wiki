@@ -3,6 +3,7 @@
   - [[Files]]
   - [[Parameters]]
 * [[Post-processed products]]
+  - [[MET Nordic analysis]]
 * [[Data access]]
   - [[Python]]
   - [[R]]
