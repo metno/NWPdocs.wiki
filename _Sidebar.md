@@ -31,7 +31,6 @@
   - [[R]]
   - [[Tools]]
 * [[FAQ]]
-  - [[To be filled out]]
   - [[What is an ensemble]]
   - [[From x y wind to wind direction]]
   - [[Calculating model-level height]]
