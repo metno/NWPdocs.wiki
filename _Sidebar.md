@@ -21,8 +21,8 @@
     - [Model fields](https://github.com/metno/NWPdocs/wiki/METnof_mod)
     - [Observations](https://github.com/metno/NWPdocs/wiki/METnof_obs)
     - [Guidelines](https://github.com/metno/NWPdocs/wiki/METnof_guide)
-    - [Known issues](https://github.com/metno/NWPdocs/wiki/METnof_issues)
-    - [Resolved issues](https://github.com/metno/NWPdocs/wiki/METnof_issueres)
+    - [[Known issues]]
+    - [[Resolved issues]]
     - [How to cite](https://github.com/metno/NWPdocs/wiki/METnof_cite)
     - [[References]]
 * [[Data access]]
