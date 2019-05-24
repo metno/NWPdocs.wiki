@@ -1,18 +1,16 @@
 ## MET Norway NWP wiki
 This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to use them.
 
-If you want to go straight to the data, they are available on this [thredds server](http://thredds.met.no/thredds/metno.html). For guidance on protocols, data acces etc, see [here](https://github.com/metno/NWPdocs/wiki/Data-access).
+The forecast data are available as NetCDF files on this [thredds server](http://thredds.met.no/thredds/metno.html). For guidance on protocols, data acces etc, see [here](https://github.com/metno/NWPdocs/wiki/Data-access).
 
-### About the models
+The main weather forecast models at MET Norway are MetCoOp Ensemble Prediction System (MEPS) and AROME-Arctic. More details are available [here](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic)
 
+The post processed products which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
 
 
 Explain what to find in each dataset ("Which dataset is right for me?")
 
 Add image that shows the two domains (arctic and metcoop)
-MET AROME Arctic covers Svalbard...
-
-"MET post-processed products" contains post-processed data from MEPS.
 
 Archive vs latest
 
