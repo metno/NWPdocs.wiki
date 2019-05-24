@@ -1,5 +1,6 @@
 Currently, we are aware of these issues with MET Nordic analysis:
 * _Rerun version 1_ there are missing files here and there. Total number of expected files is 46704. Available files are 44077 (94.4% of total expected). Missing files are 2627 (5.6% of the total expected). See Table 1 for a detailed month-by-month overview.
+   * Status: most of the missing files are due to missing observations. We are working on filling in the gaps.
 
 
 
