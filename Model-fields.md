@@ -1,10 +1,13 @@
 Most Recent data and Operational archive
 ----------------------------------------
+With reference to [Data organization](https://github.com/metno/NWPdocs/wiki/Data-organization-and-access), this section refers to _Latest_ and _Archive/Operational_ .
 
 The model fields used in the post-processing are derived from MEPS model output.
 
 Rerun version 1.0
 -----------------
+
+With reference to [Data organization](https://github.com/metno/NWPdocs/wiki/Data-organization-and-access), this section refers to _Rerun_version_1_ .
 
 The model fields used in the post-processing are derived from different NWP model systems, depending on the time period.
 
