@@ -1,8 +1,10 @@
-Currently, we are aware of these issues with MET Nordic analysis:
-* _Rerun version 1_ there are missing files here and there. Total number of expected files is 46704. Available files are 44077 (94.4% of total expected). Missing files are 2627 (5.6% of the total expected). See Table 1 for a detailed month-by-month overview.
+Currently, we are aware of these issues with MET Nordic:
+* __Analysis__ _Rerun version 1_ there are missing files here and there. Total number of expected files is 46704. Available files are 44077 (94.4% of total expected). Missing files are 2627 (5.6% of the total expected). See Table 1 for a detailed month-by-month overview.
    * Status: most of the missing files are due to missing observations. We are working on filling in the gaps.
-* _Rerun version 1_ Temperature. January and February 2014/15/16/17 shows weird values on the mountains in southern Norway.
+* __Analysis__ _Rerun version 1_ Temperature. January and February 2014/15/16/17 shows weird values on the mountains in southern Norway.
    * Status: input files with the in-situ observations shows a lot of zero values. We are re-running the post-processing chain with the correct input files.
+* __Analysis__ / __Forecast__ wind_speed and wind_direction will be provided (so they don't have to be derived from x_wind and y_wind)
+* __Forecasts__ and _Rerun version 1_ One re-forecast per day will be provided 
 
 
 Additional material
