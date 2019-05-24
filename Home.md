@@ -9,5 +9,4 @@ Archive strategy for MEPS / AROME-Arctic data are described [here](https://githu
 
 The post processed products which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
 
-Answers to common questions are given 
 
