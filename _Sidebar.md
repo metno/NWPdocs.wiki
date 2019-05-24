@@ -15,7 +15,7 @@
     - [[How to cite]]
     - [[References]]
   - MET Nordic forecast
-    - [[Introduction]]
+    - [Introduction](https://github.com/metno/NWPdocs/wiki/Intro_METnof)
     - [[Data organization and access]]
     - [[Parameter listing]]
     - [[Model fields]]
