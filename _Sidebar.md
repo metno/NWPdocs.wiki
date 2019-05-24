@@ -2,6 +2,7 @@
 * [[MEPS/AROME Arctic]]
   - [[Files]]
   - [[Parameters]]
+  - [[Archive strategy]]
 * [[Post-processed products]]
   - MET Nordic analysis
     - [[Introduction]]
