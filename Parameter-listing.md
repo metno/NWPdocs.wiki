@@ -1,4 +1,7 @@
-Table 1. All MET Nordic parameters are surface parameters. _obs_ (observation) indicates that the post-processing includes the use of observations. _inst_ (instantaneous) indicates parameters that are valid at the specified time. _acc_ (accumulations) indicates accumulations since the previous post processing, so for precipitation accumulation is over the hour ending at the specified time.
+Table 1. All MET Nordic parameters are surface parameters.
+* _obs_ (observation) indicates that the post-processing includes the use of observations. 
+* _inst_ (instantaneous) indicates parameters that are valid at the specified time.
+* _acc_ (accumulations) indicates accumulations since the previous post processing, so for precipitation accumulation is over the hour ending at the specified time.
 
 | count |        name         |   units |    variable name     | obs | inst | acc |
 |-------|:-------------------:|:-------:|:--------------------:|:---:|:---:|:---:|
