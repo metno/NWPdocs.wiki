@@ -1,0 +1,13 @@
+The data are archived on MET Norway's lustre file system. 
+The data are available for public download through MET Norway's THREDDS (Thematic Real-time Environmental Distributed Data Services).
+To download a file, just click on it.
+
+The file system where MET Nordic analyses are stored is organized as:
+
+* [MET post-processed products](http://thredds.met.no/thredds/metno.html)
+   * [Latest](hhttp://thredds.met.no/thredds/catalog/metpplatest/catalog.html) real-time updates and most recent data (latest 4 days). Directory structure:
+      * met_analysis_1_0km_nordic_<_timestamp_>.nc
+   * [Archive](http://thredds.met.no/thredds/metno.html)
+     * [Operational](http://thredds.met.no/thredds/catalog/metpparchive/catalog.html)
+        * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
+     * [Rerun_version_1](http://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html)
