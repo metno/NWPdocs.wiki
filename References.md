@@ -1,3 +1,4 @@
+We acknowledge the ERA5 data documentation [page](thehttps://confluence.ecmwf.int/display/CKB/ERA5+data+documentation#ERA5datadocumentation-Guidelines) for providing a useful model for our wiki.
 
 MEPS reference:
 * Frogner, I‐L, Singleton, AT, Køltzow, MØ, Andrae, U. _Convection‐permitting ensembles: Challenges related to their design and use._ Q J R Meteorol Soc. 2019; 1– 17. [https://doi.org/10.1002/qj.3525](https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.3525)
