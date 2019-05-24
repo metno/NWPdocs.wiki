@@ -5,13 +5,9 @@ The forecast data are available as NetCDF files on this [thredds server](http://
 
 The main weather forecast models at MET Norway are MetCoOp Ensemble Prediction System (MEPS) and AROME-Arctic. More details are available [here](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic)
 
+Archive strategy for MEPS / AROME-Arctic data are described [here](https://github.com/metno/NWPdocs/wiki/What-is-an-ensemble). 
+
 The post processed products which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
 
+Answers to common questions are given 
 
-Explain what to find in each dataset ("Which dataset is right for me?")
-
-Add image that shows the two domains (arctic and metcoop)
-
-Archive vs latest
-
-Raw model vs post-processed data. Currently post-processed in MEPS folder, but in future, everything in MET post-processed products
