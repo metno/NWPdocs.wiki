@@ -21,6 +21,7 @@ Finding nearest neighbour
 
    import netCDF4
    import pyproj
+   import numpy as np
 
    filename = "http://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
    file = netCDF4.Dataset(filename, "r")
