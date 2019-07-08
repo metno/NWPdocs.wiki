@@ -1,5 +1,6 @@
 In the files you might find wind vectors such as x_wind_10m, y_wind_10m, but you need wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
+```python
     from netCDF4 import Dataset as NetCDFFile
     import math
     #******************************************************************************
@@ -92,3 +93,4 @@ In the files you might find wind vectors such as x_wind_10m, y_wind_10m, but you
     alph=rg.createVariable("alpha","f4",("y","x"))
     alph[:]=alpha
     rg.close()
+```
