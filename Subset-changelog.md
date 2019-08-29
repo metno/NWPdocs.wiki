@@ -1,82 +1,4 @@
-# 2018
-
-## 2018-03-21: 06Z
-
-- **Variable Added**: DSNOW_T_ISBA(time, ensemble_member, y, x)
-
-      DSNOW_T_ISBA:units = "m"
-      DSNOW_T_ISBA:long_name = "Snow_depth"
-      DSNOW_T_ISBA:\_FillValue = -32767s
-      DSNOW_T_ISBA:grid_mapping = "projection_lambert"
-      DSNOW_T_ISBA:coordinates = "longitude latitude"
-      DSNOW_T_ISBA:scale_factor = 0.001
-
-- **Variable Renamed**: RSN_VEG1 is replaced by X001RSN_VEG1
-- **Variable Renamed**: WSN_VEG1 is replaced by X001WSN_VEG1
-
-# 2017
-
-## 2017-09-07: 00Z
-
-#### Dimension Extended: x = 739 is extended to x = 889
-
-- **Variable Added**: integral_of_surface_downward_latent_heat_flux_wrt_time(time, height0, ensemble_member, y, x)
-
-      integral_of_surface_downward_latent_heat_flux_wrt_time:\_FillValue = 9.96921e+36f
-      integral_of_surface_downward_latent_heat_flux_wrt_time:long_name = "Accumulated surface latent heat flux"
-      integral_of_surface_downward_latent_heat_flux_wrt_time:standard_name = "integral_of_surface_downward_latent_heat_flux_wrt_time"
-      integral_of_surface_downward_latent_heat_flux_wrt_time:units = "W s/m^2"
-      integral_of_surface_downward_latent_heat_flux_wrt_time:grid_mapping = "projection_lambert"
-      integral_of_surface_downward_latent_heat_flux_wrt_time:coordinates = "longitude latitude"
-
-## 2017-06-21: 06Z
-
-#### Dimension Extended: Length of forecast time increased from 49 to 55 for members 2-9
-
-## 2017-06-14: 06Z
-
-#### Dimension Added: hybrid2 = 5
-
-- **Variable Added**: hybrid2(hybrid2)
-
-      hybrid2:standard_name = "atmosphere_hybrid_sigma_pressure_coordinate"
-      hybrid2:formula = "p(n,k,j,i) = ap(k) + b(k)\*ps(n,j,i)"
-      hybrid2:formula_terms = "ap: ap2 b: b2 ps: surface_air_pressure p0: p02"
-      hybrid2:long_name = "atmosphere_hybrid_sigma_pressure_coordinate"
-      hybrid2:positive = "down"
-- **Variable Added**: ap2(hybrid2)
-
-      ap2:units = "Pa"
-
-- **Variable Added**: b2(hybrid2)
-
-      b2:units = "1"
-
-- **Variable Added**: p02()
-
-      p02:units = "Pa"
-
-- **Variable Added**: geopotential_ml(time,hybrid2,ensemble_member,y,x)
-
-      geopotential_ml:\_FillValue = -2147483647
-      geopotential_ml:long_name = "Geopotential model levels"
-      geopotential_ml:standard_name = "geopotential"
-      geopotential_ml:units = "m^2/s^2"
-      geopotential_ml:grid_mapping = "projection_lambert"
-      geopotential_ml:coordinates = "longitude latitude"
-      geopotential_ml:scale_factor = 0.001
-
 # 2016
-
-## 2016-12-15
-
-- **Attribute Added**: ensemble_member:\_CoordinateAxisType = "Ensemble"
-
-## 2016-12-01
-- **Attribute Removed**: atmosphere_as_single_layer:units = "m"
-- **Attribute Added**: atmosphere_as_single_layer:positive = "up"
-
-
 ## 2016-11-10: 12Z
 
 - **Variable Removed**: snow_density_nature(time, height0, ensemble_member, y, x)
@@ -231,3 +153,80 @@
 
   - Variable added to replace the removed sea_surface_temperature
   - Changed datatype from _float_ to _short_
+
+## 2016-12-01
+- **Attribute Removed**: atmosphere_as_single_layer:units = "m"
+- **Attribute Added**: atmosphere_as_single_layer:positive = "up"
+
+## 2016-12-15
+
+- **Attribute Added**: ensemble_member:\_CoordinateAxisType = "Ensemble"
+
+# 2017
+
+## 2017-06-14: 06Z
+
+#### Dimension Added: hybrid2 = 5
+
+- **Variable Added**: hybrid2(hybrid2)
+
+      hybrid2:standard_name = "atmosphere_hybrid_sigma_pressure_coordinate"
+      hybrid2:formula = "p(n,k,j,i) = ap(k) + b(k)\*ps(n,j,i)"
+      hybrid2:formula_terms = "ap: ap2 b: b2 ps: surface_air_pressure p0: p02"
+      hybrid2:long_name = "atmosphere_hybrid_sigma_pressure_coordinate"
+      hybrid2:positive = "down"
+- **Variable Added**: ap2(hybrid2)
+
+      ap2:units = "Pa"
+
+- **Variable Added**: b2(hybrid2)
+
+      b2:units = "1"
+
+- **Variable Added**: p02()
+
+      p02:units = "Pa"
+
+- **Variable Added**: geopotential_ml(time,hybrid2,ensemble_member,y,x)
+
+      geopotential_ml:\_FillValue = -2147483647
+      geopotential_ml:long_name = "Geopotential model levels"
+      geopotential_ml:standard_name = "geopotential"
+      geopotential_ml:units = "m^2/s^2"
+      geopotential_ml:grid_mapping = "projection_lambert"
+      geopotential_ml:coordinates = "longitude latitude"
+      geopotential_ml:scale_factor = 0.001
+
+## 2017-06-21: 06Z
+
+#### Dimension Extended: Length of forecast time increased from 49 to 55 for members 2-9
+
+## 2017-09-07: 00Z
+
+#### Dimension Extended: x = 739 is extended to x = 889
+
+- **Variable Added**: integral_of_surface_downward_latent_heat_flux_wrt_time(time, height0, ensemble_member, y, x)
+
+      integral_of_surface_downward_latent_heat_flux_wrt_time:\_FillValue = 9.96921e+36f
+      integral_of_surface_downward_latent_heat_flux_wrt_time:long_name = "Accumulated surface latent heat flux"
+      integral_of_surface_downward_latent_heat_flux_wrt_time:standard_name = "integral_of_surface_downward_latent_heat_flux_wrt_time"
+      integral_of_surface_downward_latent_heat_flux_wrt_time:units = "W s/m^2"
+      integral_of_surface_downward_latent_heat_flux_wrt_time:grid_mapping = "projection_lambert"
+      integral_of_surface_downward_latent_heat_flux_wrt_time:coordinates = "longitude latitude"
+
+
+# 2018
+
+## 2018-03-21: 06Z
+
+- **Variable Added**: DSNOW_T_ISBA(time, ensemble_member, y, x)
+
+      DSNOW_T_ISBA:units = "m"
+      DSNOW_T_ISBA:long_name = "Snow_depth"
+      DSNOW_T_ISBA:\_FillValue = -32767s
+      DSNOW_T_ISBA:grid_mapping = "projection_lambert"
+      DSNOW_T_ISBA:coordinates = "longitude latitude"
+      DSNOW_T_ISBA:scale_factor = 0.001
+
+- **Variable Renamed**: RSN_VEG1 is replaced by X001RSN_VEG1
+- **Variable Renamed**: WSN_VEG1 is replaced by X001WSN_VEG1
