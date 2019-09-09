@@ -3,6 +3,8 @@
   - [[Files]]
   - [[Parameters]]
   - [[Archive strategy]]
+  - [[Known issues]]
+  - [[Changelog]]
 * [[Post-processed products]]
   - MET Nordic analysis
     - [[Introduction]]
