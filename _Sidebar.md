@@ -6,7 +6,7 @@
   - [[Known issues|MEPS-issues]]
   - [[Changelog|MEPS-changelog]]
 * [[Post-processed products]]
-  - [[Files|PP-files]]
+  - [[Files|Post-processed-files]]
   - [[MET Nordic analysis]]
     - [[Parameter listing]]
     - [[Model fields]]
