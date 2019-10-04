@@ -1,0 +1,1 @@
+Lussana, C. , Seierstad, I. A., Nipen, T. N. and Cantarello, L. (2019), Spatial interpolation of two‐meter temperature over Norway based on the combination of numerical weather prediction ensembles and in‐situ observations. Q J R Meteorol Soc. Accepted Author Manuscript. doi:10.1002/qj.3646
