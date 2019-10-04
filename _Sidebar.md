@@ -16,6 +16,7 @@
     - [[Known issues|Known-issues-MET-Nordic-analysis]]
     - [[How to cite]]
   - [[MET Nordic forecast]]
+    - [[Methods|Methods-MET-Nordic-forecast]]
     - [[Known issues|Known-issues-MET-Nordic-forecast]]
 * [[Data access]]
   - [[Python]]
