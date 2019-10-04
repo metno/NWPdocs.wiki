@@ -16,7 +16,6 @@
     - [[Known issues|Known-issues-MET-Nordic-analysis]]
     - [[How to cite]]
   - [[MET Nordic forecast]]
-    - [Data organization and access](https://github.com/metno/NWPdocs/wiki/METnof_data)
     - [[Parameter listing]]
     - [Model fields](https://github.com/metno/NWPdocs/wiki/METnof_mod)
     - [Observations](https://github.com/metno/NWPdocs/wiki/METnof_obs)
