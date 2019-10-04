@@ -7,7 +7,6 @@
   - [[Changelog|MEPS-changelog]]
 * [[Post-processed products]]
   - [[MET Nordic analysis]]
-    - [[Introduction]]
     - [[Data organization and access]]
     - [[Parameter listing]]
     - [[Model fields]]
@@ -18,7 +17,6 @@
     - [[How to cite]]
     - [[References]]
   - [[MET Nordic forecast]]
-    - [Introduction](https://github.com/metno/NWPdocs/wiki/METnof_intro)
     - [Data organization and access](https://github.com/metno/NWPdocs/wiki/METnof_data)
     - [[Parameter listing]]
     - [Model fields](https://github.com/metno/NWPdocs/wiki/METnof_mod)
