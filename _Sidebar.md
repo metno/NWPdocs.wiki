@@ -7,23 +7,21 @@
   - [[Changelog|MEPS-changelog]]
 * [[Post-processed products]]
   - [[Files|Post-processed-files]]
+  - [[References]]
   - [[MET Nordic analysis]]
     - [[Parameter listing]]
     - [[Model fields]]
     - [[Observations]]
     - [[Guidelines]]
-    - [[Known issues]]
+    - [[Known issues|Known-issues-MET-Nordic-analysis]]
     - [[How to cite]]
-    - [[References]]
   - [[MET Nordic forecast]]
     - [Data organization and access](https://github.com/metno/NWPdocs/wiki/METnof_data)
     - [[Parameter listing]]
     - [Model fields](https://github.com/metno/NWPdocs/wiki/METnof_mod)
     - [Observations](https://github.com/metno/NWPdocs/wiki/METnof_obs)
     - [Guidelines](https://github.com/metno/NWPdocs/wiki/METnof_guide)
-    - [[Known issues]]
-    - [How to cite](https://github.com/metno/NWPdocs/wiki/METnof_cite)
-    - [[References]]
+    - [[Known issues|Known-issues-MET-Nordic-forecast]]
 * [[Data access]]
   - [[Python]]
   - [[R]]
