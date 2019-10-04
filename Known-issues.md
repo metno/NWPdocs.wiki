@@ -26,3 +26,8 @@ Table 1. number of missing files per month
 |201903|  3|201803| 17|201703|   |201603|240|201503| 24|201403| 18|||
 |201902| 16|201802|  3|201702|   |201602|   |201502|   |201402| 18|||
 |201901| 28|201801| 37|201701|   |201601| 25|201501|   |201401| 12|||
+
+Resolved issues
+---------------
+
+* _Rerun version 1_ Mean surface downward solar radiation flux. Missing fields from 2013-09 to 2014-06.
