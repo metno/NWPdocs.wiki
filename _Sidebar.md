@@ -13,7 +13,6 @@
     - [[Observations]]
     - [[Guidelines]]
     - [[Known issues]]
-    - [[Resolved issues]]
     - [[How to cite]]
     - [[References]]
   - [[MET Nordic forecast]]
