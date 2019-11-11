@@ -1,3 +1,6 @@
+#Calculating model level height# 
+Some files in e.g. http://thredds.met.no/thredds/dodsC/aromearcticlatest/arome_arctic_full_2_5km_latest.nc.html have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but some times this parameter might not be available. In the following we explain how to calculate this yourselves from other information in the file.
+
 The model level coordinate is a hybrid that follows the ground near bottom, and gradually converts to pressure level coordinates higher in the atmosphere.
 The height of each model level depends on place and time (weather). The matter is made more complicated since the pressure is given on “half-levels” whereas T,u,v and q are on full levels.
 
