@@ -7,4 +7,4 @@ Z[k-1/2] = Z[k+1/2] +  (R x T[k] / g) x ln(p[k+1/2]/p[k-1/2])
 where k is level number, R=8.314 J/molK (gas constant), T is temperature in Kelvin (really virtual temperature, but T approximately) and p is pressure. The first Z from ground is of course 0.
 
 Finally, we do the approximation Z[k] = (Z[k-1/2] + Z[k+1/2])/2
-Illustration of the problem is here: 
+Illustration of the problem is here: ![hybridkoordinater](https://github.com/metno/NWPdocs/blob/master/vertikal.jpg)
