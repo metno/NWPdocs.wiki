@@ -7,22 +7,6 @@ MET Analysis Nordic is the analysis product, which contains the weather for a gi
 
 The temperature field is fully tested and is used operationally on yr.no. The precipitation and wind fields are currently in test production. The remaining fields are identical to the model output, except resampled at 1 km.
 
-Parameters
-----------
-Here are the variables that are available in the dataset. The starting point is the raw model output at 2.5 km resolution, which is then downscaled to 1km and then in some cases bias-corrected using observations.
-
-
-|NetCDF name                       | Description
-|--------------------------------- | ------------------------------------------------------------------------ |
-| air_temperature_2m               | Instantaneous temperature at 2 m. Downscaling from 2.5 km to 1 km using elevation gradient approach. Bias-correction using optimal interpolation observations from Netatmo, WMO-stations from MET and FMI, Bergensværet, Norwegian road authority, and other non-WMO stations in Norway. Forecast correction using a weighted average of recent temperature biases. |
-| precipitation_amount | **Test product**. Precipitation accumulated over the hour leading up to the timestamp. Nearest neighbour downscaling. Bias-correction using observations from Netatmo, WMO-stations from MET and FMI, non-WMO stations in Norway, and radar. No forecast correction.|
-| x_wind_10m | **Test product**. 10 minute average x-component (relative to the lambert projection) of wind at 10m. Downscaling using an elevation gradient method |
-| y_wind_10m | **Test product**. 10 minute average y-component (relative to the lambert projection) of wind at 10m.Downscaling using an elevation gradient method |
-| relative_humidity_2m | Instantaneous relative humidity at 2 m. Nearest neighbour. |
-| air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. Nearest neighbour. |
-| integral_of_surface_down... | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
-| cloud_area_fraction | Fraction of sky covered by cloud. Nearest neighbour. |
-
 Archive
 -------
 
