@@ -1,6 +1,8 @@
 We acknowledge the ERA5 data documentation [page](https://confluence.ecmwf.int/display/CKB/ERA5+data+documentation#ERA5datadocumentation-Guidelines) for providing a useful model for our wiki.
 
 MET Nordic:
+
+The temperature forecasts are described in:
 * Nipen, T.N., I.A. Seierstad, C. Lussana, J. Kristiansen, and Ø. Hov, 0: Adopting citizen observations in operational weather prediction. Bull. Amer. Meteor. Soc., 0, https://doi.org/10.1175/BAMS-D-18-0237.1
 * Lussana, C. , Seierstad, I. A., Nipen, T. N. and Cantarello, L. (2019), Spatial interpolation of two‐meter temperature over Norway based on the combination of numerical weather prediction ensembles and in‐situ observations. Q J R Meteorol Soc. Accepted Author Manuscript. doi:10.1002/qj.3646
 
