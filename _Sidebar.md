@@ -11,7 +11,6 @@
   - [[References]]
   - [[Model fields]]
   - [[MET Nordic analysis]]
-    - [[Observations]]
     - [[Guidelines]]
     - [[Known issues|Known-issues-MET-Nordic-analysis]]
   - [[MET Nordic forecast]]
