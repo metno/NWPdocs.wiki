@@ -14,7 +14,6 @@
     - [[Observations]]
     - [[Guidelines]]
     - [[Known issues|Known-issues-MET-Nordic-analysis]]
-    - [[How to cite|How-to-cite-MET-Nordic-analysis]]
   - [[MET Nordic forecast]]
     - [[Methods|Methods-MET-Nordic-forecast]]
     - [[Known issues|Known-issues-MET-Nordic-forecast]]
