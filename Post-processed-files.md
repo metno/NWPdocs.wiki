@@ -1,10 +1,6 @@
-The data are archived on MET Norway's lustre file system. 
+The data are archived on MET Norway's lustre file system and the archive is available for public download through MET Norway's THREDDS (Thematic Real-time Environmental Distributed Data Services). To download a file, just click on it. See also [Downloading subset of a NetCDF-file from thredds](https://drive.google.com/file/d/1Mmt_l88x74wXbui1lgCVEI56egtLcW01/view).
 
-The data are available for public download through MET Norway's THREDDS (Thematic Real-time Environmental Distributed Data Services).
-
-To download a file, just click on it. See also [Downloading subset of a NetCDF-file from thredds](https://drive.google.com/file/d/1Mmt_l88x74wXbui1lgCVEI56egtLcW01/view).
-
-The file system where MET Nordic analyses are stored is organized as follows:
+The file system where MET Nordic analyses are stored is organized as follows (forecast follows a similar logic, just replace ''analysis'' with ''forecast''):
 
 * [MET post-processed products](http://thredds.met.no/thredds/metno.html)
    * [Latest](http://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
@@ -17,6 +13,19 @@ The file system where MET Nordic analyses are stored is organized as follows:
         * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
 
 timestamp = <_year_><_month_><_day_>T<_hour_>Z (UTC or Zulu Time Zone)
+
+Model fields
+------------
+
+The model fields used in the post-processing are derived from different NWP model systems, depending on the time period.
+
+| time period | background model | File type |
+|:-----------:|:-----------------:|:---------:|
+| 2016.11.08 - 2019.04.30 | MEPS (ensemble, 10 members) | [ meps_extracted_2_5km_<_date_>T<_hour_>Z.nc](http://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
+| 2014.06.18 - 2016.11.07 | MET AROME MetCoOp (deterministic) | [AROME_MetCoOp_<_hour_>_fp.nc_<_date_>](http://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
+| 2014.01.01 - 2014.06.17 | MET AROME MetCoOp (deterministic) | [arome_metcoop2_5km_<_date_>_<_hour_>.nc](http://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
+| 2013.09.17 - 2013.12.31 | MET AROME Norway (deterministic) | [AROME_Norway25_<_hour_>.nc_<_date_>](http://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
+
 
 Spatial grid
 ------------
