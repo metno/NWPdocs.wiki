@@ -2,4 +2,4 @@ For open and past issues refer to this page [here](https://github.com/metno/NWPd
 
 To report an issue go [here](https://github.com/metno/NWPdocs/issues).
 
-There are no significant issues to report.
+Currently, there are no significant issues to report.
