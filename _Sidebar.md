@@ -10,7 +10,6 @@
   - [[Parameters|Parameters-MET-Nordic]]
   - [[References]]
   - [[Model fields]]
-  - [[MET Nordic analysis]]
   - [[MET Nordic forecast]]
     - [[Methods|Methods-MET-Nordic-forecast]]
     - [[Known issues|Known-issues-MET-Nordic-forecast]]
