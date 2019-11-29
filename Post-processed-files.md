@@ -1,6 +1,8 @@
-The data are archived on MET Norway's lustre file system and the archive is available for public download through MET Norway's THREDDS (Thematic Real-time Environmental Distributed Data Services). To download a file, just click on it. See also [Downloading subset of a NetCDF-file from thredds](https://drive.google.com/file/d/1Mmt_l88x74wXbui1lgCVEI56egtLcW01/view).
+The operational archive contains the analyses and forecasts that were produced operationally at the time. 
+The “Rerun version 1” folder will contain analyses for a 6 year period (Autumn 2013 to Winter 2018).
+To download a file, just click on it. See also [Downloading subset of a NetCDF-file from thredds](https://drive.google.com/file/d/1Mmt_l88x74wXbui1lgCVEI56egtLcW01/view).
 
-The file system where MET Nordic analyses are stored is organized as follows (forecast follows a similar logic, just replace ''analysis'' with ''forecast''):
+In detail, the file system where MET Nordic analyses are stored is organized as follows (forecast follows a similar logic, just replace ''analysis'' with ''forecast''):
 
 * [MET post-processed products](http://thredds.met.no/thredds/metno.html)
    * [Latest](http://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
