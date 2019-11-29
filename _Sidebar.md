@@ -9,7 +9,6 @@
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
   - [[References]]
-  - [[Model fields]]
   - [[MET Nordic forecast]]
     - [[Methods|Methods-MET-Nordic-forecast]]
     - [[Known issues|Known-issues-MET-Nordic-forecast]]
