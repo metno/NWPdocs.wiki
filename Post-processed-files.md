@@ -13,6 +13,7 @@ In detail, the file system where MET Nordic analyses are stored is organized as 
    * [Archive](http://thredds.met.no/thredds/metno.html) 
      * [Operational](http://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Real-time products are moved into this directory after 4 days
         * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
+        * <_year_>/ <_month_> / <_day_> / met_forecast_1_0km_nordic_<_timestamp_>.nc
      * [Rerun_version_1](http://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html) Periodical re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory)
         * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
 
