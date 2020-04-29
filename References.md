@@ -3,8 +3,8 @@ We acknowledge the ERA5 data documentation [page](https://confluence.ecmwf.int/d
 MET Nordic:
 
 The temperature forecasts are described in:
-* Nipen, T.N., I.A. Seierstad, C. Lussana, J. Kristiansen, and Ø. Hov, 0: Adopting citizen observations in operational weather prediction. Bull. Amer. Meteor. Soc., 0, https://doi.org/10.1175/BAMS-D-18-0237.1
-* Lussana, C. , Seierstad, I. A., Nipen, T. N. and Cantarello, L. (2019), Spatial interpolation of two‐meter temperature over Norway based on the combination of numerical weather prediction ensembles and in‐situ observations. Q J R Meteorol Soc. Accepted Author Manuscript. doi:10.1002/qj.3646
+* Nipen, T.N., I.A. Seierstad, C. Lussana, J. Kristiansen, and Ø. Hov, 2020: Adopting Citizen Observations in Operational Weather Prediction. Bull. Amer. Meteor. Soc., 101, E43–E57, https://doi.org/10.1175/BAMS-D-18-0237.1
+*  Lussana, C, Seierstad, IA, Nipen, TN, Cantarello, L. Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations. Q J R Meteorol Soc. 2019; 145: 3626– 3643. https://doi.org/10.1002/qj.3646
 
 
 MEPS reference:
