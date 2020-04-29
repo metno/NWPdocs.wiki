@@ -4,17 +4,17 @@ To download a file, just click on it. See also [Downloading subset of a NetCDF-f
 
 The files are organized as follows:
 
-* [MET post-processed products](http://thredds.met.no/thredds/metno.html)
-   * [Latest](http://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
+* [MET post-processed products](https://thredds.met.no/thredds/metno.html)
+   * [Latest](https://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
       * met_analysis_1_0km_nordic_latest.nc
       * met_analysis_1_0km_nordic_<_timestamp_>.nc
       * met_forecast_1_0km_nordic_latest.nc
       * met_forecast_1_0km_nordic_<_timestamp_>.nc
-   * [Archive](http://thredds.met.no/thredds/metno.html) 
-     * [Operational](http://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Real-time products are moved into this directory after 4 days
+   * [Archive](https://thredds.met.no/thredds/metno.html) 
+     * [Operational](https://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Real-time products are moved into this directory after 4 days
         * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
         * <_year_>/ <_month_> / <_day_> / met_forecast_1_0km_nordic_<_timestamp_>.nc
-     * [Rerun_version_1](http://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html) Periodical re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory). Analyses for every hour are stored, however only the 06Z run of the forecast is stored.
+     * [Rerun_version_1](https://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html) Periodical re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory). Analyses for every hour are stored, however only the 06Z run of the forecast is stored.
         * <_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc
         * <_year_>/ <_month_> / <_day_> / met_forecast_1_0km_nordic_<_timestamp_>.nc
 
