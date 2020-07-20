@@ -1,4 +1,4 @@
-This page contains a list of commonly used tools for viewing and manipulating NetCDF files
+This page contains a list of commonly used tools for viewing and manipulating NetCDF files.
 
 Ncdump
 ------
