@@ -1,15 +1,3 @@
-```python
-!jupyter nbconvert --to markdown Python.ipynb --output-dir NWPdocs.wiki 
-```
-
-    [NbConvertApp] Converting notebook Python.ipynb to markdown
-    [NbConvertApp] Support files will be in Python_files/
-    [NbConvertApp] Making directory NWPdocs.wiki/Python_files
-    [NbConvertApp] Making directory NWPdocs.wiki/Python_files
-    [NbConvertApp] Making directory NWPdocs.wiki/Python_files
-    [NbConvertApp] Writing 2912 bytes to NWPdocs.wiki/Python.md
-
-
 Here are examples in Python, which reads data using OPeNDAP
 # Using _lower_ level python modules directly
 ## Retrieving a 2D slice
@@ -31,13 +19,13 @@ print(file.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
 ```
 
     (62, 1, 30, 1069, 949)
-    [[289.38608 289.46323 289.51743 ... 287.76205 287.83383 287.88364]
-     [289.44955 289.50375 289.57162 ... 287.82993 287.8973  287.96518]
-     [289.45883 289.5311  289.5897  ... 287.91586 287.98764 288.04184]
+    [[289.16177 289.2067  289.22916 ... 287.5392  287.61978 287.69107]
+     [289.16617 289.18863 289.22476 ... 287.6017  287.6779  287.75406]
+     [289.13492 289.17984 289.2111  ... 287.65543 287.7228  287.76773]
      ...
-     [273.00034 273.02768 273.0638  ... 288.94272 289.30014 289.41293]
-     [272.91928 272.9686  273.0096  ... 288.35922 288.7435  288.91537]
-     [272.8602  272.89145 272.95053 ... 287.92905 288.24155 288.35434]]
+     [272.68716 272.7316  272.7814  ... 282.3478  282.57632 282.42838]
+     [272.63297 272.6691  272.7184  ... 281.91275 282.11002 282.01138]
+     [272.64664 272.64224 272.6735  ... 281.56754 281.68863 281.5226 ]]
 
 
 ## Finding nearest neighbour and reading timeseries for a lon,lat point
@@ -74,7 +62,7 @@ plt.plot(times,temperatures);
 ```
 
 
-![png](Python_files/Python_4_0.png)
+![png](Python_files/Python_3_0.png)
 
 
 # Using higher-level python module: xarray
@@ -98,7 +86,7 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 
 
 
-![png](Python_files/Python_6_1.png)
+![png](Python_files/Python_5_1.png)
 
 
 ## Finding nearest neighbour and reading timeseries for a lon,lat point
@@ -125,5 +113,5 @@ file.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensem
 ```
 
 
-![png](Python_files/Python_8_0.png)
+![png](Python_files/Python_7_0.png)
 
