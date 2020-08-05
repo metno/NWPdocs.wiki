@@ -2,7 +2,7 @@
 Some files in e.g. [AROME-Arctic full files](https://thredds.met.no/thredds/dodsC/aromearcticlatest/arome_arctic_full_2_5km_latest.nc.html) have parameters on model levels, such as _"air\_temperature\_ml"_. The height of the model level is usually derived from the parameter _"geopotential\_ml"_, but some times this parameter might not be available. In the following we explain how to calculate this yourselves from other information in the file.
 
 The model level coordinate is a hybrid that follows the ground near bottom, and gradually converts to pressure level coordinates higher in the atmosphere.
-The height of each model level depends on place and time (weather). Originally, the matter is made more complicated since the pressure is given on “half-levels” whereas $T$, $u$, $v$ and $q$ are on full levels; however, in the NetCDF output all parameters are given on full levels so we avoid this complication.
+The height of each model level depends on place and time (weather). Originally, the matter is made more complicated since the pressure is given on “half-levels” whereas <MATH>T</MATH>, $u$, $v$ and $q$ are on full levels; however, in the NetCDF output all parameters are given on full levels so we avoid this complication.
 
 
 
