@@ -8,7 +8,7 @@ The height of each model level depends on place and time (weather). Originally, 
 
 Pressure on the different model levels is given by
 
-$p = a_0 + b_0*p_s$
+<MATH>p = a_0 + b_0*p_s</MATH>
 
 where $a_0$ and $b_0$ are constants in the NetCDF-file, and $p_s$ is surface pressure. Then one must integrate from ground up, approximately assuming hydrostatic balance given by:
 
