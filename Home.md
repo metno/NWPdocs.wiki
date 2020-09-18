@@ -1,4 +1,10 @@
+# This wiki is under construction
+This wiki is being changed very often, any missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
+
+
 ## MET Norway NWP wiki
+
+
 This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to use them.
 
 The forecast data are available as NetCDF files on this [thredds server](https://thredds.met.no/thredds/metno.html). For guidance on protocols, data acces etc, see [here](https://github.com/metno/NWPdocs/wiki/Data-access).
