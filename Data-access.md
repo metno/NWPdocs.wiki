@@ -10,7 +10,7 @@ Note also, that all communication to the thredds-server at Met requires a HTTPS 
 
 When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html) directory, the following screen greets you:
 
-![image.png](../images/weather_forecast_folder.png)
+![image.png](images/weather_forecast_folder.png)
 
 
 For how to access the file itself see [Subsetting](#subsetting)
