@@ -38,7 +38,7 @@ Following are some examples of how to access the files from the thredds-server u
 
 
 ### Subsetting using NetCDF libraries
-See (Python) 
+See [Python](https://github.com/metno/NWPdocs/wiki/Python)
 
 ### Subsetting using Fimex
 
