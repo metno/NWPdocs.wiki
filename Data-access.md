@@ -50,7 +50,7 @@ Following are some examples of how to access the files from the thredds-server u
 
 
 ### Subsetting using NetCDF libraries
-See (Python) 
+See [Python](https://github.com/metno/NWPdocs/wiki/Python), guides will be added for R and (maybe) a lower level (C-type) language
 
 ### Subsetting using Fimex
 
