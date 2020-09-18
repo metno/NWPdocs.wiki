@@ -50,7 +50,7 @@ The title says it all: these are products that were produced as part of the dail
 
 
 ## Subsetting <a name="subsetting"></a>
-Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved
+Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. 
 
 
 ### Subsetting using OPeNDAP web access form
