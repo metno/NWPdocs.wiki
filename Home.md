@@ -3,6 +3,8 @@ This wiki is being changed very often, any missing information or unclear inform
 
 
 ## MET Norway NWP wiki
+For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
+
 This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to use them. Note, if you are interested in point forecasts, consider consulting our [locationforecast api](https://api.met.no/weatherapi/locationforecast/2.0/documentation).
 
 The forecast data are available as NetCDF files on this [thredds server](https://thredds.met.no/thredds/metno.html). For guidance on protocols, data acces etc, see [here](https://github.com/metno/NWPdocs/wiki/Data-access).
