@@ -5,7 +5,7 @@ Here are the variables that are available in the dataset. The starting point is 
 | air_temperature_2m               | Instantaneous temperature at 2 m. Downscaling from 2.5 km to 1 km using elevation gradient approach. Bias-correction using optimal interpolation observations from Netatmo, WMO-stations from MET and FMI, Bergensværet, Norwegian road authority, and other non-WMO stations in Norway. Forecast correction using a weighted average of recent temperature biases. |
 | precipitation_amount | Precipitation accumulated over the hour leading up to the timestamp. Nearest neighbour downscaling. Bias-correction using observations from Netatmo, WMO-stations from MET and FMI, non-WMO stations in Norway, and radar. No forecast correction.|
 | wind_speed_10m | 10 minute average speed of wind at 10m. Downscaling using an elevation gradient method |
-| wind_direction_10m | 10 minute average direction of wind at 10m. Downscaling using an elevation gradient method |
+| wind_direction_10m | 10 minute average direction of wind at 10m. Direction is where wind is from, and 0 indicates wind from North. Downscaling using an elevation gradient method |
 | relative_humidity_2m | Instantaneous relative humidity at 2 m. Nearest neighbour. |
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. Nearest neighbour. |
 | integral_of_surface_down... | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
