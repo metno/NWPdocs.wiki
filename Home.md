@@ -13,7 +13,7 @@ The main weather forecast models at MET Norway are MetCoOp Ensemble Prediction S
 
 A basic description of the contents and structure of the model files are given [here](https://github.com/metno/NWPdocs/wiki/Files)
 
-**Archive strategy** for MEPS / AROME-Arctic data are described [here](https://github.com/metno/NWPdocs/wiki/What-is-an-ensemble). 
+**Archive strategy** for MEPS / AROME-Arctic data are described [here](https://github.com/metno/NWPdocs/wiki/MEPS-archive). 
 
 **The post processed products** which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
 
