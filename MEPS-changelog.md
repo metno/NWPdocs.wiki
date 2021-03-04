@@ -1,3 +1,6 @@
+## 2021.03.23
+MEPS will upgrade to cy43 on March 23rd 2021. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are described <here>.  In case of extreme weather, the upgrade will be postponed.
+
 ## 2020.02.03 - Current
 
 Fra 4. februar 2020 endret MEPS kjøremønster. Dette medførte at filer ble endret, og det ble endring i hva som arkiveres og hvordan. <br><br>
