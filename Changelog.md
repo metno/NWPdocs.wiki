@@ -1,3 +1,9 @@
+## 2021.05.05 (AROME-Arctic)
+AROME-Arctic will upgrade to cy43 on 05. May 2021. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are in line with the documentation from MEPS which are described [here](https://github.com/metno/NWPdocs/blob/master/documents/MEPS_update_cy43.pdf). For AROME-Arctic, the changes in output files are as follows:
+* surfex: Several parameters added
+* extracted: The parameters atmosphere_convective_inhibition_old and specific_convective_available_potential_energy_old are removed, and atmosphere_convective_inhibition and specific_convective_available_potential_energy are added
+* full: atmosphere_convective_inhibition and specific_convective_available_potential_energy are removed from this file and moved to extracted
+
 ## 2021.03.23 (MEPS)
 MEPS will upgrade to cy43 on March 23rd 2021. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are described [here](https://github.com/metno/NWPdocs/blob/master/documents/MEPS_update_cy43.pdf).  In case of extreme weather, the upgrade will be postponed.
 
