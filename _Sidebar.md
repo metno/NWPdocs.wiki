@@ -4,7 +4,7 @@
   - [[Parameters|MEPS-parameters]]
   - [[Archive strategy|MEPS-archive]]
   - [[Known issues|MEPS-issues]]
-  - [[Changelog|MEPS-changelog]]
+  - [[Changelog|changelog]]
 * [[Post-processed products]]
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
