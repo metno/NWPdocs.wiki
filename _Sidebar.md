@@ -5,6 +5,7 @@
   - [[Archive strategy|MEPS-archive]]
   - [[Known issues|MEPS-issues]]
   - [[Changelog|changelog]]
+  - [[Differences between MEPS and AROME-Arctic|MEPS-AA-differences]]
 * [[Post-processed products]]
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
