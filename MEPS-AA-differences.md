@@ -8,4 +8,5 @@ The following list is explicit changes in AROME-Arctic which are NOT in MEPS:
 * SICE scheme 
 * xrimax = 0 in AA set to 0.4 in MEPS, Maximum allowed Richardson number in the surface layer
 * MODESEHS_OBS=0 in AA set to 1 in MEPS, Mode-S EHS
+* No MWHS2 in AA, FengYun-3C
 
