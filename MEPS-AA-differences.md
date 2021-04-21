@@ -6,6 +6,6 @@ The following list is explicit changes in AROME-Arctic which are NOT in MEPS:
 * Radar assimilation set to NO
 * STATNW = no (statistical cloud scheme) We have seen in 500m experiments that it provides a higher negative bias in low cloud cover in Svalbard.
 * SICE scheme 
-* xrimax = 0 Maximum allowed Richardson number in the surface layer
-* MODESEHS_OBS=1 # Mode-S EHS
+* xrimax = 0 in AA set to 0.4 in MEPS, Maximum allowed Richardson number in the surface layer
+* MODESEHS_OBS=0 in AA set to 0.4 in MEPS, Mode-S EHS
 
