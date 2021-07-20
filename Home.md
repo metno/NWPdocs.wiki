@@ -1,21 +1,19 @@
-# This wiki is under construction
-This wiki is being changed very often, any missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
+This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to access them. These are gridded data  in NetCDF file format provided through this [thredds server](https://thredds.met.no/thredds/metno.html). For guidance on protocols and data access, see [here](https://github.com/metno/NWPdocs/wiki/Data-access). If you are interested in a weather forecast for a single geographical point, check out our separate JSON API at [api.met.no](https://api.met.no/weatherapi/locationforecast/2.0/documentation). For messages on planned maintenance and incidents, consider subscribing to our status page at [status.met.no](https://status.met.no/).
 
+## Available products
+We provide forecast data for the Nordics from our [thredds server](https://thredds.met.no/thredds/metno.html). We deliver both the **latest** operational forecasts and an **archive** of past forecasts. The products are described in detailed in the links in the side menu.
 
-## MET Norway NWP wiki
-For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
+We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. We store a weqlth og informationfrom the model, including ground field, surface fields, and fields throughout the atmosphere.  
 
-This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to use them. Note, if you are interested in point forecasts, consider consulting our [locationforecast api](https://api.met.no/weatherapi/locationforecast/2.0/documentation).
+The second modelling system run by MET Norway is **AROME-Arctic**, which covers Svalbard and surrounding areas (the blue box in the map below). AROME-Arctic provides 1 single deterministic run for 66 h leadtime and 2.5 km grid spacing.
 
-The forecast data are available as NetCDF files on this [thredds server](https://thredds.met.no/thredds/metno.html). For guidance on protocols, data acces etc, see [here](https://github.com/metno/NWPdocs/wiki/Data-access).
+Finally, we provide **post processed products**, which includes a limited number of surface variables taken from MEPS but that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. The post-processed products covers the red box below. This product is produced on a grid with 1 km grid spacing.
 
-The main weather forecast models at MET Norway are MetCoOp Ensemble Prediction System (**MEPS**) and **AROME-Arctic**. More details about the models are available [here](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic)
+<a href="images/domainsshort.png"><img src="images/domainsshort.png" alt="drawing" width="200px"/></a>
 
-A basic description of the contents and structure of the model files are given [here](https://github.com/metno/NWPdocs/wiki/Files)
+## Which product is right for me?
+If you need data for basic surface parameters (temperature, precipitation, wind, humidity, pressure, incoming solar radiation), then use the **post-processed** dataset. If you need multiple ensemble realizations (to represent forecast uncertainty), or special weather parameters use the **MEPS** dataset. If you need data for the Arctic, use the **AROME Arctic** dataset.
 
-**Archive strategy** for MEPS / AROME-Arctic data are described [here](https://github.com/metno/NWPdocs/wiki/MEPS-archive). 
+## Comments and questions
 
-**The post processed products** which form basis of forecasts on yr are described in detail [here](https://github.com/metno/NWPdocs/wiki/Post-processed-products).
-
-
-
+We welcome comments on the content in this wiki, such as missing or unclear information. Please file an issue in the [issues tracker](https://github.com/metno/NWPdocs/issues).
