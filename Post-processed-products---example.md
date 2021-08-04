@@ -20,3 +20,22 @@ filename = "https://thredds.met.no/thredds/dodsC/metpparchive/2021/08/01/met_ana
 file = netCDF4.Dataset(filename)
 ```
 
+## Checking contents
+```python
+
+for variable in file.variables:
+    print(variable)
+```
+
+## Plotting air temperature
+```python
+import matplotlib.pylab as plt
+
+latitudes = file.variables["latitude"][:]
+longitudes = file.variables["longitude"][:]
+timestep = 0
+temperature = file.variables["air_temperature_2m"][timestep, :, :]
+
+plt.pcolormesh(longitudes, latitudes, temperature)
+plt.show()
+```
