@@ -1,1 +1,1 @@
-Test
+Here is an example of how to extract weather data from the MET Nordic Analysis dataset.
