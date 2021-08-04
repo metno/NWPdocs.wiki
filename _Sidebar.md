@@ -9,6 +9,7 @@
 * [[Post-processed products]]
   - [[Files|Post-processed-files]]
   - [[Parameters|Parameters-MET-Nordic]]
+  - [[Examples|Post-processing-examples]]
   - [[History of changes|post-proc-changelog]]
 * [[Data access]]
   - [[Python]]
