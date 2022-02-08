@@ -11,6 +11,7 @@
   - [[Parameters|Parameters-MET-Nordic]]
   - [[Examples|Post-processed-products-examples]]
   - [[History of changes|post-proc-changelog]]
+  - [[Known issues|post-proc-knowissues]]
 * [[Data access]]
   - [[Python]]
   - [[R]]
