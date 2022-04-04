@@ -7,6 +7,6 @@
   - [[Changelog|changelog]]
   - [[Differences between MEPS and AROME-Arctic|MEPS-AA-differences]]
 * [[AROME Arctic dataset]]
-* [[MET Nordic dataset|Post-processed products]]
+* [[MET Nordic dataset]]
 * [[Examples]]
 * [[FAQ]]
