@@ -5,11 +5,11 @@
 [Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#differences-between-meps-and-arome-arctic) <br>
 [Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)
 
-<br>
+
 ## About MEPS
 The MetCoOp Ensemble Prediction System (MEPS) covers Scandinavia and Finland (the green bounding box in the [map below](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. The control member is output with forecast leadtime of 66 hours. We store a wealth og information from the model, including ground field, surface fields, and fields throughout the atmosphere.
 
-<br>
+
 ## MEPS file overview 
 Files are structured in a [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue with most recent files, and the [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). 
 
@@ -51,7 +51,6 @@ All files available as NetCDF
 * meps_det_ppalgs_2_5km_YYYYMMDDThhZ.nc
 
 
-<br>
 ## MEPS parameters
 There is a wide range of parameters available in the output files. Below is an explanation for some of the parameters. For the others we refer to the metadata in the files themselves.
 
@@ -78,7 +77,6 @@ air_temperature_pl: pressure levels. <br>
 The levels are defined in the variable ``pressure``
 
 
-<br>
 ## Archive strategy 
 MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) as described above. Files are kept under MEPS latest for a few days.
 
@@ -88,7 +86,6 @@ meps\_lagged\_6\_h\_vc\_\*.nc on 06,12,18Z - vertical profiles/sections for all 
 meps\_det\_ppalgs\_\*.nc - all except 00Z <br>  
 
 
-<br>
 ## Differences between MEPS and AROME-Arctic
 In general, AA is following MEPS updates after some delay <br>
 The following list is explicit changes in AROME-Arctic which are NOT in MEPS:
@@ -102,7 +99,6 @@ The following list is explicit changes in AROME-Arctic which are NOT in MEPS:
 * No MWHS2 in AA, FengYun-3C
 
 
-<br>
 ## Domains
 Here are shown the domains for the different model outputs: 
 
