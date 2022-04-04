@@ -1,5 +1,5 @@
 [Post-processed MET Nordic data](Examples#simple-extraction-of-post-processed-data) <br>
-[MEPS with lower level python](Examples#extracting-data-from-meps-through-opendap-using-lower-level-python-modules) <br>
+[MEPS with lower level python](Examples#extracting-meps-data-through-opendap-using-lower-level-python-modules) <br>
 [MEPS with xarray](Examples#using-higher-level-python-modules-xarray) <br>
 [Vertical cross files](Vertical-cross-files) <br>
 [Calculating model level height](Calculating-model-level-height) <br>
