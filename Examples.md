@@ -4,6 +4,7 @@ On this page we present a number of examples for basic data extraction and frequ
 [Retrieving a 2D slice](Examples#retrieving-a-2D-slice) <br>
 [Retrieving a 2D slice with xarray](Examples#retrieving-a-2D-slice-using-xarray) <br>
 [Vertical cross files](Examples#Vertical-cross-files) <br>
+[Wind direction obtained from x y wind](Examples#wind-direction-obtained-from-x-y-wind) <br>
 [Calculating model level height](Examples#Calculating-model-level-height) <br>
 
 ## Prerequisites
