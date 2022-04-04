@@ -2,7 +2,7 @@
 [MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview) <br>
 [MEPS parameters](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters) <br>
 [Archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy) <br>
-[Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset/_edit#differences-between-meps-and-arome-arctic) <br>
+[Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#differences-between-meps-and-arome-arctic) <br>
 [Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)
 
 ## About MEPS
