@@ -26,3 +26,17 @@ Unless otherwise specified, the file is only available as ncml.
   * Contains output for lightning related products (thunderstorm_index_combined and helicopter_triggered_index)
 * meps_det_ppalgs_2_5km_YYYYMMDDThhZ.ncml
   * To be phased out.
+* archive
+  * Link to the latest files added to MEPS archive, including static url for the latest files.
+
+### Contents of MEPS archive catalogue ###
+All files available as NetCDF
+* meps_det_2_5km_YYYYMMDDThhZ.nc
+  * Updated every 3 hours
+* meps_lagged_6_h_subset_2_5km_YYYYMMDDThhZ.nc
+  * Updated every 6 hours
+* meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
+* meps_det_ppalgs_2_5km_YYYYMMDDThhZ.nc
+
+
+
