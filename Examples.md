@@ -1,8 +1,11 @@
+On this page we present a number of examples for basic data extraction and frequently raised issues.
+
+
 [Post-processed MET Nordic data](Examples#simple-extraction-of-post-processed-data) <br>
 [MEPS with lower level python](Examples#extracting-meps-data-through-opendap-using-lower-level-python-modules) <br>
 [MEPS with xarray](Examples#using-higher-level-python-modules-xarray) <br>
-[Vertical cross files](Vertical-cross-files) <br>
-[Calculating model level height](Calculating-model-level-height) <br>
+[Vertical cross files](Examples#Vertical-cross-files) <br>
+[Calculating model level height](Examples#Calculating-model-level-height) <br>
 
 ## Prerequisites
 
@@ -176,4 +179,262 @@ file.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensem
 
 
 ![png](Python_files/Python_7_0.png)
+
+## Vertical cross-files
+
+This is an example recipe for the VC-files provided at thredds.
+
+```python
+import xarray as xr
+import matplotlib.pyplot as plt
+DS = xr.open_dataset("https://thredds.met.no/thredds/dodsC/meps25epsarchive/2020/09/29/meps_lagged_6_h_vc_2_5km_20200929T00Z.nc")
+
+```
+
+
+```python
+# Decode from Latin1 due to æ,ø,å chars and print all vcross
+for name in DS.vcross_name.str.decode("latin1"):
+    #print(name.values)
+    pass
+```
+
+
+```python
+# Iterate through the names to search for stations we want
+for nvcross, name in enumerate(DS.vcross_name.str.decode("latin1")):
+    
+    # Convert from 0-sized array to scalar string to make searchable
+    scalar = str(name.values)
+
+    # Search with uppercase to prevent case sensitivity
+    if "Vadsø".upper() in scalar.upper():
+        print(nvcross,scalar)
+        
+    if "ENZV".upper() in scalar.upper():
+        print(nvcross,scalar)
+```
+
+    122 ENJS-ENZV
+    126 SOLA/STAVANGER - 01415/ENZV
+    145 VADSØ - ENVD
+
+
+It is important to note here that there are two types of vertical cross sections in the file: Route forecasts and vertical soundings:
+145 VADSØ - ENVD (note here that ENVD is the ICAO-code of Vadsø airport, so this is not a route forecast) is a vertical "sounding", whilst 122 ENJS-ENZV is a route forecast (Johan Sverdrup to Sola). The difference is seen in the vcross_bnds variable:
+
+
+```python
+# 122 ENJS-ENZV
+
+nvcross = 122
+
+xvals = DS.vcross_bnds.isel(nvcross=nvcross).values
+# If not route-forecast, reduce list to scalar
+if xvals[0] == xvals[1]:
+    xvals = xvals[0]
+print(xvals)
+```
+
+    [27781 27851]
+
+
+
+```python
+DS.air_temperature_ml.isel(x=xvals,ensemble_member=0,time=0).plot(y="hybrid")
+plt.title("Route ENJS - ENZV")
+plt.gca().invert_yaxis()
+
+```
+
+
+![png](Vertical-cross-files_files/Vertical-cross-files_6_0.png)
+
+
+
+```python
+# 145 VADSØ - ENVD
+nvcross = 145
+
+xvals = DS.vcross_bnds.isel(nvcross=nvcross).values
+# If not route-forecast, reduce list to scalar
+if xvals[0] == xvals[1]:
+    xvals = xvals[0]
+print(xvals)
+```
+
+    27874
+
+
+
+```python
+DS.air_temperature_ml.isel(x=xvals,ensemble_member=0,time=0).plot(y="hybrid")
+plt.title("Vertical profile - Vadsø airport - ENVD")
+plt.gca().invert_yaxis()
+```
+
+
+![png](Vertical-cross-files_files/Vertical-cross-files_8_0.png)
+
+## Wind direction obtained from x y wind
+
+```python
+    from netCDF4 import Dataset as NetCDFFile
+    import math
+    #******************************************************************************
+    # This routine calculates the local grid rotation (alpha) from input file, 
+    # and writes to a separate output file.
+    # Formula:
+    #   alpha = atan2(dlatykm,dlonykm)*180/pi - 90)
+    #
+    # Wind direction relative to Earth (wdir) may later be calculated as follows:
+    #   wdir = alpha + 90-atan2(v,u)
+    # where u and v are model wind relative to model grid
+    #
+    #******************************************************************************
+
+    # In and outfiles
+    #url = "https://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
+    infile = "https://thredds.met.no/thredds/dodsC/meps25epsarchive/"+\
+             "2016/11/29/meps_subset_2_5km_20161129T00Z.nc"
+    outfile = "alpha.nc"
+
+    def distance(origin, destination):
+        """
+        (Source: https://stackoverflow.com/questions/19412462/
+                 getting-distance-between-two-points-based-on-latitude-longitude)
+
+        Calculate the Haversine distance.
+
+        Parameters
+        ----------
+        origin : tuple of float
+            (lat, long)
+        destination : tuple of float
+            (lat, long)
+
+        Returns
+        -------
+        distance_in_km : float
+
+        Examples
+        --------
+        >>> origin = (48.1372, 11.5756)  # Munich
+        >>> destination = (52.5186, 13.4083)  # Berlin
+        >>> round(distance(origin, destination), 1)
+        504.2
+        """
+        lat1, lon1 = origin
+        lat2, lon2 = destination
+        radius = 6371  # km
+
+        dlat = math.radians(lat2 - lat1)
+        dlon = math.radians(lon2 - lon1)
+        a = (math.sin(dlat / 2) * math.sin(dlat / 2) +
+             math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) *
+             math.sin(dlon / 2) * math.sin(dlon / 2))
+        c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
+        d = radius * c
+
+        return d
+
+    #*****************************************************************************
+
+    nc = NetCDFFile(infile)       
+
+    # Variables 
+    xx = nc.variables['x'][:]
+    yy = nc.variables['y'][:]
+    lat = nc.variables['latitude'][:]
+    lon = nc.variables['longitude'][:]
+    alpha=lat #Target matrix
+
+    for j in range(0,yy.size-1):
+        for i in range(0,xx.size-1):
+            # Prevent out of bounds
+            if j==yy.size-1:
+                j1=j-1; j2=j
+            else:
+                j1=j; j2=j+1
+            if i==xx.size-1:
+                i1=i-1; i2=i
+            else:
+                i1=i; i2=i+1
+
+            dlatykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j2,i1],lon[j1,i1]])
+            dlonykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j1,i1],lon[j2,i1]])
+
+            alpha[j,i]=math.atan2(dlatykm,dlonykm)*180/math.pi - 90
+
+    # Make NetCDF file
+    rg = NetCDFFile(outfile, "w", format="NETCDF4")
+    x=rg.createDimension("x",xx.size)
+    y=rg.createDimension("y",yy.size)
+    alph=rg.createVariable("alpha","f4",("y","x"))
+    alph[:]=alpha
+    rg.close()
+```
+
+## Calculating model level height
+
+Some files in e.g. [AROME-Arctic det files](https://thredds.met.no/thredds/dodsC/aromearcticlatest/archive/arome_arctic_det_2_5km_latest.nc.html) have parameters on model levels, such as _"air\_temperature\_ml"_. The height of the model level is usually derived from the parameter _"geopotential\_ml"_, but some times this parameter might not be available. In the following we explain how to calculate this yourselves from other information in the file.
+
+The model level coordinate is a hybrid that follows the ground near bottom, and gradually converts to pressure level coordinates higher in the atmosphere.
+The height of each model level depends on place and time (weather). Originally, the matter is made more complicated since the pressure is given on “half-levels” whereas T, u, v and q are on full levels; however, in the NetCDF output all parameters are given on full levels so we avoid this complication.
+
+Pressure on the different model levels is given by p = a0 + b0*ps where a0 and b0 are constants in the NetCDF-file, and ps is surface pressure.
+Then one must integrate from ground up, approximately assuming hydrostatic balance (dp/dz = -air density * g).  The approximation of Z may be given by
+
+![\begin{align*}
+Z_k = Z_{k+1} + \frac{R T_k }{g} \cdot \ln \frac{p_{k+1}}{ p_k}
+\end{align*}
+](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Ctextstyle+%5Cbegin%7Balign%2A%7D%0AZ_k+%3D+Z_%7Bk%2B1%7D+%2B+%5Cfrac%7BR+T_k+%7D%7Bg%7D+%5Ccdot+%5Cln+%5Cfrac%7Bp_%7Bk%2B1%7D%7D%7B+p_k%7D%0A%5Cend%7Balign%2A%7D%0A)
+
+where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), T is temperature in Kelvin (really virtual temperature, but T approximately) and p is pressure. The first Z from ground is of course 0.
+
+
+
+
+```python
+import xarray
+import numpy as np
+
+
+opendap_url = "https://thredds.met.no/thredds/dodsC/aromearcticlatest/archive/arome_arctic_det_2_5km_latest.nc"
+#Ask for time=0 to make the calculation smaller, height0=0 to remove the 4th dimension
+ds = xarray.open_dataset(opendap_url).isel(time=0,height0=0)
+
+# Formula to calculate pressure from hybrid: p(n,k,j,i) = ap(k) + b(k)*ps(n,j,i)"
+ap = ds.ap
+b = ds.b
+surface_pressure = ds.surface_air_pressure
+
+# Note that k = 0 is top of atmosphere (ToA), and k = 64 is surface
+pressure_at_k = (ap + (b*surface_pressure))
+temperature_at_k = ds.air_temperature_ml
+R = 287.058
+g = 9.81
+
+height_at_k = xarray.full_like(pressure_at_k, fill_value=0)
+
+# Loop from surface to ToA (65 - 2 = 63, first non-surface level)
+for hybrid in range(len(height_at_k.hybrid)- 2 ,-1,-1):
+    height_at_k.values[hybrid,:,:] = (R*temperature_at_k.isel(hybrid=hybrid))/g  
+    height_at_k.values[hybrid,:,:] *= np.log((pressure_at_k.isel(hybrid = hybrid + 1)) / (pressure_at_k.isel(hybrid = hybrid)))
+    height_at_k.values[hybrid,:,:] += height_at_k.isel(hybrid=hybrid + 1)
+    
+```
+
+
+```python
+height_at_k.isel(hybrid=0).plot()
+```
+
+
+
+![png](Calculating-model-level-height_files/Calculating-model-level-height_2_1.png)
+
+
+
+
 
