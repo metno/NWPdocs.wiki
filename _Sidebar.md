@@ -11,4 +11,7 @@
   - [[Spatial grid|Post-processed-products#spatial-grid]]
   - [[Parameters|Post-processed-products#parameters]]
 * [[Examples]]
+  -[[Post-processed data|Examples#simple-extraction-of-post-processed-data]] 
+  -[[MEPS lower level python|Examples#extracting-data-from-meps-through-opendap-using-lower-level-python-modules]]
+  -[[MEPS higher level python|Examples#using-higher-level-python-modules-xarray]]
 * [[FAQ]]
