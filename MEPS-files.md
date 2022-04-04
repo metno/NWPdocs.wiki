@@ -3,7 +3,7 @@ Files are structured in a [MEPS latest](https://thredds.met.no/thredds/catalog/m
 
 File name convention: <br>
 \<model>\_\<form>\_\<resolution>\_\<DTG of forecast>.\<type> <br>
-\<form> is "det" for Control member output, or "lagged_6h_subset\/latest" for 6 hour lagged ensemble output.
+\<form> is "det" for Control member output, or "lagged_Xh_subset\/latest" for X hour lagged ensemble output.
 
 ### Contents of MEPS latest catalogue ###
 Unless otherwise specified, the file is only available as ncml.
