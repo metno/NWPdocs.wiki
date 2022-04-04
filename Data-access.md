@@ -1,7 +1,7 @@
 [How to access the latest weather forecast data from met.no](#access) <br>
 [Navigating Thredds](#thredds) <br>
 [Subsetting](#Subsetting) <br>
-[NetCDF tools](#NetCDF tools) <br> 
+[NetCDF tools](#netcdftools) <br> 
 
 # How to access latest weather forecast data from met.no <a name="access"></a>
 
@@ -58,7 +58,7 @@ Some basic receipts for installing and running the Fimex software for reading an
 
 
 
-## NetCDF tools <a name="NetCDF tools"></a>
+## NetCDF tools <a name="netcdftools"></a>
 
 Commonly used tools for viewing and manipulating NetCDF files.
 
