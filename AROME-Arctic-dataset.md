@@ -1,4 +1,44 @@
-Duplicate info from https://github.com/metno/NWPdocs/wiki/MEPS-dataset
+[About AROME-Arctic](#about-arome-arctic) <br>
+[AROME-Arctic file overview](#arome-arctic-file-overview) <br>
+[AROME-Arctic parameters](#arome-arctic-parameters) <br>
+[Archive strategy](#archive-strategy) <br>
+[Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#differences-between-meps-and-arome-arctic) <br>
+[Domains](#domains) <br>
+[AROME-Arctic Changelog](#arome-arctic-changelog)
+
 
 ## About AROME-Arctic
-[About AROME-Arctic](https://www.met.no/en/projects/The-weather-model-AROME-Arctic)
+There is a dedicated AROME-Arctic page on met.no: [About AROME-Arctic](https://www.met.no/en/projects/The-weather-model-AROME-Arctic)
+
+
+## AROME-Arctic file overview
+After 15th March 2022 these files are very similar to the MEPS production described [here](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview)
+
+
+## AROME-Arctic parameters
+Please see the [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters)
+
+
+## AROME-Arctic archive strategy
+Please see [MEPS archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy)
+
+
+## Domains
+Here are shown the domains for the different model outputs: 
+
+![DomainMap](images/domainsshort.png)
+
+Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-product domain (Accessible as Postproduced).
+
+
+## AROME-Arctic changelog
+### 2022.03.15 (AROME-Arctic production change)
+AROME-Arctic production is changed to more closely mirror the file structure of MEPS. Please see more details here: https://status.met.no/incidents/9c3b4lkqy77r
+
+### 2021.05.05 (AROME-Arctic upgraded to cy43)
+AROME-Arctic will upgrade to cy43 on 05. May 2021 from the 06z cycle. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are in line with the documentation from MEPS which are described [here](https://github.com/metno/NWPdocs/blob/master/documents/MEPS_update_cy43.pdf). For AROME-Arctic, the changes in output files are as follows:
+* surfex: Several parameters added
+* extracted: The parameters atmosphere_convective_inhibition_old and specific_convective_available_potential_energy_old are removed, and atmosphere_convective_inhibition and specific_convective_available_potential_energy are added
+* full: atmosphere_convective_inhibition and specific_convective_available_potential_energy are removed from this file and moved to extracted
+
+## References

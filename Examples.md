@@ -1,3 +1,9 @@
+[Post-processed MET Nordic data](Examples#simple-extraction-of-post-processed-data) <br>
+[MEPS with lower level python](Examples#extracting-meps-data-through-opendap-using-lower-level-python-modules) <br>
+[MEPS with xarray](Examples#using-higher-level-python-modules-xarray) <br>
+[Vertical cross files](Vertical-cross-files) <br>
+[Calculating model level height](Calculating-model-level-height) <br>
+
 ## Prerequisites
 
 For these examples, you need to install the following packages:
@@ -6,7 +12,7 @@ For these examples, you need to install the following packages:
 pip install matplotlib netCDF4 numpy pyproj xarray
 ```
 
-## Simple extraction of post-processed data:
+## Simple extraction of post-processed data
 
 Here is an example in python of how to extract and plot weather data from the **MET Nordic Analysis** dataset, more precisely **air temperature** at 2 m height.
 
@@ -49,7 +55,7 @@ plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
-## Extracting data from MEPS through OPeNDAP, using _lower_ level python modules
+## Extracting MEPS data through OPeNDAP, using _lower_ level python modules
 
 ### Retrieving a 2D slice
 
@@ -120,6 +126,8 @@ plt.plot(times,temperatures);
 
 
 ## Using higher-level python modules: _xarray_
+
+xarray automatically adds labels to the plots.
 
 ### Retrieving a 2D slice
 

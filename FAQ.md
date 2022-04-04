@@ -1,9 +1,18 @@
 
 ### Archiving policy explained
 
+### Are historical Yr forecasts available? 
+The [MET Nordic forecasts](https://github.com/metno/NWPdocs/wiki/Post-processed-products) are very similar to the ones used on Yr. An archive of the exact forecasts from Yr is not available.
+
 ### Fimex: what is it?
 
 Link to [Fimex Homepage](https://wiki.met.no/fimex/start)
+
+### How to cite the datasets
+
+For MEPS, see [these references](MEPS-dataset#references).
+For Arome-Arctic, see [these references](AROME-Arctic-dataset#references).
+For MET Nordic, see [these references](MET-Nordic-dataset#references).
 
 ### Model level height: how to calculate?
 
@@ -26,4 +35,14 @@ The files are too big. Please extract subsets, e.g. as in this [2D example](http
 ### Wind direction obtained from x y wind
 
 In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following [python script](https://github.com/metno/NWPdocs/wiki/Wind-direction-obtained-from-x-y-wind:-python-code) calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
+
+### What are the height levels for low/medium/high clouds in MEPS?
+Low clouds (under 2000m)
+Medium clouds (2000m-5000m)
+High clouds (over 5000m)
+
+
+
+
+
 

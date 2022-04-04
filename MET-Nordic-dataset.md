@@ -1,3 +1,14 @@
+
+[[Overview|MET-Nordic-dataset#overview]]<br>
+[[Spatial grid|MET-Nordic-dataset#spatial-grid]]<br>
+[[Reruns|MET-Nordic-dataset#reruns]]<br>
+[[History|MET-Nordic-dataset#history]]<br>
+[[Files|MET-Nordic-dataset#files]]<br>
+[[Parameters|MET-Nordic-dataset#parameters]]<br>
+[[References|MET-Nordic-dataset#references]]<br>
+[[More information|MET-Nordic-dataset#more-information]]<br>
+
+
 ## Overview
 
 The MET Nordic datasets are post-processed products that describe: the current and past weather (analyses), and our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from professional stations, citizen stations, and radar. These products are **deterministic**, that is they contain only a single realization of the weather.
@@ -97,12 +108,18 @@ L Båserud, C Lussana, TN Nipen, IA Seierstad, L Oram, T Aspelien
 _Advances in Science and Research_ **17**, 153-163
 * [Ensemble-based statistical interpolation with Gaussian anamorphosis for the spatial analysis of precipitation](https://npg.copernicus.org/articles/28/61/2021/)
 C Lussana, TN Nipen, IA Seierstad, CA Elo  _Nonlinear Processes in Geophysics_, 2021
+* [Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations](https://doi.org/10.1002/qj.3646)
+C Lussana, IA Seierstad, TN Nipen, L Cantarello, _Q J R Meteorol Soc._, 2019
 
 
 More information
 ----------------
-Please put all on cc 
+You may find more information in the [open issues](https://github.com/metno/NWPdocs/issues) or [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). 
 
-Ivar Seierstad (ivaras@met.no)
-Thomas Nipen (thomasn@met.no)
-Cristian Lussana (cristianl@met.no)
+If you want to contact us for something related to the dataset, we encourage you to open an [issue](https://github.com/metno/NWPdocs/issues).
+
+If you want to send us a mail, please put all on cc 
+
+Ivar Seierstad (ivaras[at]met.no)
+Thomas Nipen (thomasn[at]met.no)
+Cristian Lussana (cristianl[at]met.no)
