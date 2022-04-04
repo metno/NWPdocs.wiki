@@ -1,8 +1,8 @@
-Here is an example in python of how to extract weather data from the MET Nordic Analysis dataset.
+Here is an example in python of how to extract and plot weather data from the MET Nordic Analysis dataset, more precisely air temperature at 2 m height.
 
 ### Prerequisites
 
-In this example, you need the following packages:
+For this example, you need to install the following packages:
 
 ```bash
 pip install numpy netCDF4 matplotlib
@@ -16,11 +16,14 @@ First, find the correct file for the time you are interested (checkout [files](h
 import numpy as np
 import netCDF4
 
-filename = "https://thredds.met.no/thredds/dodsC/metpparchive/2021/08/01/met_analysis_1_0km_nordic_20210801T12Z.nc"
+filename = "https://thredds.met.no/thredds/dodsC/metpparchive/"+\
+           "2021/08/01/met_analysis_1_0km_nordic_20210801T12Z.nc"
 file = netCDF4.Dataset(filename)
 ```
 
 ### Checking contents
+
+Next, print the information for the variables available in this file:
 
 ```python
 
@@ -29,6 +32,8 @@ for variable in file.variables:
 ```
 
 ## Plotting air temperature
+
+Then, the make a plot of a specific variable, extract the grid and the variable data. Choose the timestep for the hour you want, in accordance with the time variable.
 
 ```python
 import matplotlib.pylab as plt
