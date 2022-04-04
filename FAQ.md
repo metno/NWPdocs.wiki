@@ -5,11 +5,9 @@
 
 Link to [Fimex Homepage](https://wiki.met.no/fimex/start)
 
-## [Model level height: how to calculate?](https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height)
+## Model level height: how to calculate?
 
-## Wind direction obtained from x y wind
-
-In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following [python script](https://github.com/metno/NWPdocs/wiki/Wind-direction-obtained-from-x-y-wind:-python-code) calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
+Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height).
 
 ## What data do I want?
 
@@ -24,4 +22,8 @@ Ensemble forecasting is a method used in or within numerical weather prediction.
 ## Why does MEPS not allow whole file downloading on thredds?
 
 The files are too big. Please extract subsets, e.g. as in this [2D example](https://github.com/metno/NWPdocs/wiki/Python#retrieving-a-2d-slice).
+
+## Wind direction obtained from x y wind
+
+In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following [python script](https://github.com/metno/NWPdocs/wiki/Wind-direction-obtained-from-x-y-wind:-python-code) calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
