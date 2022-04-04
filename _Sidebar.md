@@ -11,6 +11,5 @@
   - [[Spatial grid|Post-processed-products#spatial-grid]]
   - [[Parameters|Post-processed-products#parameters]]
 * [[Examples]]
-* [[Tools]]
 * [[FAQ]]
   - [[Calculating model-level height]]
