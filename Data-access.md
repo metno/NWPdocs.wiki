@@ -48,8 +48,16 @@ Following are some examples of how to access the files from the thredds-server u
 
 
 ### Subsetting using OPeNDAP web access form
+When clicking on a file in thredds, you get the following page:
 
 ![image.png](images/opendap.png)
+
+If you click on the opendap link (in the red square), the OPeNDAP dataset access forms opens for that particular file.
+In this interface you can select the variables you want to download. In the example below we are only selected the x variable. In the field you can then fill out which subset of the variable you want to have in the format: start:step:end.
+
+![image.png](images/opendap_access_form.png)
+
+It updates the URL at in the Data URL field, which you can then use to access the subset of the data. 
 
 ### Subsetting using NetCDF libraries
 See [Python](https://github.com/metno/NWPdocs/wiki/Python), guides will be added for R and (maybe) a lower level (C-type) language
