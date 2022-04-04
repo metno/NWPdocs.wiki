@@ -1,14 +1,14 @@
+## Prerequisites
+
+For these examples, you need to install the following packages:
+
+```bash
+pip install matplotlib netCDF4 numpy pyproj xarray
+```
+
 # Simple extraction of post-processed data:
 
 Here is an example in python of how to extract and plot weather data from the **MET Nordic Analysis** dataset, more precisely **air temperature** at 2 m height.
-
-### Prerequisites
-
-For this example, you need to install the following packages:
-
-```bash
-pip install numpy netCDF4 matplotlib
-```
 
 ### Loading the data
 
@@ -33,27 +33,29 @@ for variable in file.variables:
     print(variable)
 ```
 
-## Plotting air temperature
+### Plotting air temperature
 
 Then, the make a plot of a specific variable, extract the grid and the variable data. Choose the timestep for the hour you want, in accordance with the time variable.
 
 ```python
 import matplotlib.pylab as plt
 
-latitudes = file.variables["latitude"][:]
-longitudes = file.variables["longitude"][:]
-timestep = 0
+latitudes   = file.variables["latitude" ][:]
+longitudes  = file.variables["longitude"][:]
+timestep    = 0
 temperature = file.variables["air_temperature_2m"][timestep, :, :]
 
 plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
-# Extracting data from MEPS through OPeNDAP
+# Extracting data from MEPS through OPeNDAP:
 
 ## Using _lower_ level python modules directly
 
 ### Retrieving a 2D slice
+
+For extracting MEPS data, the ensemble member has to be specified in addition to the timestep.
 
 ```python
 import netCDF4
@@ -61,14 +63,15 @@ import pyproj
 import matplotlib.pyplot as plt
 
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
-file = netCDF4.Dataset(filename,"r")
+file     = netCDF4.Dataset(filename,"r")
 print(file.variables["air_temperature_2m"].shape)
-timestep = 0
+timestep        = 0
 ensemble_member = 0
 print(file.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
 
 
 ```
+Output on the screen:
 
     (62, 1, 30, 1069, 949)
     [[289.16177 289.2067  289.22916 ... 287.5392  287.61978 287.69107]
@@ -79,9 +82,9 @@ print(file.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
      [272.63297 272.6691  272.7184  ... 281.91275 282.11002 282.01138]
      [272.64664 272.64224 272.6735  ... 281.56754 281.68863 281.5226 ]]
 
+The dimensionality of the variable is for (time,z_level,ensemble_members,y,x)
 
 ### Finding nearest neighbour and reading timeseries for a lon,lat point
-
 
 ```python
 import netCDF4
@@ -143,7 +146,6 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 
 
 ### Finding nearest neighbour and reading timeseries for a lon,lat point
-
 
 
 ```python
