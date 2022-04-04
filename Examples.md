@@ -3,7 +3,7 @@ On this page we present a number of examples for basic data extraction and frequ
 [Extracting and plotting a variable](Examples#extracting-and-plotting-a-variable) <br>
 [Retrieving a 2D slice](Examples#retrieving-a-2D-slice) <br>
 [Retrieving a 2D slice with xarray](Examples#retrieving-a-2D-slice-using-xarray) <br>
-[Vertical cross files](Examples#Vertical-cross-files) <br>
+[Plotting vertical cross-sections](Examples#plotting-vertical-cross-sections) <br>
 [Wind direction obtained from x y wind](Examples#wind-direction-obtained-from-x-y-wind) <br>
 [Calculating model level height](Examples#Calculating-model-level-height) <br>
 
@@ -178,9 +178,9 @@ file.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensem
 
 ![png](Python_files/Python_7_0.png)
 
-## Vertical cross-files
+## Plotting vertical cross-sections
 
-This is an example recipe for the VC-files provided at thredds. The output will be a vertical profile.
+This is an example recipe for the **VC-files** provided at thredds. The output will be a cross section with the vertical coordinate as one of the dimensions.
 
 ```python
 import xarray as xr
