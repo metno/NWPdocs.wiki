@@ -61,3 +61,18 @@ Being able to read GRIB data yourself, gives you the capacity to access gridded 
 
 Some basic receipts for installing and running the Fimex software for reading and interpolation GRIB2 files on Ubuntu are readily [available here](grib2fimex). 
 
+
+
+## Commonly used tools for viewing and manipulating NetCDF files.
+
+- Ncdump
+
+
+- NCO: [[NCO|http://nco.sourceforge.net/]] contains a set of command-line tools to manipulate NetCDF files, such as: renaming or removing variables and dimensions; extracting subsets; averaging across dimensions; manipulating attributes.
+
+- Ncview: [[Ncview|http://meteora.ucsd.edu/~pierce/ncview_home_page.html]] is used to view NetCDF files graphically.
+
+- Fimex: [[Fimex|https://wiki.met.no/fimex/start]] is a the File Interpolation, Manipulation and EXtraction library for gridded geospatial data.
+
+- Gridpp: [[Gridpp|https://github.com/metno/gridpp/]] is the gridded post-processor. It includes methods for downscaling grids and bias-correcting fields.
+
