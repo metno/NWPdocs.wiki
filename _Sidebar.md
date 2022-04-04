@@ -9,11 +9,6 @@
 * [[AROME Arctic]]
 * [[Post-processed products]]
   - [[Spatial grid|Post-processed-products#spatial-grid]]
-  - [[Files|Post-processed-files]]
-  - [[Parameters|Parameters-MET-Nordic]]
-  - [[Examples|Post-processed-products-examples]]
-  - [[History of changes|post-proc-changelog]]
-  - [[Known issues|post-proc-knowissues]]
 * Examples
   - [[Python]]
   - [[R]]
