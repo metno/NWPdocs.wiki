@@ -21,15 +21,11 @@ For how to access the file itself see [Subsetting](#subsetting)
 
 ### MetCoOp Ensemble Prediction System (MEPS)
 
-This is the "main" weather forecasting product. The current domain covers Norway, Sweden, Finland, and Estonia. The model is run with 75 seconds timesteps for a total of 66 hours, with output saved for each hour. It has a horizontal grid of 2.5km. The current version is run as a 30-member ensemble valid each 6th hour (TODO: Describe this, and the timeshiftiness)
 
-See [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic) for more details and a domain map (TODO).
 
 
 ### MET AROME Arctic
-This is an arctic weather forecasting product. The current domain covers Northern Norway, Svalbard and other arctic islands (See domain map in the [AA description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic)). The model is run with 75 seconds timesteps for a total of 66 hours, with output saved for each hour. It has a horizontal grid of 2.5km. It is currently only run as a single member per 6. hour, but this is likely to change
 
-See [AA description](https://github.com/metno/NWPdocs/wiki/MEPS-AROME-Arctic) for more details and a domain map (TODO).
 
 ### MET post-processed products
 
@@ -41,7 +37,7 @@ This includes ocean-modeldata and others. Will be explained more (Currently expl
 
 ### Old forecast products
 
-The title says it all: these are products that were produced as part of the daily operation but now kept for archiving. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B-SaEtrDE91WWDkzY3dpZlU1V00/view)
+The title says it all: these are products that were produced as part of the daily operation but now kept for archiving. Currently explained on: https://drive.google.com/file/d/0B-SaEtrDE91WWDkzY3dpZlU1V00/view
 
 ## Subsetting <a name="subsetting"></a>
 Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved
@@ -59,8 +55,8 @@ In this interface you can select the variables you want to download. In the exam
 
 It updates the URL at in the Data URL field, which you can then use to access the subset of the data. 
 
-### Subsetting using NetCDF libraries
-See [Python](https://github.com/metno/NWPdocs/wiki/Python), guides will be added for R and (maybe) a lower level (C-type) language
+### Subsetting using NetCDF libraries'
+Some python examples how to access the files are found in: [Examples](https://github.com/metno/NWPdocs/wiki/Examples).
 
 ### Subsetting using Fimex
 The WMO has approved the GRIB-format for efficiently transmitting meteorological gridded data, so this is one of the preferred formats for exchanging data between meteorological services. GRIB has been around for some 35 years - since before the Internet and the PC was invented - with minimal changes to the format. 
