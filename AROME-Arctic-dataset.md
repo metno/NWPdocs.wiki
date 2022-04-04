@@ -41,3 +41,4 @@ AROME-Arctic will upgrade to cy43 on 05. May 2021 from the 06z cycle. This will 
 * extracted: The parameters atmosphere_convective_inhibition_old and specific_convective_available_potential_energy_old are removed, and atmosphere_convective_inhibition and specific_convective_available_potential_energy are added
 * full: atmosphere_convective_inhibition and specific_convective_available_potential_energy are removed from this file and moved to extracted
 
+## References
