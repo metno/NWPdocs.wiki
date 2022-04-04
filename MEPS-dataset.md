@@ -1,7 +1,8 @@
 [About MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#about-meps) <br>
 [MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview) <br>
 [MEPS parameters](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters) <br>
-[Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#Domains)
+[Archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy)
+[Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)
 
 ## About MEPS
 The MetCoOp Ensemble Prediction System (MEPS) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. The control member is output with forecast leadtime of 66 hours. We store a wealth og information from the model, including ground field, surface fields, and fields throughout the atmosphere.
