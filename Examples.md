@@ -1,4 +1,6 @@
-Here is an example in python of how to extract and plot weather data from the MET Nordic Analysis dataset, more precisely air temperature at 2 m height.
+# Simple extraction of post-processed data:
+
+Here is an example in python of how to extract and plot weather data from the **MET Nordic Analysis** dataset, more precisely **air temperature** at 2 m height.
 
 ### Prerequisites
 
@@ -47,10 +49,11 @@ plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
-# Reading data through OPeNDAP, using _lower_ level python modules directly
+# Extracting data from MEPS through OPeNDAP
 
-## Retrieving a 2D slice
+## Using _lower_ level python modules directly
 
+### Retrieving a 2D slice
 
 ```python
 import netCDF4
@@ -77,7 +80,7 @@ print(file.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
      [272.64664 272.64224 272.6735  ... 281.56754 281.68863 281.5226 ]]
 
 
-## Finding nearest neighbour and reading timeseries for a lon,lat point
+### Finding nearest neighbour and reading timeseries for a lon,lat point
 
 
 ```python
@@ -114,8 +117,9 @@ plt.plot(times,temperatures);
 ![png](Python_files/Python_3_0.png)
 
 
-# Using higher-level python module: xarray
-## Retrieving a 2D slice
+## Using higher-level python modules: _xarray_
+
+### Retrieving a 2D slice
 
 
 ```python
@@ -138,7 +142,7 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 ![png](Python_files/Python_5_1.png)
 
 
-## Finding nearest neighbour and reading timeseries for a lon,lat point
+### Finding nearest neighbour and reading timeseries for a lon,lat point
 
 
 
