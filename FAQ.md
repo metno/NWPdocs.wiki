@@ -16,7 +16,7 @@ For MET Nordic, see [these references](MET-Nordic-dataset#references).
 
 ### Model level height: how to calculate?
 
-Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height).
+Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](Examples/Calculating-model-level-height).
 
 ### What data do I want?
 
