@@ -60,7 +60,7 @@ plt.show()
 
 ## Retrieving a 2D slice
 
-Here we present an example to extract 2D data through OPeNDAP, using _lower_ level python modules. For extracting MEPS data, in contrast to MET Nordic data, the ensemble member has to be specified in addition to the timestep. We will extract the temperature field at screen level, which is only defined for a single height level, and therefore its spatial dimensions are x and y. 
+Here we present an example to extract 2D data through OPeNDAP, using lower level python modules. For extracting MEPS data, in contrast to MET Nordic data, the ensemble member has to be specified in addition to the timestep. We will extract the temperature field at screen level, which is only defined for a single height level, and therefore its spatial dimensions are x and y. 
 
 ```python
 import netCDF4
