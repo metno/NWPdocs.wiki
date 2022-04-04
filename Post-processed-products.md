@@ -54,7 +54,7 @@ Filenames are organized as follows:
 
 timestamp = <_year_><_month_><_day_>T<_hour_>Z (UTC or Zulu Time Zone)
 
-Variables
+Parameters
 ------------
 
 Here are the variables that are available in the dataset. The starting point is the raw model output at 2.5 km resolution, which is then downscaled to 1km and then in some cases bias-corrected using observations.
