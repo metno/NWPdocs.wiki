@@ -1,15 +1,14 @@
-On this page we present a number of examples for basic data extraction and frequently raised issues.
+On this page we present a number of examples for basic data extraction and frequently raised issues. All examples are coded in Python.
 
-
-[Post-processed MET Nordic data](Examples#simple-extraction-of-post-processed-data) <br>
-[MEPS with lower level python](Examples#extracting-meps-data-through-opendap-using-lower-level-python-modules) <br>
-[MEPS with xarray](Examples#using-higher-level-python-modules-xarray) <br>
+[Plotting a variable](Examples#simple-extraction-of-post-processed-data) <br>
+[Extracting 2D data](Examples#extracting-meps-data-through-opendap-using-lower-level-python-modules) <br>
+[Extracting 2D data with xarray](Examples#using-xarray) <br>
 [Vertical cross files](Examples#Vertical-cross-files) <br>
 [Calculating model level height](Examples#Calculating-model-level-height) <br>
 
 ## Prerequisites
 
-For these examples, you need to install the following packages:
+For these examples, you will need to have the following packages installed, e.g. by pip:
 
 ```bash
 pip install matplotlib netCDF4 numpy pyproj xarray
@@ -58,11 +57,9 @@ plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
-## Extracting MEPS data through OPeNDAP, using _lower_ level python modules
+## Retrieving a 2D slice
 
-### Retrieving a 2D slice
-
-For extracting MEPS data, the ensemble member has to be specified in addition to the timestep.
+Here we present an example to extract 2D data through OPeNDAP, using _lower_ level python modules. For extracting MEPS data, in contrast to MET Nordic data, the ensemble member has to be specified in addition to the timestep. We will extract the temperature field at screen level, which is only defined for a single height level, and therefore its spatial dimensions are x and y. 
 
 ```python
 import netCDF4
@@ -128,12 +125,9 @@ plt.plot(times,temperatures);
 ![png](Python_files/Python_3_0.png)
 
 
-## Using higher-level python modules: _xarray_
+## Retrieving a 2D slice using _xarray_
 
-xarray automatically adds labels to the plots.
-
-### Retrieving a 2D slice
-
+xarray is a higher level Python module. Among others, it automatically adds labels to the plots.
 
 ```python
 import xarray as xr
@@ -155,8 +149,9 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 ![png](Python_files/Python_5_1.png)
 
 
-### Plotting timeseries for a lon,lat point from its nearest-neighbour on the x y grid
+## Plotting timeseries for a lon, lat point using xarray
 
+In this example we plot a timeseries for a single point, defined by its latitude and longitude. As the data is is stored on the x y grid, one approach is to find the nearest neighbour of our point in lon,lat on the x y grid.
 
 ```python
 import xarray as xr
@@ -182,18 +177,19 @@ file.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensem
 
 ## Vertical cross-files
 
-This is an example recipe for the VC-files provided at thredds.
+This is an example recipe for the VC-files provided at thredds. The output will be a vertical profile.
 
 ```python
 import xarray as xr
 import matplotlib.pyplot as plt
-DS = xr.open_dataset("https://thredds.met.no/thredds/dodsC/meps25epsarchive/2020/09/29/meps_lagged_6_h_vc_2_5km_20200929T00Z.nc")
+DS = xr.open_dataset("https://thredds.met.no/thredds/dodsC/meps25epsarchive/"+\
+                     "2020/09/29/meps_lagged_6_h_vc_2_5km_20200929T00Z.nc")
 
 ```
 
 
 ```python
-# Decode from Latin1 due to æ,ø,å chars and print all vcross
+# Decode from Latin1 due to æ,ø,å characters and print all vcross
 for name in DS.vcross_name.str.decode("latin1"):
     #print(name.values)
     pass
