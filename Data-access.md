@@ -62,7 +62,7 @@ Some basic receipts for installing and running the Fimex software for reading an
 
 Commonly used tools for viewing and manipulating NetCDF files.
 
-- Ncdump
+- Ncdump: Command line tool.
 
 - NCO: [[NCO|http://nco.sourceforge.net/]] contains a set of command-line tools to manipulate NetCDF files, such as: renaming or removing variables and dimensions; extracting subsets; averaging across dimensions; manipulating attributes.
 
