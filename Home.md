@@ -1,7 +1,7 @@
 This wiki describes the numerical weather prediction (NWP) forecast products at MET Norway, and how to access them. These are gridded data  in NetCDF file format provided through this [thredds server](https://thredds.met.no/thredds/metno.html). For guidance on protocols and data access, see [here](https://github.com/metno/NWPdocs/wiki/Data-access). If you are interested in a weather forecast for a single geographical point, check out our separate JSON API at [api.met.no](https://api.met.no/weatherapi/locationforecast/2.0/documentation). For messages on planned maintenance and incidents, consider subscribing to our status page at [status.met.no](https://status.met.no/).
 
 ## Available products
-We provide forecast data for the Nordics from our [thredds server](https://thredds.met.no/thredds/metno.html). We deliver both the **latest** operational forecasts and an **archive** of past forecasts. The products are described in detailed in the links in the side menu.
+We provide forecast data for the Nordics from our [thredds server](https://thredds.met.no/thredds/metno.html). We deliver both the **latest** operational forecasts and an **archive** of past forecasts. The products are described in more details in the links in the side menu.
 
 We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System (**MEPS**) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. We store a weqlth og informationfrom the model, including ground field, surface fields, and fields throughout the atmosphere.  
 
