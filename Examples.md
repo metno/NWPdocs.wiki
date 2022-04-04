@@ -6,7 +6,7 @@ For these examples, you need to install the following packages:
 pip install matplotlib netCDF4 numpy pyproj xarray
 ```
 
-# Simple extraction of post-processed data:
+## Simple extraction of post-processed data:
 
 Here is an example in python of how to extract and plot weather data from the **MET Nordic Analysis** dataset, more precisely **air temperature** at 2 m height.
 
@@ -49,9 +49,7 @@ plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
-# Extracting data from MEPS through OPeNDAP:
-
-## Using _lower_ level python modules directly
+## Extracting data from MEPS through OPeNDAP, using _lower_ level python modules
 
 ### Retrieving a 2D slice
 
