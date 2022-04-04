@@ -7,7 +7,7 @@
   - [[Changelog|changelog]]
   - [[Differences between MEPS and AROME-Arctic|MEPS-AA-differences]]
 * [[AROME Arctic]]
-* [[Post-processed products]]
+* [[MET Nordic|Post-processed products]]
   - [[Spatial grid|Post-processed-products#spatial-grid]]
   - [[Parameters|Post-processed-products#parameters]]
 * [[Examples]]
