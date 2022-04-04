@@ -18,6 +18,7 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 
 ![image.png](images/weather_forecast_folder.png)
 
+The 3 datasets covered in this documentation (MEPS, Arome Arctic and MET post-processed products) all have a latest and an archive folder. In the latest folder you find all the most recent forecasts and analysis. The archive folders are structured hierarchically by year, month and day of the month.
 
 For how to access the file itself see [Subsetting](#subsetting)
 
@@ -31,7 +32,7 @@ The content of the latest and archive catalogues per dataset are described here:
 - MET post-processed products: [latest and archive](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
 
 ## Subsetting <a name="subsetting"></a>
-Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved
+Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol2, python or fimex. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved.
 
 
 ### Subsetting using OPeNDAP web access form
