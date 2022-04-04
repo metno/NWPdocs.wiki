@@ -145,7 +145,7 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 ![png](Python_files/Python_5_1.png)
 
 
-### Finding nearest neighbour and reading timeseries for a lon,lat point
+### Plotting timeseries for a lon,lat point from its nearest-neighbour on the x y grid
 
 
 ```python
