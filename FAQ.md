@@ -2,7 +2,7 @@
 ### Archiving policy explained
 
 ### Are historical Yr forecasts available? 
-The [MET Nordic forecasts] ] https://github.com/metno/NWPdocs/wiki/Post-processed-products are very similar to the ones used on Yr. An archive of the exact forecasts from Yr is not available.
+The [MET Nordic forecasts](https://github.com/metno/NWPdocs/wiki/Post-processed-products) are very similar to the ones used on Yr. An archive of the exact forecasts from Yr is not available.
 
 ### Fimex: what is it?
 
