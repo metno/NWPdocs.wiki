@@ -112,7 +112,9 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 
 ![png](Python_files/Python_5_1.png)
 
-### Finding nearest neighbour and reading timeseries for a lon,lat point
+### Reading timeseries for the nearest neighbour of a lon,lat point
+
+In this example we plot a timeseries for a single point, defined by its latitude and longitude. As the data is is stored on the x y grid, one approach is to find the nearest neighbour of our point in lon,lat on the x y grid.
 
 ```python
 import netCDF4
@@ -151,7 +153,7 @@ plt.plot(times,temperatures);
 
 ## Plotting timeseries for a lon, lat point using xarray
 
-In this example we plot a timeseries for a single point, defined by its latitude and longitude. As the data is is stored on the x y grid, one approach is to find the nearest neighbour of our point in lon,lat on the x y grid.
+In this example we plot a timeseries for a single point, defined by its latitude and longitude, now using xarray. As the data is is stored on the x y grid, one approach is to first find the nearest neighbour of our point in lon,lat on the x y grid.
 
 ```python
 import xarray as xr
@@ -273,6 +275,8 @@ plt.gca().invert_yaxis()
 ![png](Vertical-cross-files_files/Vertical-cross-files_8_0.png)
 
 ## Wind direction obtained from x y wind
+
+In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need the wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
 ```python
     from netCDF4 import Dataset as NetCDFFile
