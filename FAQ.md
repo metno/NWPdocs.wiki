@@ -2,6 +2,10 @@
 
 ## Explaining archiving policy
 
+## Fimex: what is it?
+
+Link to [Fimex Homepage](https://wiki.met.no/fimex/start)
+
 ## Obtaining wind direction from x y wind
 
 In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
