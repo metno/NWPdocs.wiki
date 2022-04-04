@@ -92,10 +92,10 @@ In previous versions of the post-processing chain we used:
 * [Adopting Citizen Observations in Operational Weather Prediction](https://journals.ametsoc.org/view/journals/bams/101/1/bams-d-18-0237.1.xml)
 TN Nipen, IA Seierstad, C Lussana, J Kristiansen, Ø Hov
 _Bulletin of the American Meteorological Society_ **101** (1), E43-E57
-* TITAN automatic spatial quality control of meteorological in-situ observations
+*  [TITAN automatic spatial quality control of meteorological in-situ observations](https://journals.ametsoc.org/view/journals/bams/101/1/bams-d-18-0237.1.xml)
 L Båserud, C Lussana, TN Nipen, IA Seierstad, L Oram, T Aspelien
 _Advances in Science and Research_ **17**, 153-163
-* Ensemble-based statistical interpolation with Gaussian anamorphosis for the spatial analysis of precipitation
+* [Ensemble-based statistical interpolation with Gaussian anamorphosis for the spatial analysis of precipitation](https://npg.copernicus.org/articles/28/61/2021/)
 C Lussana, TN Nipen, IA Seierstad, CA Elo  _Nonlinear Processes in Geophysics_, 2021
 
 
