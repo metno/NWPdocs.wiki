@@ -108,6 +108,10 @@ In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**,
     alph[:]=alpha
     rg.close()
 ```
+## What data do I want?
+
+First, determine your data source: [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS), [Arome-Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic) or [post-processed](https://github.com/metno/NWPdocs/wiki/Post-processed-products). Then, take a look at the available variables and see if any of them matches your purposes.
+
 ## What is an ensemble?
 
 Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere [Wikipedia]. MEPS is an ensemble prediction system for the Nordics.
