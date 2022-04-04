@@ -1,6 +1,8 @@
-# [Calculating model level height](https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height)
+## [Calculating model level height](https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height)
 
-# Obtaining wind direction from x y wind
+## Explaining archiving policy
+
+## Obtaining wind direction from x y wind
 
 In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
@@ -101,8 +103,13 @@ In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**,
     rg.close()
 ```
 
-# What is an ensemble?
+## What is an ensemble?
 
 Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere [Wikipedia]. MEPS is an ensemble prediction system for the Nordics.
 
-# [Which product is right for me?](https://github.com/metno/NWPdocs/wiki#which-product-is-right-for-me)
+## [Which product is right for me?](https://github.com/metno/NWPdocs/wiki#which-product-is-right-for-me)
+
+## Why does MEPS not allow whole file downloading on thredds?
+
+The files are too big. Please extract subsets, e.g. as in this [2D example](https://github.com/metno/NWPdocs/wiki/Python#retrieving-a-2d-slice).
+
