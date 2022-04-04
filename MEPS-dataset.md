@@ -2,6 +2,7 @@
 [MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview) <br>
 [MEPS parameters](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters) <br>
 [Archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy) <br>
+[Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset/_edit#differences-between-meps-and-arome-arctic) <br>
 [Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)
 
 ## About MEPS
@@ -74,6 +75,7 @@ air_temperature_pl: pressure levels. <br>
 The levels are defined in the variable ``pressure``
 
 
+
 ## Archive strategy 
 MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) as described above. Files are kept under MEPS latest for a few days.
 
@@ -81,6 +83,21 @@ Most of the files under archive are kept indefinitely, however after 16 months t
 meps\_det\_\*.nc on 03,09,15,21Z, i.e. control runs on intermediate cycles <br>
 meps\_lagged\_6\_h\_vc\_\*.nc on 06,12,18Z - vertical profiles/sections for all except 00Z cycle <br>
 meps\_det\_ppalgs\_\*.nc - all except 00Z <br>  
+
+
+
+## Differences between MEPS and AROME-Arctic
+In general, AA is following MEPS updates after some delay <br>
+The following list is explicit changes in AROME-Arctic which are NOT in MEPS:
+
+* (Domain and EPS settings)
+* Radar assimilation set to NO
+* STATNW = no (statistical cloud scheme) We have seen in 500m experiments that it provides a higher negative bias in low cloud cover in Svalbard.
+* SICE scheme 
+* xrimax = 0 in AA set to 0.4 in MEPS, Maximum allowed Richardson number in the surface layer
+* MODESEHS_OBS=0 in AA set to 1 in MEPS, Mode-S EHS
+* No MWHS2 in AA, FengYun-3C
+
 
 
 ## Domains
