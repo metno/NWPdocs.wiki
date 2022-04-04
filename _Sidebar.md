@@ -14,7 +14,7 @@
   - [[History of changes|post-proc-changelog]]
   - [[Known issues|post-proc-knowissues]]
 * [[Data access]]
-* [[Examples]]
+* Examples
   - [[Python]]
   - [[R]]
   - [[Tools]]
