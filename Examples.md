@@ -12,7 +12,7 @@ Here is an example in python of how to extract and plot weather data from the **
 
 ### Loading the data
 
-First, find the correct file for the time you are interested (checkout [files](https://github.com/metno/NWPdocs/wiki/Post-processed-files) and [data access](https://github.com/metno/NWPdocs/wiki/Data-access) for more information):
+First, find the correct file for the time you are interested in, here 2021/08/01. Checkout [files](https://github.com/metno/NWPdocs/wiki/Post-processed-files) and [data access](https://github.com/metno/NWPdocs/wiki/Data-access) for more information:
 
 ```python
 import numpy as np
@@ -20,16 +20,16 @@ import netCDF4
 
 filename = "https://thredds.met.no/thredds/dodsC/metpparchive/"+\
            "2021/08/01/met_analysis_1_0km_nordic_20210801T12Z.nc"
-file = netCDF4.Dataset(filename)
+ncfile   = netCDF4.Dataset(filename)
 ```
 
 ### Checking contents
 
-Next, print the information for the variables available in this file:
+Next, print the information for the variables available in this netcdf file:
 
 ```python
 
-for variable in file.variables:
+for variable in ncfile.variables:
     print(variable)
 ```
 
@@ -40,10 +40,10 @@ Then, the make a plot of a specific variable, extract the grid and the variable 
 ```python
 import matplotlib.pylab as plt
 
-latitudes   = file.variables["latitude" ][:]
-longitudes  = file.variables["longitude"][:]
+latitudes   = ncfile.variables["latitude" ][:]
+longitudes  = ncfile.variables["longitude"][:]
 timestep    = 0
-temperature = file.variables["air_temperature_2m"][timestep, :, :]
+temperature = ncfile.variables["air_temperature_2m"][timestep, :, :]
 
 plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
@@ -61,11 +61,11 @@ import pyproj
 import matplotlib.pyplot as plt
 
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
-file     = netCDF4.Dataset(filename,"r")
-print(file.variables["air_temperature_2m"].shape)
+ncfile   = netCDF4.Dataset(filename,"r")
+print(ncfile.variables["air_temperature_2m"].shape)
 timestep        = 0
 ensemble_member = 0
-print(file.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
+print(ncfile.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
 
 
 ```
@@ -91,7 +91,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
-file = netCDF4.Dataset(filename,"r")
+ncfile   = netCDF4.Dataset(filename,"r")
 
 lat = 60
 lon = 10
@@ -101,15 +101,16 @@ proj = pyproj.Proj(file.variables["projection_lambert"].proj4)
 X,Y = proj(lon,lat)
 
 # Find nearest neighbour
-x = file.variables["x"][:]
-y = file.variables["y"][:]
+x = ncfile.variables["x"][:]
+y = ncfile.variables["y"][:]
 
 Ix = np.argmin(np.abs(x - X))
 Iy = np.argmin(np.abs(y - Y))
 
-times = file.variables["time"][:]
 ensemble_member = 0
-temperatures = file.variables["air_temperature_2m"][:,0,ensemble_member,Iy,Ix]
+
+times        = ncfile.variables["time"][:]
+temperatures = ncfile.variables["air_temperature_2m"][:,0,ensemble_member,Iy,Ix]
 
 plt.plot(times,temperatures);
 ```

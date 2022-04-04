@@ -49,7 +49,7 @@ Following are some examples of how to access the files from the thredds-server u
 
 ### Subsetting using OPeNDAP web access form
 
-
+![image.png](images/opendap.png)
 
 ### Subsetting using NetCDF libraries
 See [Python](https://github.com/metno/NWPdocs/wiki/Python), guides will be added for R and (maybe) a lower level (C-type) language
