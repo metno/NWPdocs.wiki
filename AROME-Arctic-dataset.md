@@ -8,7 +8,7 @@
 
 
 ## About AROME-Arctic
-[About AROME-Arctic](https://www.met.no/en/projects/The-weather-model-AROME-Arctic)
+There is a dedicated AROME-Arctic page on met.no: [About AROME-Arctic](https://www.met.no/en/projects/The-weather-model-AROME-Arctic)
 
 
 ## AROME-Arctic file overview
