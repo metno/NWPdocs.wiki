@@ -131,6 +131,16 @@ temperature = file.variables["air_temperature_2m"][timestep, :, :]
 plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
+## References 
+
+* Adopting citizen observations in operational weather prediction
+TN Nipen, IA Seierstad, C Lussana, J Kristiansen, Ø Hov
+Bulletin of the American Meteorological Society 101 (1), E43-E57
+* TITAN automatic spatial quality control of meteorological in-situ observations
+L Båserud, C Lussana, TN Nipen, IA Seierstad, L Oram, T Aspelien
+Advances in Science and Research 17, 153-163
+* Ensemble-based statistical interpolation with Gaussian anamorphosis for the spatial analysis of precipitation
+C Lussana, TN Nipen, IA Seierstad, CA Elo - Nonlinear Processes in Geophysics, 2021
 
 
 More information
