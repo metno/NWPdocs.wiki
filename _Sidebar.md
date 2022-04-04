@@ -9,7 +9,4 @@
 * [[AROME Arctic dataset]]
 * [[MET Nordic dataset|Post-processed products]]
 * [[Examples]]
-  - [[Post-processed data|Examples#simple-extraction-of-post-processed-data]] 
-  - [[MEPS lower level python|Examples#extracting-data-from-meps-through-opendap-using-lower-level-python-modules]]
-  - [[MEPS with xarray|Examples#using-higher-level-python-modules-xarray]]
 * [[FAQ]]
