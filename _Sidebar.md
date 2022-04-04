@@ -11,7 +11,6 @@
   - [[Spatial grid|Post-processed-products#spatial-grid]]
 * Examples
   - [[Python]]
-  - [[R]]
   - [[Tools]]
 * [[FAQ]]
   - [[Calculating model-level height]]
