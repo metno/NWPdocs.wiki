@@ -107,3 +107,4 @@ In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**,
 
 Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere [Wikipedia]. MEPS is an ensemble prediction system for the Nordics.
 
+# [Which product is right for me?](https://github.com/metno/NWPdocs/wiki#which-product-is-right-for-me)
