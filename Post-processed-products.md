@@ -8,8 +8,7 @@ The Nordic post-processed products consists of products that describe the curren
 
 The forecast fields are used operationally on yr.no.
 
-Spatial grid
-------------
+## Spatial grid
 
 The grid has a spacing of 1km. The coordinate reference system used is Lambert conformal conic and the proj4 string is
 ```+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06```.
@@ -27,6 +26,8 @@ We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to W
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
 
+# History 
+
 * First release of the _operational MET Nordic_ datasets in 2018. No significant variations since then.
 * _MET Nordic archive version 1_ . First release in June 2019. No significant variations since then.
 * _MET Nordic archive version 2_ . First release in August 2020. No significant variations since then.
@@ -36,9 +37,7 @@ We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to W
         * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
         * Extend the time period covered by the dataset up to December 2019.
 
-
-Files
-------------
+## Files
 
 The files are organized as follows. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 1** folder contains analyses for Autumn 2013 to Winter 2018. The **Archive/Rerun version 2** folder a recently rerun of analyses for Autumn 2013 to Spring 2020.
 
