@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 The Nordic post-processed products consists of products that describe the current weather and in the past (analyses) and our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from professional stations, citizen stations, and radar. These products are **deterministic**, that is they contain only a single realization of the weather.
 
@@ -75,7 +75,8 @@ Here are the variables that are available in the dataset. The starting point is 
 | relative_humidity_2m | Instantaneous relative humidity at 2 m. Nearest neighbour. |
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. Nearest neighbour. |
 | integral_of_surface_down... | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
-| cloud_area_fraction | Fraction of sky covered by cloud. Nearest neighbour. |
+| integral_of_surface_downwelling_longwave_flux_in_air_wrt_time | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
+| cloud_area_fraction | Fraction of sky covered by cloud. Nearest neighbour. 
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
