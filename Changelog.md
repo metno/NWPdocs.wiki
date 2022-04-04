@@ -1,3 +1,6 @@
+## 2022.03.15 (AROME-Arctic production change)
+AROME-Arctic production is changed to more closely mirror the file structure of MEPS. Please see more details here: https://status.met.no/incidents/9c3b4lkqy77r
+
 ## 2021.05.05 (AROME-Arctic upgraded to cy43)
 AROME-Arctic will upgrade to cy43 on 05. May 2021 from the 06z cycle. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are in line with the documentation from MEPS which are described [here](https://github.com/metno/NWPdocs/blob/master/documents/MEPS_update_cy43.pdf). For AROME-Arctic, the changes in output files are as follows:
 * surfex: Several parameters added
