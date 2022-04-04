@@ -101,6 +101,7 @@ C Lussana, TN Nipen, IA Seierstad, CA Elo  _Nonlinear Processes in Geophysics_, 
 
 More information
 ----------------
+Please put all on cc 
 
 Ivar Seierstad (ivaras@met.no)
 Thomas Nipen (thomasn@met.no)
