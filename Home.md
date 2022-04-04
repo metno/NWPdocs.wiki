@@ -5,7 +5,7 @@ We provide forecast data for the Nordics from our [thredds server](https://thred
 
 We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Prediction System ([**MEPS**](MEPS-dataset)) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. We store a wealth og information from the model, including ground field, surface fields, and fields throughout the atmosphere.  
 
-The second modelling system run by MET Norway is [**AROME-Arctic**](AROME-Arctic), which covers Svalbard and surrounding areas (the blue box in the map below). AROME-Arctic provides 1 single deterministic run for 66 h lead time and 2.5 km grid spacing.
+The second modelling system run by MET Norway is [**AROME-Arctic**](AROME-Arctic-dataset), which covers Svalbard and surrounding areas (the blue box in the map below). AROME-Arctic provides 1 single deterministic run for 66 h lead time and 2.5 km grid spacing.
 
 Finally, we provide [**MET Nordic dataset**](MET-Nordic-dataset), which includes a limited number of surface variables taken from MEPS but that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. MET Nordic covers the red box below. This product is produced on a grid with 1 km grid spacing and provides reference to as the MET Nordic Analysis and  MET Nordic forecast datasets.
 
