@@ -16,7 +16,7 @@ For MET Nordic, see [these references](MET-Nordic-dataset#references).
 
 ### Model level height: how to calculate?
 
-Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](Examples/Calculating-model-level-height).
+Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](Examples/#calculating-model-level-height).
 
 ### What data do I want?
 
@@ -38,7 +38,7 @@ The files are too big. Please extract subsets, e.g. as in this [2D example](http
 
 ### Wind direction obtained from x y wind
 
-In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following [python script](https://github.com/metno/NWPdocs/wiki/Wind-direction-obtained-from-x-y-wind:-python-code) calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
+In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following [python script](Examples/#wind-direction-obtained-from-x-y-wind) calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
 ### What are the height levels for low/medium/high clouds in MEPS?
 Low clouds (under 2000m)
