@@ -1,7 +1,7 @@
 [About MEPS](#about-meps) <br>
 [MEPS file overview](#meps-file-overview) <br>
 [MEPS parameters](#meps-parameters) <br>
-[Archive strategy](archive-strategy) <br>
+[Archive strategy](#archive-strategy) <br>
 [Differences between MEPS and AROME-Arctic](#differences-between-meps-and-arome-arctic) <br>
 [Domains](#domains) <br>
 [MEPS Changelog](#meps-changelog)
