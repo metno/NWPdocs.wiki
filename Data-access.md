@@ -1,9 +1,9 @@
-[How to access the latest weather forecast data from met.no](#How to access latest weather forecast data from met.no) <br>
-[Navigating Thredds](#Navigating Thredds) <br>
+[How to access the latest weather forecast data from met.no](#access) <br>
+[Navigating Thredds](#thredds) <br>
 [Subsetting](#Subsetting) <br>
 [NetCDF tools](#NetCDF tools) 
 
-# How to access latest weather forecast data from met.no
+# How to access latest weather forecast data from met.no <a name="access"></a>
 
 For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
 
@@ -12,7 +12,7 @@ The weather forecast model output is available as [NetCDF](https://www.unidata.u
 Note also, that all communication to the thredds-server at Met requires a HTTPS connection, any HTTP-request reply with http error code 410: ([410 Gone](https://tools.ietf.org/html/rfc7231#section-6.5.9)). 
 
 
-## Navigating Thredds
+## Navigating Thredds <a name="thredds"></a>
 
 When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html) directory, the following screen greets you:
 
