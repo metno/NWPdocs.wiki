@@ -26,7 +26,7 @@ We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to W
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
 
-### History 
+## History 
 
 * First release of the _operational MET Nordic_ datasets in 2018. No significant variations since then.
 * _MET Nordic archive version 1_ . First release in June 2019. No significant variations since then.
