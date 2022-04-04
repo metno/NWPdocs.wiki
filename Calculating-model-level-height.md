@@ -53,16 +53,7 @@ height_at_k.isel(hybrid=0).plot()
 
 
 
-
-    <matplotlib.collections.QuadMesh at 0x7f916240aaf0>
-
-
-
-
 ![png](Calculating-model-level-height_files/Calculating-model-level-height_2_1.png)
 
 
 
-```python
-
-```
