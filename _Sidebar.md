@@ -3,7 +3,6 @@
   - [[Files|MEPS-files]]
   - [[Parameters|MEPS-parameters]]
   - [[Archive strategy|MEPS-archive]]
-  - [[Known issues|MEPS-issues]]
   - [[Changelog|changelog]]
   - [[Differences between MEPS and AROME-Arctic|MEPS-AA-differences]]
 * [[AROMEArctic]]
@@ -22,4 +21,3 @@
   - [[What is an ensemble]]
   - [[From x y wind to wind direction]]
   - [[Calculating model-level height]]
-* [[Change log]]
