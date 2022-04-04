@@ -1,6 +1,6 @@
 [How to access the latest weather forecast data from met.no](#access) <br>
 [Navigating Thredds](#thredds) <br>
-[Subsetting](#Subsetting) <br>
+[Accessing files](#acessingfiles) <br>
 [NetCDF tools](#netcdftools) <br> 
 
 # How to access latest weather forecast data from met.no <a name="access"></a>
@@ -20,7 +20,7 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 
 The 3 datasets covered in this documentation (MEPS, Arome Arctic and MET post-processed products) all have a latest and an archive folder. In the latest folder you find all the most recent forecasts and analysis. The archive folders are structured hierarchically by year, month and day of the month.
 
-For how to access the file itself see [Subsetting](#subsetting)
+![image.png](images/thredds_archive.png)
 
 The content of the latest and archive catalogues per dataset are described here:
 
@@ -31,8 +31,8 @@ The content of the latest and archive catalogues per dataset are described here:
 
 - MET post-processed products: [latest and archive](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
 
-## Subsetting <a name="subsetting"></a>
-Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol2, python or fimex. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved.
+## Acessing files <a name="accessingfiles"></a>
+Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol2, python or Fimex. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved.
 
 
 ### Subsetting using OPeNDAP web access form
@@ -47,7 +47,7 @@ In this interface you can select the variables you want to download. In the exam
 
 It updates the URL at in the Data URL field, which you can then use to access the subset of the data. 
 
-### Subsetting using NetCDF libraries'
+### Subsetting using NetCDF libraries
 Some python examples how to access the files are found in: [Examples](https://github.com/metno/NWPdocs/wiki/Examples).
 
 ### Subsetting using Fimex
