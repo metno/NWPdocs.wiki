@@ -20,14 +20,12 @@ For how to access the file itself see [Subsetting](#subsetting)
 
 The content of the latest and archive catalogues per dataset are described here:
 
-- MetCoOp Ensemble Prediction System (MEPS): 
-**  [latest](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-latest-catalogue)
-**  [archive](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-archive-catalogue)
+- MetCoOp Ensemble Prediction System (MEPS): [latest](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-latest-catalogue) and [archive](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-archive-catalogue)
 
 
-- [MET AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
+- MET AROME Arctic: [latest and archive](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
 
-- [MET post-processed products](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
+- MET post-processed products: [latest and archive](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
 
 ## Subsetting <a name="subsetting"></a>
 Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved
