@@ -108,7 +108,8 @@ L Båserud, C Lussana, TN Nipen, IA Seierstad, L Oram, T Aspelien
 _Advances in Science and Research_ **17**, 153-163
 * [Ensemble-based statistical interpolation with Gaussian anamorphosis for the spatial analysis of precipitation](https://npg.copernicus.org/articles/28/61/2021/)
 C Lussana, TN Nipen, IA Seierstad, CA Elo  _Nonlinear Processes in Geophysics_, 2021
-Lussana, C, Seierstad, IA, Nipen, TN, Cantarello, L. Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations. Q J R Meteorol Soc. 2019; 145: 3626– 3643. https://doi.org/10.1002/qj.3646
+* [Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations](https://doi.org/10.1002/qj.3646)
+Lussana, C, Seierstad, IA, Nipen, TN, Cantarello, L.  _Q J R Meteorol Soc._, 2019
 
 
 More information
