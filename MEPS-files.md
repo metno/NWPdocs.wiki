@@ -1,8 +1,28 @@
 ## MEPS file overview 
 Files are structured in a [latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue with most recent files, and the [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). 
 
-### Example files in archive: ###
-TO BE UPDATED
+File name convention: <br>
+\<model>\_\<form>\_\<resolution>\_\<DTG of forecast>.\<type> <br>
+\<form> is "det" for Control member output, or "lagged_6h_subset\/latest" for 6 hour lagged ensemble output.
 
-### About file structure ###
-TO BE UPDATED
+### Contents of MEPS latest catalogue ###
+Unless otherwise specified, the file is only available as ncml.
+
+* xxxx_latest.nc
+  * Link to the latest available output, where applicable. Not compatible with ncml.
+* meps_det_2_5km_YYYYMMDDThhZ.ncml
+  * Output from Control member. Contains most forecast parameters on surface, model level and pressure levels
+* meps_lagged_6_h_subset_2_5km_YYYYMMDDThhZ.ncml
+  * Output from ensemble. Contains several surface parameters, and some pressure level parameters. Updated every 3 hours.
+* meps_lagged_6_h_latest_2_5km_YYYYMMDDThhZ.nc
+  * Output from ensemble. Contains a bare minimum of surface parameters. Updated every hour.
+  * Available as ncml or nc. 
+* meps_det_vc_2_5km_YYYYMMDDThhZ.nc
+  * Output from Control member. Contains vertical profiles and cross sections. NOT output on structured grid.
+  * Available as ncml or nc.
+* meps_lagged_6_h_vc_2_5km_YYYYMMDDThhZ.ncml
+  * Output from ensemble. Contains vertical profiles and cross sections.
+* meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
+  * Contains output for lightning related products (thunderstorm_index_combined and helicopter_triggered_index)
+* meps_det_ppalgs_2_5km_YYYYMMDDThhZ.ncml
+  * To be phased out.
