@@ -1,6 +1,4 @@
-# Calculating model level height
-
-Link to separate page
+# [Calculating model level height][https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height]
 
 # Obtaining wind direction from x y wind
 
