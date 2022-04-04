@@ -129,3 +129,10 @@ Fra 4. februar 2020 endret MEPS kjøremønster. Dette medførte at filer ble end
 
 **Hvorfor gjøres endringen?**<br>
 MEPS har frem til nå kjørt med 10 medlemmer med lange terminer fire ganger i døgnet (00,06,12,18). Dette har medført en ujevn fordeling av regneressurser på tungregnemaskinen gjennom døgnet. Derfor har man bestemt å endre til en mer kontinuerlig kjørerutine der det kjøres fem medlemmer hver time. Alle medlemmer kjøres med 66 timers prognoselengde, slik at ensemble-filene vil inneholde 30 medlemmer, der noen er lagget opptil 6 timer. Kontrollmedlemmet vil ikke være lagget. Med det økte antall medlemmer og domene er det ikke lenger mulig å arkivere like mye som vi gjør idag, derfor gjennomfører vi denne reorganiseringen.
+
+## References
+
+Frogner, I‐L, Singleton, AT, Køltzow, MØ, Andrae, U. Convection‐permitting ensembles: Challenges related to their design and use. Q J R Meteorol Soc. 2019; 1– 17. https://doi.org/10.1002/qj.3525
+AROME MetCoOp reference:
+
+Müller, M., M. Homleid, K. Ivarsson, M.A. Køltzow, M. Lindskog, K.H. Midtbø, U. Andrae, T. Aspelien, L. Berggren, D. Bjørge, P. Dahlgren, J. Kristiansen, R. Randriamampianina, M. Ridal, and O. Vignes, 2017: AROME-MetCoOp: A Nordic Convective-Scale Operational Weather Prediction Model. Wea. Forecasting, 32, 609–627, https://doi.org/10.1175/WAF-D-16-0099.1
