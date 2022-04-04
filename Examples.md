@@ -1,8 +1,8 @@
 On this page we present a number of examples for basic data extraction and frequently raised issues. All examples are coded in Python.
 
-[Plotting a variable](Examples#simple-extraction-of-post-processed-data) <br>
-[Extracting 2D data](Examples#extracting-meps-data-through-opendap-using-lower-level-python-modules) <br>
-[Extracting 2D data with xarray](Examples#using-xarray) <br>
+[Extracting and plotting a variable](Examples#extracting-and-plotting-a-variable) <br>
+[Retrieving a 2D slice](Examples#retrieving-a-2D-slice) <br>
+[Retrieving a 2D slice with xarray](Examples#retrieving-a-2D-slice-using-xarray) <br>
 [Vertical cross files](Examples#Vertical-cross-files) <br>
 [Calculating model level height](Examples#Calculating-model-level-height) <br>
 
@@ -14,7 +14,7 @@ For these examples, you will need to have the following packages installed, e.g.
 pip install matplotlib netCDF4 numpy pyproj xarray
 ```
 
-## Simple extraction of post-processed data
+## Extracting and plotting a variable
 
 Here is an example in python of how to extract and plot weather data from the **MET Nordic Analysis** dataset, more precisely **air temperature** at 2 m height.
 
@@ -31,7 +31,7 @@ filename = "https://thredds.met.no/thredds/dodsC/metpparchive/"+\
 ncfile   = netCDF4.Dataset(filename)
 ```
 
-### Checking contents
+### Checking the content of the NetCDF file:
 
 Next, print the information for the variables available in this netcdf file:
 
@@ -88,6 +88,30 @@ Output on the screen:
 
 The dimensionality of the variable is for (time,z_level,ensemble_members,y,x)
 
+
+## Retrieving a 2D slice using _xarray_
+
+xarray is a higher level Python module. Among others, it automatically adds labels to the plots.
+
+```python
+import xarray as xr
+
+filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
+file = xr.open_dataset(filename)
+print( file.air_temperature_2m.shape)
+timestep = 0
+ensemble_member = 0
+file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).plot();
+
+
+```
+
+    (62, 1, 30, 1069, 949)
+
+
+
+![png](Python_files/Python_5_1.png)
+
 ### Finding nearest neighbour and reading timeseries for a lon,lat point
 
 ```python
@@ -123,30 +147,6 @@ plt.plot(times,temperatures);
 
 
 ![png](Python_files/Python_3_0.png)
-
-
-## Retrieving a 2D slice using _xarray_
-
-xarray is a higher level Python module. Among others, it automatically adds labels to the plots.
-
-```python
-import xarray as xr
-
-filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
-file = xr.open_dataset(filename)
-print( file.air_temperature_2m.shape)
-timestep = 0
-ensemble_member = 0
-file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).plot();
-
-
-```
-
-    (62, 1, 30, 1069, 949)
-
-
-
-![png](Python_files/Python_5_1.png)
 
 
 ## Plotting timeseries for a lon, lat point using xarray
