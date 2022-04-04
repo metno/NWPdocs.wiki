@@ -34,7 +34,7 @@ VC files are vertical cross-files, which can be extracted as in this [example](E
 
 ### Why does MEPS not allow whole file downloading on thredds?
 
-The files are too big. Please extract subsets, e.g. as in this [2D example](https://github.com/metno/NWPdocs/wiki/Python#retrieving-a-2d-slice).
+The files are too big. Please extract subsets, e.g. as in this [2D example](Examples#retrieving-a-2d-slice) or this [2D example with _xarray_](Examples#retrieving-a-2d-slice_with_xarray).
 
 ### Wind direction obtained from x y wind
 
