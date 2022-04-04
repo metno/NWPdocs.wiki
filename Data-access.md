@@ -1,6 +1,6 @@
 [How to access the latest weather forecast data from met.no](#access) <br>
 [Navigating Thredds](#thredds) <br>
-[Accessing files](#acessingfiles) <br>
+[Accessing files](#accessingfiles) <br>
 [NetCDF tools](#netcdftools) <br> 
 
 # How to access latest weather forecast data from met.no <a name="access"></a>
