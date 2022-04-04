@@ -4,7 +4,8 @@
 [Archive strategy](#archive-strategy) <br>
 [Differences between MEPS and AROME-Arctic](#differences-between-meps-and-arome-arctic) <br>
 [Domains](#domains) <br>
-[MEPS Changelog](#meps-changelog)
+[MEPS Changelog](#meps-changelog) <br>
+[References](#references)
 
 
 ## About MEPS
