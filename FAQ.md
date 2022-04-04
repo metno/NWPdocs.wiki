@@ -8,6 +8,12 @@ The [MET Nordic forecasts](https://github.com/metno/NWPdocs/wiki/Post-processed-
 
 Link to [Fimex Homepage](https://wiki.met.no/fimex/start)
 
+### How to cite the datasets
+
+For MEPS, see [these references](MEPS-dataset#references).
+For Arome-Arctic, see [these references](AROME-Arctic-dataset#references).
+For MET Nordic, see [these references](MET-Nordic-dataset#references).
+
 ### Model level height: how to calculate?
 
 Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](https://github.com/metno/NWPdocs/wiki/Calculating-model-level-height).
