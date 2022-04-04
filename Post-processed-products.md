@@ -89,7 +89,7 @@ In previous versions of the post-processing chain we used:
 
 ## References 
 
-* 
+* Adopting Citizen Observations in Operational Weather Prediction
 TN Nipen, IA Seierstad, C Lussana, J Kristiansen, Ø Hov
 _Bulletin of the American Meteorological Society_ **101** (1), E43-E57
 * TITAN automatic spatial quality control of meteorological in-situ observations
