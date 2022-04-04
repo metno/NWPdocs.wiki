@@ -1,3 +1,47 @@
+## MEPS file overview 
+Files are structured in a [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue with most recent files, and the [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). 
+
+File name convention: <br>
+\<model>\_\<form>\_\<resolution>\_\<DTG of forecast>.\<type> <br>
+\<form> is "det" for Control member output, or "lagged_Xh_subset\/latest" for X hour lagged ensemble output.
+
+### Contents of MEPS latest catalogue ###
+Unless otherwise specified, the file is only available as ncml.
+
+* xxxx_latest.nc
+  * Link to the latest available output, where applicable. Not compatible with ncml.
+* meps_det_2_5km_YYYYMMDDThhZ.ncml
+  * Output from Control member. Contains most forecast parameters on surface, model level and pressure levels
+* meps_lagged_6_h_subset_2_5km_YYYYMMDDThhZ.ncml
+  * Output from ensemble. Contains several surface parameters, and some pressure level parameters. Updated every 3 hours.
+* meps_lagged_6_h_latest_2_5km_YYYYMMDDThhZ.nc
+  * Output from ensemble. Contains a bare minimum of surface parameters. Updated every hour.
+  * Available as ncml or nc. 
+* meps_det_vc_2_5km_YYYYMMDDThhZ.nc
+  * Output from Control member. Contains vertical profiles and cross sections. NOT output on structured grid.
+  * Available as ncml or nc.
+* meps_lagged_6_h_vc_2_5km_YYYYMMDDThhZ.ncml
+  * Output from ensemble. Contains vertical profiles and cross sections.
+* meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
+  * Contains output for lightning related products (thunderstorm_index_combined and helicopter_triggered_index)
+* meps_det_ppalgs_2_5km_YYYYMMDDThhZ.ncml
+  * To be phased out.
+* archive
+  * Link to the latest files added to MEPS archive, including static url for the latest files.
+
+### Contents of MEPS archive catalogue ###
+All files available as NetCDF
+* meps_det_2_5km_YYYYMMDDThhZ.nc
+  * Updated every 3 hours
+* meps_lagged_6_h_subset_2_5km_YYYYMMDDThhZ.nc
+  * Updated every 6 hours
+* meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
+* meps_det_ppalgs_2_5km_YYYYMMDDThhZ.nc
+
+
+
+
+
 ## MEPS
 [About MEPS](https://drive.google.com/file/d/0B-SaEtrDE91WWEJoNkJiUm5TNzg/view)(to be updated)
 
