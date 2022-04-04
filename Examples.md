@@ -1,6 +1,7 @@
 [Post-processed MET Nordic data](Examples#simple-extraction-of-post-processed-data) <br>
 [MEPS with lower level python](Examples#extracting-data-from-meps-through-opendap-using-lower-level-python-modules) <br>
 [MEPS with xarray](Examples#using-higher-level-python-modules-xarray) <br>
+[Vertical ]() <br>
 
 ## Prerequisites
 
@@ -53,7 +54,7 @@ plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
-## Extracting data from MEPS through OPeNDAP, using _lower_ level python modules
+## Extracting MEPS data through OPeNDAP, using _lower_ level python modules
 
 ### Retrieving a 2D slice
 
@@ -124,6 +125,8 @@ plt.plot(times,temperatures);
 
 
 ## Using higher-level python modules: _xarray_
+
+xarray automatically adds labels to the plots.
 
 ### Retrieving a 2D slice
 
