@@ -4,7 +4,7 @@ Link to separate page
 
 # From x y wind to wind direction
 
-In the files you might find wind vectors such as x_wind_10m, y_wind_10m, but you need wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
+In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
 ```python
     from netCDF4 import Dataset as NetCDFFile
@@ -105,4 +105,5 @@ In the files you might find wind vectors such as x_wind_10m, y_wind_10m, but you
 
 # What is an ensemble?
 
+Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere [Wikipedia]. MEPS is an ensemble prediction system for the Nordics.
 
