@@ -11,8 +11,6 @@ Finally, we provide [**MET Nordic dataset**](MET-Nordic-dataset) (also known as 
 
 <a href="images/domainsshort.png"><img src="images/domainsshort.png" alt="drawing" width="200px"/></a>
 
-TODO: Add link to data accesss
-
 ## Which product is right for me?
 If you need data for basic surface parameters (temperature, precipitation, wind, humidity, pressure, incoming solar radiation), then use the **post-processed** dataset. If you need multiple ensemble realizations (to represent forecast uncertainty), or special weather parameters use the **MEPS** dataset. If you need data for the Arctic, use the **AROME Arctic** dataset.
 
