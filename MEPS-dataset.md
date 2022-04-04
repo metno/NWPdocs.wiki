@@ -1,9 +1,10 @@
-[About MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#about-meps)<br>
-[MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview)
+[About MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#about-meps) <br>
+[MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview) <br>
+[MEPS parameters](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters) <br>
+[Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#Domains)
 
 ## About MEPS
-The MetCoOp Ensemble Prediction System (MEPS) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. We store a wealth og information from the model, including ground field, surface fields, and fields throughout the atmosphere.
-
+The MetCoOp Ensemble Prediction System (MEPS) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. The control member is output with forecast leadtime of 66 hours. We store a wealth og information from the model, including ground field, surface fields, and fields throughout the atmosphere.
 
 ## MEPS file overview 
 Files are structured in a [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue with most recent files, and the [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). 
@@ -45,6 +46,32 @@ All files available as NetCDF
 * meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
 * meps_det_ppalgs_2_5km_YYYYMMDDThhZ.nc
 
+
+## MEPS parameters
+There is a wide range of parameters available in the output files. Below is an explanation for some of the parameters. For the others we refer to the metadata in the files themselves.
+
+### Precipitation type
+is an index integer value from 1 to 8:
+1. Drizzle
+2. Rain
+3. Sleet
+4. Snow
+5. Freezing drizzle
+6. Freezing rain
+7. Graupel
+8. Hail
+
+### Forecast reference time
+[CF convention definition](https://cfconventions.org/Data/cf-standard-names/current/build/cf-standard-name-table.html)
+
+The forecast reference time in NWP is the "data time", the time of the analysis from which the forecast was made. It is not the time for which the forecast is valid; the standard name of time should be used for that time.
+
+Sometimes also referred to as the model run time, the analysis time or generating time. A valid forecast for a given time can originate from different model runs the reference time together with the forecast time can uniquely identify a forecast step.
+
+***
+
+air_temperature_2m: temperature 2 meters above ground 
+air_temperature_pl: pressure levels. The levels are defined in the variable ``pressure``
 
 
 ## Domains
