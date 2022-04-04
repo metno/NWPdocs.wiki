@@ -68,10 +68,18 @@ The forecast reference time in NWP is the "data time", the time of the analysis 
 
 Sometimes also referred to as the model run time, the analysis time or generating time. A valid forecast for a given time can originate from different model runs the reference time together with the forecast time can uniquely identify a forecast step.
 
-***
+air_temperature_2m: temperature 2 meters above ground <br> 
+air_temperature_pl: pressure levels. <br>
+The levels are defined in the variable ``pressure``
 
-air_temperature_2m: temperature 2 meters above ground 
-air_temperature_pl: pressure levels. The levels are defined in the variable ``pressure``
+
+## Archive strategy 
+MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) as described above. Files are kept under MEPS latest for a few days.
+
+Most of the files under archive are kept indefinitely, however after 16 months the following files are removed (see [notification ticket](https://status.met.no/incidents/2z3n79hq5lgh): <br>
+meps\_det\_*.nc on 03,09,15,21Z, i.e. control runs on intermediate cycles <br>
+meps\_lagged\_6\_h\_vc\_*.nc on 06,12,18Z - vertical profiles/sections for all except 00Z cycle <br>
+meps\_det\_ppalgs\_*.nc - all except 00Z <br>  
 
 
 ## Domains
