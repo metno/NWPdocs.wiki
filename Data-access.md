@@ -4,10 +4,9 @@ This wiki is being changed very often, any missing information or unclear inform
 
 For messages on planned maintenance and incidents, consider subscribing to our [status page](https://status.met.no/).
 
-The weather forecast model output is available as [NetCDF](https://www.unidata.ucar.edu/software/netcdf/) files on https://thredds.met.no/thredds/metno.html and the files follow the [NetCDF/CF conventions](http://cfconventions.org/). This page also documents how to navigate and access the data archived here. This page also documents how to access subsets of these files (So as to not have to download multiple GB of data)
+The weather forecast model output is available as [NetCDF](https://www.unidata.ucar.edu/software/netcdf/) files on https://thredds.met.no/thredds/metno.html and the files follow the [NetCDF/CF conventions](http://cfconventions.org/). This page also documents how to navigate and access the data archived here. This page also documents how to access subsets of these files (to not have to download multiple GB of data)
 
 Note also, that all communication to the thredds-server at Met requires a HTTPS connection, any HTTP-request reply with http error code 410: ([410 Gone](https://tools.ietf.org/html/rfc7231#section-6.5.9)). 
-
 
 
 ## Navigating Thredds
@@ -19,25 +18,13 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 
 For how to access the file itself see [Subsetting](#subsetting)
 
-### MetCoOp Ensemble Prediction System (MEPS)
+The content of the latest and archive catalogues per dataset are described here:
 
-The content of the latest and archive catalogues are described here:
-[Meps files](https://github.com/metno/NWPdocs/wiki/MEPS-files)
+- [MetCoOp Ensemble Prediction System (MEPS)](https://github.com/metno/NWPdocs/wiki/MEPS-files)
 
+- [MET AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
 
-### MET AROME Arctic
-The content of the latest and archive catalogues are described here: [AROME Arctic files](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
-
-### MET Nordic dataset
-The content of the latest and archive catalogues are described here: [MET Nordic files](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
-
-### Other products
-
-This includes ocean-modeldata and others. Will be explained more (Currently explained on: https://drive.google.com/file/d/0B3vvF5TQcILySGZEX1ViY2VlYms/view)
-
-### Old forecast products
-
-The title says it all: these are products that were produced as part of the daily operation but now kept for archiving. Currently explained on: https://drive.google.com/file/d/0B-SaEtrDE91WWDkzY3dpZlU1V00/view
+- [MET post-processed products](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
 
 ## Subsetting <a name="subsetting"></a>
 Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved
