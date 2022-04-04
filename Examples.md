@@ -113,7 +113,7 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 
 ![png](Python_files/Python_5_1.png)
 
-### Reading timeseries for the nearest neighbour of a lon,lat point
+## Plotting timeseries for the nearest neighbour of a lon,lat point
 
 In this example we plot a timeseries for a single point, defined by its latitude and longitude. As the data is is stored on the x y grid, one approach is to find the nearest neighbour of our point in lon,lat on the x y grid.
 
