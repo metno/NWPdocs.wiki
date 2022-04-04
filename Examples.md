@@ -1,17 +1,14 @@
-Examples
-------------
-
 Here is an example in python of how to extract weather data from the MET Nordic Analysis dataset.
 
-
-## Prerequisites
+### Prerequisites
 
 In this example, you need the following packages:
+
 ```bash
 pip install numpy netCDF4 matplotlib
 ```
 
-## Loading the data
+### Loading the data
 
 First, find the correct file for the time you are interested (checkout [files](https://github.com/metno/NWPdocs/wiki/Post-processed-files) and [data access](https://github.com/metno/NWPdocs/wiki/Data-access) for more information):
 
@@ -23,7 +20,8 @@ filename = "https://thredds.met.no/thredds/dodsC/metpparchive/2021/08/01/met_ana
 file = netCDF4.Dataset(filename)
 ```
 
-## Checking contents
+### Checking contents
+
 ```python
 
 for variable in file.variables:
@@ -31,6 +29,7 @@ for variable in file.variables:
 ```
 
 ## Plotting air temperature
+
 ```python
 import matplotlib.pylab as plt
 
@@ -43,13 +42,8 @@ plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
 ```
 
+# Reading data through OPeNDAP, using _lower_ level python modules directly
 
-
-
-
-
-Here are examples in Python, which reads data using OPeNDAP
-# Using _lower_ level python modules directly
 ## Retrieving a 2D slice
 
 
