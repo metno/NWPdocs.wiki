@@ -21,8 +21,8 @@ For how to access the file itself see [Subsetting](#subsetting)
 The content of the latest and archive catalogues per dataset are described here:
 
 - MetCoOp Ensemble Prediction System (MEPS): 
-* [latest](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-latest-catalogue)
-* [archive](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-archive-catalogue)
+**  [latest](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-latest-catalogue)
+**  [archive](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-archive-catalogue)
 
 
 - [MET AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
