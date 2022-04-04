@@ -1,4 +1,7 @@
-This wiki is being changed very often, any missing information or unclear information is welcome as suggestions in the [issues-page](https://github.com/metno/NWPdocs/issues)
+[How to access the latest weather forecast data from met.no](#How to access latest weather forecast data from met.no) <br>
+[Navigating Thredds](#Navigating Thredds) <br>
+[Subsetting](#Subsetting) <br>
+[NetCDF tools](#NetCDF tools) 
 
 # How to access latest weather forecast data from met.no
 
