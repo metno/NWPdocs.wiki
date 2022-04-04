@@ -1,4 +1,9 @@
+[About MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#about-meps)
 [MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview)
+
+## About MEPS
+The MetCoOp Ensemble Prediction System (MEPS) covers Scandinavia and Finland (the green bounding box in the map below). MEPS provides 30 ensemble members every six hours with leadtimes out to 61 hours and a spatial grid spacing of 2.5 km. We store a wealth og information from the model, including ground field, surface fields, and fields throughout the atmosphere.
+
 
 ## MEPS file overview 
 Files are structured in a [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue with most recent files, and the [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). 
@@ -42,17 +47,7 @@ All files available as NetCDF
 
 
 
-
-
-## MEPS
-[About MEPS](https://drive.google.com/file/d/0B-SaEtrDE91WWEJoNkJiUm5TNzg/view)(to be updated)
-
-## Arome Arctic (AA)
-[About AROME-Arctic](https://www.met.no/en/projects/The-weather-model-AROME-Arctic)
-
 ## Domains
-
-
 Here are shown the domains for the different model outputs: 
 
 ![DomainMap](images/domainsshort.png)
