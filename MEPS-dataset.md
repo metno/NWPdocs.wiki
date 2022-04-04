@@ -1,7 +1,7 @@
 [About MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#about-meps) <br>
 [MEPS file overview](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview) <br>
 [MEPS parameters](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters) <br>
-[Archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy)
+[Archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy) <br>
 [Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)
 
 ## About MEPS
@@ -78,9 +78,9 @@ The levels are defined in the variable ``pressure``
 MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) as described above. Files are kept under MEPS latest for a few days.
 
 Most of the files under archive are kept indefinitely, however after 16 months the following files are removed (see [notification ticket](https://status.met.no/incidents/2z3n79hq5lgh): <br>
-meps\_det\_*.nc on 03,09,15,21Z, i.e. control runs on intermediate cycles <br>
-meps\_lagged\_6\_h\_vc\_*.nc on 06,12,18Z - vertical profiles/sections for all except 00Z cycle <br>
-meps\_det\_ppalgs\_*.nc - all except 00Z <br>  
+meps\_det\_\*.nc on 03,09,15,21Z, i.e. control runs on intermediate cycles <br>
+meps\_lagged\_6\_h\_vc\_\*.nc on 06,12,18Z - vertical profiles/sections for all except 00Z cycle <br>
+meps\_det\_ppalgs\_\*.nc - all except 00Z <br>  
 
 
 ## Domains
