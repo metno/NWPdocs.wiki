@@ -26,14 +26,10 @@ The content of the latest and archive catalogues are described here:
 
 
 ### MET AROME Arctic
-The content of the latest and archive catalogues are described here:
-[AROME Arctic files](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
+The content of the latest and archive catalogues are described here: [AROME Arctic files](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
 
-### MET post-processed products
-
-[MET Nordic files](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
-
-Described somewhat in [Post-processed products](https://github.com/metno/NWPdocs/wiki/Post-processed-products)
+### MET Nordic dataset
+The content of the latest and archive catalogues are described here: [MET Nordic files](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
 
 ### Other products
 
