@@ -3,7 +3,8 @@
 [MEPS parameters](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters) <br>
 [Archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy) <br>
 [Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#differences-between-meps-and-arome-arctic) <br>
-[Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains)
+[Domains](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#domains) <br>
+[MEPS Changelog](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-changelog)
 
 
 ## About MEPS
@@ -105,3 +106,26 @@ Here are shown the domains for the different model outputs:
 ![DomainMap](images/domainsshort.png)
 
 Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-product domain (Accessible as Postproduced).
+
+
+## MEPS Changelog
+### 2021.03.23 (MEPS upgraded to cy43)
+MEPS will upgrade to cy43 on March 23rd 2021. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are described [here](https://github.com/metno/NWPdocs/blob/master/documents/MEPS_update_cy43.pdf).  In case of extreme weather, the upgrade will be postponed.
+
+### 2020.02.03 - Current (MEPS)
+
+Fra 4. februar 2020 endret MEPS kjøremønster. Dette medførte at filer ble endret, og det ble endring i hva som arkiveres og hvordan. <br><br>
+**Endringer i grove trekk**
+* Domenet blir 20% større
+* Det kommer flere ensemble-medlemmer
+* Extracted, full og sfx filer erstattes med:
+  * En deterministisk fil (_det_) med alle parametre som oppdateres hver 3. time (arkiveres)
+  * En “latest” fil med et lite utplukk parametre fra hele ensemblet som oppdateres hver eneste time (arkiveres ikke)
+  * En “subset” fil med en god del parametre fra hele ensemblet, oppdateres hver 3. time (arkiveres hver 6. time)
+* Filer i latest-katalogen vil i stor grad endres til “ncml” filer. Disse kan ikke lenger lastes ned direkte, men må aksesseres via OPeNDAP. Ellers skal de fungere på samme måte som netcdf-filer, men er en overbygning som peker til flere nc-filer i bakgrunnen
+* pp-filer utgår. For post prosesserte produkter henviser vi til yr-produksjonen under MET post-processed products [Latest/](https://thredds.met.no/thredds/catalog/metpplatest/catalog.html) 
+* Vi arkiverer ikke lenger all informasjon fra alle ensemblemedlemmer. Vi gjør et utplukk i en "subset" fil som arkiveres hver 6. time. Merk spesielt at informasjon på modellflater kun arkiveres for kontrollmedlemmet, ikke for hele ensemblet
+* Parametere fra surfex vil få “SFX_” i starten av variabelnavnet
+
+**Hvorfor gjøres endringen?**<br>
+MEPS har frem til nå kjørt med 10 medlemmer med lange terminer fire ganger i døgnet (00,06,12,18). Dette har medført en ujevn fordeling av regneressurser på tungregnemaskinen gjennom døgnet. Derfor har man bestemt å endre til en mer kontinuerlig kjørerutine der det kjøres fem medlemmer hver time. Alle medlemmer kjøres med 66 timers prognoselengde, slik at ensemble-filene vil inneholde 30 medlemmer, der noen er lagget opptil 6 timer. Kontrollmedlemmet vil ikke være lagget. Med det økte antall medlemmer og domene er det ikke lenger mulig å arkivere like mye som vi gjør idag, derfor gjennomfører vi denne reorganiseringen.
