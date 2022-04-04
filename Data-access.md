@@ -67,7 +67,9 @@ Some basic receipts for installing and running the Fimex software for reading an
 
 
 
-## Commonly used tools for viewing and manipulating NetCDF files <a name="NetCDF tools"></a>
+## NetCDF tools <a name="NetCDF tools"></a>
+
+Commonly used tools for viewing and manipulating NetCDF files.
 
 - Ncdump
 
