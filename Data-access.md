@@ -19,13 +19,10 @@ When accesing the [Weather Forecasts](https://thredds.met.no/thredds/metno.html)
 ![image.png](images/weather_forecast_folder.png)
 
 The 3 datasets covered in this documentation (MEPS, Arome Arctic and MET post-processed products) all have a latest and an archive folder. In the latest folder you find all the most recent forecasts and analysis. The archive folders are structured hierarchically by year, month and day of the month.
-
 ![image.png](images/thredds_archive.png)
-
 The content of the latest and archive catalogues per dataset are described here:
 
 - MetCoOp Ensemble Prediction System (MEPS): [latest](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-latest-catalogue) and [archive](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#contents-of-meps-archive-catalogue)
-
 
 - MET AROME Arctic: [latest and archive](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset#arome-arctic-file-overview)
 
