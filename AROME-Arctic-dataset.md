@@ -1,4 +1,4 @@
-[AROME-Arctic changelog](#arome-arctic-changelog) <br>
+[About AROME-Arctic](#about-arome-arctic) <br>
 [AROME-Arctic file overview](#arome-arctic-file-overview) <br>
 [AROME-Arctic parameters](#arome-arctic-parameters) <br>
 [Archive strategy](#archive-strategy) <br>
@@ -6,10 +6,31 @@
 [Domains](#domains) <br>
 [AROME-Arctic Changelog](#arome-arctic-changelog)
 
+
 Duplicate info from https://github.com/metno/NWPdocs/wiki/MEPS-dataset
 
 ## About AROME-Arctic
 [About AROME-Arctic](https://www.met.no/en/projects/The-weather-model-AROME-Arctic)
+
+
+## AROME-Arctic file overview
+After 15th March 2022 these files are very similar to the MEPS production described [here](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview)
+
+
+## AROME-Arctic parameters
+Please see the [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-parameters)
+
+
+## AROME-Arctic archive strategy
+Please see [MEPS archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy)
+
+
+## Domains
+Here are shown the domains for the different model outputs: 
+
+![DomainMap](images/domainsshort.png)
+
+Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-product domain (Accessible as Postproduced).
 
 
 ## AROME-Arctic changelog
