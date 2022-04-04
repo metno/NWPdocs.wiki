@@ -1,5 +1,5 @@
 ## Calculating model level height
-Some files in e.g. [AROME-Arctic full files](https://thredds.met.no/thredds/dodsC/aromearcticarchive/2022/03/14/arome_arctic_full_2_5km_20220314T00Z.nc.html) have parameters on model levels, such as _"air\_temperature\_ml"_. The height of the model level is usually derived from the parameter _"geopotential\_ml"_, but some times this parameter might not be available. In the following we explain how to calculate this from available information in the file.
+Some files in e.g. [AROME-Arctic det files](https://thredds.met.no/thredds/dodsC/aromearcticlatest/archive/arome_arctic_det_2_5km_latest.nc.html) have parameters on model levels, such as _"air\_temperature\_ml"_. The height of the model level is usually derived from the parameter _"geopotential\_ml"_, but some times this parameter might not be available. In the following we explain how to calculate this yourselves from other information in the file.
 
 The model level coordinate is a hybrid that follows the ground near bottom, and gradually converts to pressure level coordinates higher in the atmosphere.
 The height of each model level depends on place and time (weather). Originally, the matter is made more complicated since the pressure is given on “half-levels” whereas T, u, v and q are on full levels; however, in the NetCDF output all parameters are given on full levels so we avoid this complication.
@@ -18,7 +18,51 @@ where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air),
 
 
 ```python
+import xarray
+import numpy as np
+
+
+opendap_url = "https://thredds.met.no/thredds/dodsC/aromearcticlatest/archive/arome_arctic_det_2_5km_latest.nc"
+ds = xarray.open_dataset(opendap_url).isel(time=0,height0=0)
+
+# Formula to calculate pressure from hybrid: p(n,k,j,i) = ap(k) + b(k)*ps(n,j,i)"
+ap = ds.ap
+b = ds.b
+surface_pressure = ds.surface_air_pressure
+
+# Note that k = 0 is top of atmosphere (ToA), and k = 64 is surface
+pressure_at_k = (ap + (b*surface_pressure))
+temperature_at_k = ds.air_temperature_ml
+R = 287.058
+g = 9.81
+
+height_at_k = xarray.full_like(pressure_at_k, fill_value=0)
+
+# Loop from surface to ToA (65 - 2 = 63, first non-surface level)
+for hybrid in range(len(height_at_k.hybrid)- 2 ,-1,-1):
+    height_at_k.values[hybrid,:,:] = (R*temperature_at_k.isel(hybrid=hybrid))/g  
+    height_at_k.values[hybrid,:,:] *= np.log((pressure_at_k.isel(hybrid = hybrid + 1)) / (pressure_at_k.isel(hybrid = hybrid)))
+    height_at_k.values[hybrid,:,:] += height_at_k.isel(hybrid=hybrid + 1)
+    
+```
+
+
+```python
+height_at_k.isel(hybrid=0).plot()
+```
 
 
 
 
+    <matplotlib.collections.QuadMesh at 0x7f916240aaf0>
+
+
+
+
+![png](Calculating-model-level-height_files/Calculating-model-level-height_2_1.png)
+
+
+
+```python
+
+```
