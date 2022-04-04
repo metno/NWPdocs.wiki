@@ -113,8 +113,8 @@ Lussana, C, Seierstad, IA, Nipen, TN, Cantarello, L. Spatial interpolation of tw
 
 More information
 ----------------
-You may find more information in the (closed issues)[https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed]. 
-Or open an (issue)[https://github.com/metno/NWPdocs/issues].
+You may find more information in the [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). 
+Or open an [issue](https://github.com/metno/NWPdocs/issues).
 
 If you want to send us a mail, please put all on cc 
 
