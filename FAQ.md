@@ -110,7 +110,7 @@ In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**,
 ```
 ## What data do I want?
 
-First, determine your data source: [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS), [Arome-Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic) or [post-processed](https://github.com/metno/NWPdocs/wiki/Post-processed-products). Then, take a look at the available variables and see if any of them matches your purposes.
+First, [determine your data source](https://github.com/metno/NWPdocs/wiki/FAQ#which-product-is-right-for-me): [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS), [Arome-Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic) or [post-processed](https://github.com/metno/NWPdocs/wiki/Post-processed-products). Then, take a look at the available variables and see if any of them matches your purposes.
 
 ## What is an ensemble?
 
