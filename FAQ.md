@@ -26,6 +26,10 @@ First, [determine your data source](https://github.com/metno/NWPdocs/wiki/FAQ#wh
 
 Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere [Source: Wikipedia]. MEPS is an ensemble prediction system for the Nordics.
 
+### What are VC files?
+
+VC files are vertical cross-files, which can be extracted as in this [example](Examples#Vertical-cross-files).
+
 ### [Which product is right for me?](https://github.com/metno/NWPdocs/wiki#which-product-is-right-for-me)
 
 ### Why does MEPS not allow whole file downloading on thredds?
