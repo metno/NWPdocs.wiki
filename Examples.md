@@ -422,7 +422,8 @@ height_at_k = xarray.full_like(pressure_at_k, fill_value=0)
 # Loop from surface to ToA (65 - 2 = 63, first non-surface level)
 for hybrid in range(len(height_at_k.hybrid)- 2 ,-1,-1):
     height_at_k.values[hybrid,:,:] = (R*temperature_at_k.isel(hybrid=hybrid))/g  
-    height_at_k.values[hybrid,:,:] *= np.log((pressure_at_k.isel(hybrid = hybrid + 1)) / (pressure_at_k.isel(hybrid = hybrid)))
+    height_at_k.values[hybrid,:,:] *= np.log((pressure_at_k.isel(hybrid = hybrid + 1)) / \
+                                             (pressure_at_k.isel(hybrid = hybrid)))
     height_at_k.values[hybrid,:,:] += height_at_k.isel(hybrid=hybrid + 1)
     
 ```
