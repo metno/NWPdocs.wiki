@@ -1,6 +1,7 @@
 [How to access the latest weather forecast data from met.no](#access) <br>
 [Navigating Thredds](#thredds) <br>
 [Accessing files](#accessingfiles) <br>
+[Automatic fetching](#automatic-fetching) <br>
 [NetCDF tools](#netcdftools) <br> 
 
 # How to access latest weather forecast data from met.no <a name="access"></a>
@@ -54,6 +55,11 @@ Being able to read GRIB data yourself, gives you the capacity to access gridded 
 
 Some basic receipts for installing and running the Fimex software for reading and interpolation GRIB2 files on Ubuntu are readily [available here](grib2fimex). 
 
+
+## Automatic fetching
+When setting up scripts for automatically fetch the latest available model output, we recommend parsing the catalogue.xml, not the html file. This will make it easy to discover when a new entry is added which can be accessed. 
+Example: 
+https://thredds.met.no/thredds/catalog/aromearcticlatest/latest/catalog.xml 
 
 
 ## NetCDF tools <a name="netcdftools"></a>
