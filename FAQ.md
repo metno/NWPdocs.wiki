@@ -1,5 +1,6 @@
 
 ### Archiving policy explained
+Please see details under the MEPS [archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy).
 
 ### Are historical Yr forecasts available? 
 The [MET Nordic forecasts](https://github.com/metno/NWPdocs/wiki/Post-processed-products) are very similar to the ones used on Yr. An archive of the exact forecasts from Yr is not available.
