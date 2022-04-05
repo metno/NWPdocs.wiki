@@ -23,6 +23,10 @@ Here is an example in python of how to extract and plot weather data from the **
 
 First, find the correct file for the time you are interested in, here 2021/08/01. Checkout [files](https://github.com/metno/NWPdocs/wiki/Post-processed-files) and [data access](https://github.com/metno/NWPdocs/wiki/Data-access) for more information:
 
+
+
+
+
 ```python
 import numpy as np
 import netCDF4
@@ -36,15 +40,41 @@ ncfile   = netCDF4.Dataset(filename)
 
 Next, print the information for the variables available in this netcdf file:
 
-```python
 
+
+
+```python
 for variable in ncfile.variables:
     print(variable)
 ```
 
+    ensemble_member
+    forecast_reference_time
+    projection_lcc
+    time
+    x
+    y
+    air_pressure_at_sea_level
+    air_temperature_2m
+    altitude
+    cloud_area_fraction
+    integral_of_surface_downwelling_shortwave_flux_in_air_wrt_time
+    land_area_fraction
+    latitude
+    longitude
+    precipitation_amount
+    relative_humidity_2m
+    wind_direction_10m
+    wind_speed_10m
+
+
+
 ### Plotting air temperature
 
 Then, the make a plot of a specific variable, extract the grid and the variable data. Choose the timestep for the hour you want, in accordance with the time variable.
+
+
+
 
 ```python
 import matplotlib.pylab as plt
@@ -56,11 +86,20 @@ temperature = ncfile.variables["air_temperature_2m"][timestep, :, :]
 
 plt.pcolormesh(longitudes, latitudes, temperature)
 plt.show()
+
+
 ```
+
+
+![png](Examples_files/Examples_5_0.png)
+
 
 ## Retrieving a 2D slice
 
 Here we present an example to extract 2D data through OPeNDAP, using lower level python modules. For extracting MEPS data, in contrast to MET Nordic data, the ensemble member has to be specified in addition to the timestep. We will extract the temperature field at screen level, which is only defined for a single height level, and therefore its spatial dimensions are x and y. 
+
+
+
 
 ```python
 import netCDF4
@@ -69,40 +108,41 @@ import matplotlib.pyplot as plt
 
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
 ncfile   = netCDF4.Dataset(filename,"r")
+# Print the shape of the dimensions (time,z_level,ensemble_members,y,x)
 print(ncfile.variables["air_temperature_2m"].shape)
+
 timestep        = 0
 ensemble_member = 0
+# Print the 2D-slice to output
 print(ncfile.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
 
-
 ```
-Output on the screen:
 
     (62, 1, 30, 1069, 949)
-    [[289.16177 289.2067  289.22916 ... 287.5392  287.61978 287.69107]
-     [289.16617 289.18863 289.22476 ... 287.6017  287.6779  287.75406]
-     [289.13492 289.17984 289.2111  ... 287.65543 287.7228  287.76773]
+    [[282.79193 282.81927 282.81927 ... 282.59467 282.5683  282.52826]
+     [282.8144  282.8144  282.82318 ... 282.53705 282.498   282.44916]
+     [282.78802 282.81927 282.82318 ... 282.45795 282.42767 282.35736]
      ...
-     [272.68716 272.7316  272.7814  ... 282.3478  282.57632 282.42838]
-     [272.63297 272.6691  272.7184  ... 281.91275 282.11002 282.01138]
-     [272.64664 272.64224 272.6735  ... 281.56754 281.68863 281.5226 ]]
-
-The dimensionality of the variable is for (time,z_level,ensemble_members,y,x)
+     [257.0429  257.1054  257.17084 ... 264.62396 264.88275 264.6855 ]
+     [256.9511  257.0302  257.09662 ... 264.2802  264.46967 264.35052]
+     [256.94623 256.9687  257.039   ... 264.08197 264.09564 263.831  ]]
 
 
 ## Retrieving a 2D slice using _xarray_
 
 xarray is a higher level Python module. Among others, it automatically adds labels to the plots.
 
+
+
 ```python
 import xarray as xr
 
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
-file = xr.open_dataset(filename)
-print( file.air_temperature_2m.shape)
+ncfile = xr.open_dataset(filename)
+print(ncfile.air_temperature_2m.shape)
 timestep = 0
 ensemble_member = 0
-file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).plot();
+ncfile.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).plot();
 
 
 ```
@@ -111,11 +151,17 @@ file.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).pl
 
 
 
-![png](Python_files/Python_5_1.png)
+![png](Examples_files/Examples_9_1.png)
+
+
 
 ## Plotting timeseries for the nearest neighbour of a lon,lat point
 
 In this example we plot a timeseries for a single point, defined by its latitude and longitude. As the data is is stored on the x y grid, one approach is to find the nearest neighbour of our point in lon,lat on the x y grid.
+
+
+
+
 
 ```python
 import netCDF4
@@ -128,7 +174,7 @@ ncfile   = netCDF4.Dataset(filename,"r")
 
 lat = 60
 lon = 10
-proj = pyproj.Proj(file.variables["projection_lambert"].proj4)
+proj = pyproj.Proj(ncfile.variables["projection_lambert"].proj4)
 
 # Compute projected coordinates of lat/lon point
 X,Y = proj(lon,lat)
@@ -149,12 +195,14 @@ plt.plot(times,temperatures);
 ```
 
 
-![png](Python_files/Python_3_0.png)
+![png](Examples_files/Examples_11_0.png)
 
 
 ## Plotting timeseries for a lon, lat point using xarray
 
 In this example we plot a timeseries for a single point, defined by its latitude and longitude, now using xarray. As the data is is stored on the x y grid, one approach is to first find the nearest neighbour of our point in lon,lat on the x y grid.
+
+
 
 ```python
 import xarray as xr
@@ -162,25 +210,41 @@ import pyproj
 
 
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
-file = xr.open_dataset(filename)
+ncfile = xr.open_dataset(filename)
 lat = 60
 lon = 10
+ensemble_member = 0
 proj = pyproj.Proj(file.projection_lambert.proj4)
 
 # Compute projected coordinates of lat/lon point
 X,Y = proj(lon,lat)
 
 # Find nearest neighbour and plot directly
-file.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensemble_member).plot();
+ncfile.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensemble_member).plot();
 
 ```
 
 
-![png](Python_files/Python_7_0.png)
+    ---------------------------------------------------------------------------
+
+    NameError                                 Traceback (most recent call last)
+
+    <ipython-input-7-b91c0d1b87c7> in <module>
+          8 lon = 10
+          9 ensemble_member = 0
+    ---> 10 proj = pyproj.Proj(file.projection_lambert.proj4)
+         11 
+         12 # Compute projected coordinates of lat/lon point
+
+
+    NameError: name 'file' is not defined
+
 
 ## Plotting vertical cross-sections and profiles
 
 This is an example recipe for the **VC-files** provided at thredds. The output will be a cross section with the vertical coordinate as one of the dimensions, or a vertical profile.
+
+
 
 ```python
 import xarray as xr
@@ -188,14 +252,11 @@ import matplotlib.pyplot as plt
 DS = xr.open_dataset("https://thredds.met.no/thredds/dodsC/meps25epsarchive/"+\
                      "2020/09/29/meps_lagged_6_h_vc_2_5km_20200929T00Z.nc")
 
-```
-
-
-```python
 # Decode from Latin1 due to æ,ø,å characters and print all vcross
 for name in DS.vcross_name.str.decode("latin1"):
     #print(name.values)
     pass
+
 ```
 
 
@@ -214,13 +275,10 @@ for nvcross, name in enumerate(DS.vcross_name.str.decode("latin1")):
         print(nvcross,scalar)
 ```
 
-    122 ENJS-ENZV
-    126 SOLA/STAVANGER - 01415/ENZV
-    145 VADSØ - ENVD
-
-
 It is important to note here that there are two types of vertical cross sections in the file: Route forecasts and vertical soundings:
 145 VADSØ - ENVD (note here that ENVD is the ICAO-code of Vadsø airport, so this is not a route forecast) is a vertical "sounding", whilst 122 ENJS-ENZV is a route forecast (Johan Sverdrup to Sola). The difference is seen in the vcross_bnds variable:
+
+
 
 
 ```python
@@ -235,9 +293,6 @@ if xvals[0] == xvals[1]:
 print(xvals)
 ```
 
-    [27781 27851]
-
-
 
 ```python
 DS.air_temperature_ml.isel(x=xvals,ensemble_member=0,time=0).plot(y="hybrid")
@@ -245,10 +300,6 @@ plt.title("Route ENJS - ENZV")
 plt.gca().invert_yaxis()
 
 ```
-
-
-![png](Vertical-cross-files_files/Vertical-cross-files_6_0.png)
-
 
 
 ```python
@@ -262,9 +313,6 @@ if xvals[0] == xvals[1]:
 print(xvals)
 ```
 
-    27874
-
-
 
 ```python
 DS.air_temperature_ml.isel(x=xvals,ensemble_member=0,time=0).plot(y="hybrid")
@@ -272,108 +320,107 @@ plt.title("Vertical profile - Vadsø airport - ENVD")
 plt.gca().invert_yaxis()
 ```
 
-
-![png](Vertical-cross-files_files/Vertical-cross-files_8_0.png)
-
 ## Wind direction obtained from x y wind
 
 In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**, but you need the wind direction. The following python script calculates the local grid rotation (alpha) which may be used to calculate the wind direction.
 
+
 ```python
-    from netCDF4 import Dataset as NetCDFFile
-    import math
-    #******************************************************************************
-    # This routine calculates the local grid rotation (alpha) from input file, 
-    # and writes to a separate output file.
-    # Formula:
-    #   alpha = atan2(dlatykm,dlonykm)*180/pi - 90)
-    #
-    # Wind direction relative to Earth (wdir) may later be calculated as follows:
-    #   wdir = alpha + 90-atan2(v,u)
-    # where u and v are model wind relative to model grid
-    #
-    #******************************************************************************
+from netCDF4 import Dataset as NetCDFFile
+import math
+#******************************************************************************
+# This routine calculates the local grid rotation (alpha) from input file, 
+# and writes to a separate output file.
+# Formula:
+#   alpha = atan2(dlatykm,dlonykm)*180/pi - 90)
+#
+# Wind direction relative to Earth (wdir) may later be calculated as follows:
+#   wdir = alpha + 90-atan2(v,u)
+# where u and v are model wind relative to model grid
+#
+#******************************************************************************
 
-    # In and outfiles
-    #url = "https://thredds.met.no/thredds/dodsC/meps25files/meps_det_extracted_2_5km_latest.nc"
-    infile = "https://thredds.met.no/thredds/dodsC/meps25epsarchive/"+\
-             "2016/11/29/meps_subset_2_5km_20161129T00Z.nc"
-    outfile = "alpha.nc"
+# In and outfiles
+#url = "https://thredds.met.no/thredds/dodsC/mepsoldarchive/meps_det_extracted_2_5km_latest.nc"
+infile = "https://thredds.met.no/thredds/dodsC/mepsoldarchive/"+\
+         "2016/11/29/meps_subset_2_5km_20161129T00Z.nc"
+outfile = "alpha.nc"
 
-    def distance(origin, destination):
-        """
-        (Source: https://stackoverflow.com/questions/19412462/
-                 getting-distance-between-two-points-based-on-latitude-longitude)
+def distance(origin, destination):
+    """
+    (Source: https://stackoverflow.com/questions/19412462/
+             getting-distance-between-two-points-based-on-latitude-longitude)
 
-        Calculate the Haversine distance.
+    Calculate the Haversine distance.
 
-        Parameters
-        ----------
-        origin : tuple of float
-            (lat, long)
-        destination : tuple of float
-            (lat, long)
+    Parameters
+    ----------
+    origin : tuple of float
+        (lat, long)
+    destination : tuple of float
+        (lat, long)
 
-        Returns
-        -------
-        distance_in_km : float
+    Returns
+    -------
+    distance_in_km : float
 
-        Examples
-        --------
-        >>> origin = (48.1372, 11.5756)  # Munich
-        >>> destination = (52.5186, 13.4083)  # Berlin
-        >>> round(distance(origin, destination), 1)
-        504.2
-        """
-        lat1, lon1 = origin
-        lat2, lon2 = destination
-        radius = 6371  # km
+    Examples
+    --------
+    >>> origin = (48.1372, 11.5756)  # Munich
+    >>> destination = (52.5186, 13.4083)  # Berlin
+    >>> round(distance(origin, destination), 1)
+    504.2
+    """
+    lat1, lon1 = origin
+    lat2, lon2 = destination
+    radius = 6371  # km
 
-        dlat = math.radians(lat2 - lat1)
-        dlon = math.radians(lon2 - lon1)
-        a = (math.sin(dlat / 2) * math.sin(dlat / 2) +
-             math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) *
-             math.sin(dlon / 2) * math.sin(dlon / 2))
-        c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
-        d = radius * c
+    dlat = math.radians(lat2 - lat1)
+    dlon = math.radians(lon2 - lon1)
+    a = (math.sin(dlat / 2) * math.sin(dlat / 2) +
+         math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) *
+         math.sin(dlon / 2) * math.sin(dlon / 2))
+    c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
+    d = radius * c
 
-        return d
+    return d
 
-    #*****************************************************************************
+#*****************************************************************************
 
-    nc = NetCDFFile(infile)       
+nc = NetCDFFile(infile)       
 
-    # Variables 
-    xx = nc.variables['x'][:]
-    yy = nc.variables['y'][:]
-    lat = nc.variables['latitude'][:]
-    lon = nc.variables['longitude'][:]
-    alpha=lat #Target matrix
+# Variables 
+xx = nc.variables['x'][:]
+yy = nc.variables['y'][:]
+lat = nc.variables['latitude'][:]
+lon = nc.variables['longitude'][:]
+alpha=lat #Target matrix
 
-    for j in range(0,yy.size-1):
-        for i in range(0,xx.size-1):
-            # Prevent out of bounds
-            if j==yy.size-1:
-                j1=j-1; j2=j
-            else:
-                j1=j; j2=j+1
-            if i==xx.size-1:
-                i1=i-1; i2=i
-            else:
-                i1=i; i2=i+1
+for j in range(0,yy.size-1):
+    for i in range(0,xx.size-1):
+        # Prevent out of bounds
+        if j==yy.size-1:
+            j1=j-1; j2=j
+        else:
+            j1=j; j2=j+1
+        if i==xx.size-1:
+            i1=i-1; i2=i
+        else:
+            i1=i; i2=i+1
 
-            dlatykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j2,i1],lon[j1,i1]])
-            dlonykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j1,i1],lon[j2,i1]])
+        dlatykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j2,i1],lon[j1,i1]])
+        dlonykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j1,i1],lon[j2,i1]])
 
-            alpha[j,i]=math.atan2(dlatykm,dlonykm)*180/math.pi - 90
+        alpha[j,i]=math.atan2(dlatykm,dlonykm)*180/math.pi - 90
 
-    # Make NetCDF file
-    rg = NetCDFFile(outfile, "w", format="NETCDF4")
-    x=rg.createDimension("x",xx.size)
-    y=rg.createDimension("y",yy.size)
-    alph=rg.createVariable("alpha","f4",("y","x"))
-    alph[:]=alpha
-    rg.close()
+# Make NetCDF file
+rg = NetCDFFile(outfile, "w", format="NETCDF4")
+x=rg.createDimension("x",xx.size)
+y=rg.createDimension("y",yy.size)
+alph=rg.createVariable("alpha","f4",("y","x"))
+alph[:]=alpha
+rg.close()
+
 ```
 
 ## Calculating model level height
@@ -386,13 +433,11 @@ The height of each model level depends on place and time (weather). Originally, 
 Pressure on the different model levels is given by p = a0 + b0*ps where a0 and b0 are constants in the NetCDF-file, and ps is surface pressure.
 Then one must integrate from ground up, approximately assuming hydrostatic balance (dp/dz = -air density * g).  The approximation of Z may be given by
 
-![\begin{align*}
-Z_k = Z_{k+1} + \frac{R T_k }{g} \cdot \ln \frac{p_{k+1}}{ p_k}
+\begin{align*} 
+Z_k = Z_{k+1} + \frac{R T_k }{g} \cdot \ln \frac{p_{k+1}}{ p_k} 
 \end{align*}
-](https://render.githubusercontent.com/render/math?math=%5Clarge+%5Ctextstyle+%5Cbegin%7Balign%2A%7D%0AZ_k+%3D+Z_%7Bk%2B1%7D+%2B+%5Cfrac%7BR+T_k+%7D%7Bg%7D+%5Ccdot+%5Cln+%5Cfrac%7Bp_%7Bk%2B1%7D%7D%7B+p_k%7D%0A%5Cend%7Balign%2A%7D%0A)
 
 where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), T is temperature in Kelvin (really virtual temperature, but T approximately) and p is pressure. The first Z from ground is of course 0.
-
 
 
 
@@ -419,18 +464,17 @@ g = 9.81
 
 height_at_k = xarray.full_like(pressure_at_k, fill_value=0)
 
+max_k = len(height_at_k.hybrid) -1
 # Compute the height of the lowest model level
-height_at_k.values[64,:,:] = (
-    np.log(surface_pressure / pressure_at_k.isel(hybrid=64))
-   *R*temperature_at_k.isel(hybrid=64))/g)
+height_at_k.values[max_k,:,:] = (R*temperature_at_k.isel(hybrid=max_k))/g  
+height_at_k.values[max_k,:,:] *= np.log(surface_pressure / (pressure_at_k.isel(hybrid = max_k)))
 
 # Loop over the rest of the model levels
-for hybrid in range(len(height_at_k.hybrid) - 2,-1,-1):
+for hybrid in range(max_k - 1,-1,-1):
     height_at_k.values[hybrid,:,:] = (R*temperature_at_k.isel(hybrid=hybrid))/g  
     height_at_k.values[hybrid,:,:] *= np.log((pressure_at_k.isel(hybrid = hybrid + 1)) / \
                                              (pressure_at_k.isel(hybrid = hybrid)))
     height_at_k.values[hybrid,:,:] += height_at_k.isel(hybrid=hybrid + 1)
-    
 ```
 
 
@@ -439,10 +483,6 @@ height_at_k.isel(hybrid=0).plot()
 ```
 
 
-
-![png](Calculating-model-level-height_files/Calculating-model-level-height_2_1.png)
-
-
-
-
-
+```python
+height_at_k.isel(hybrid=max_k).plot()
+```
