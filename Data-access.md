@@ -28,7 +28,7 @@ The content of the latest and archive catalogues per dataset are described here:
 
 - MET post-processed products: [latest and archive](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset#files)
 
-## Acessing files <a name="accessingfiles"></a>
+## Accessing files <a name="accessingfiles"></a>
 Following are some examples of how to access the files from the thredds-server using the [OPeNDAP](https://www.opendap.org/)-protocol2, python or Fimex. There is also an option to download using a HTTPS-Server, though this is not adviced due to the file sizes involved.
 
 
