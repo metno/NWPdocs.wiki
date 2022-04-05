@@ -401,7 +401,8 @@ import xarray
 import numpy as np
 
 
-opendap_url = "https://thredds.met.no/thredds/dodsC/aromearcticlatest/archive/arome_arctic_det_2_5km_latest.nc"
+opendap_url = "https://thredds.met.no/thredds/dodsC/aromearcticlatest/"+\
+              "archive/arome_arctic_det_2_5km_latest.nc"
 #Ask for time=0 to make the calculation smaller, height0=0 to remove the 4th dimension
 ds = xarray.open_dataset(opendap_url).isel(time=0,height0=0)
 
