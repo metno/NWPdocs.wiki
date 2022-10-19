@@ -39,14 +39,13 @@ We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to W
 
 ## History 
 
-* **MET Nordic archive version 2** . First release in August 2020. No significant variations since then.
-    * main variations wrt version 1. 
-        * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
-        * Fixed minor issues for the other variables.
-        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
-        * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic archive version 1** . First release in June 2019.
-* **MET Nordic operational stream** made available in 2018.
+* **MET Nordic archive version 2** released August 2020. Changes relative to version 1.:
+    * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
+    * Fixed minor issues for the other variables.
+    * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
+    * Extend the time period covered by the dataset up to December 2019.
+* **MET Nordic archive version 1** released June 2019.
+* **MET Nordic operational stream** established March 2018.
 
 ## Files
 
