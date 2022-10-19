@@ -69,7 +69,7 @@ Filenames are organized as follows:
         * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
         * ```{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc```
 
-timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone).
+timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z.
 
 Parameters
 ------------
