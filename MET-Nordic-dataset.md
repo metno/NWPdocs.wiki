@@ -56,20 +56,20 @@ Filenames are organized as follows:
 * [MET post-processed products](https://thredds.met.no/thredds/metno.html)
    * [Latest](https://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
       * ```met_analysis_1_0km_nordic_latest.nc```
-      * ```met_analysis_1_0km_nordic_<_timestamp_>.nc```
+      * ```met_analysis_1_0km_nordic_{timestamp}.nc```
       * ```met_forecast_1_0km_nordic_latest.nc```
-      * ```met_forecast_1_0km_nordic_<_timestamp_>.nc```
+      * ```met_forecast_1_0km_nordic_{timestamp}.nc```
    * [Archive](https://thredds.met.no/thredds/metno.html) 
      * [Operational](https://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Real-time products are moved into this directory after 4 days
-        * ```<_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc```
-        * ```<_year_>/ <_month_> / <_day_> / met_forecast_1_0km_nordic_<_timestamp_>.nc```
+        * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
+        * ```{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc```
      * [Rerun_version_2](https://thredds.met.no/thredds/catalog/metpparchivev2/catalog.html) Most recent re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory).
-        * ```<_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc```
+        * ```{year}/{month}/{day}/ met_analysis_1_0km_nordic_{timestamp}.nc```
      * [Rerun_version_1](https://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html) Old re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory). Analyses for every hour are stored, however only the 06Z run of the forecast is stored.
-        * ```<_year_>/ <_month_> / <_day_> / met_analysis_1_0km_nordic_<_timestamp_>.nc```
-        * ```<_year_>/ <_month_> / <_day_> / met_forecast_1_0km_nordic_<_timestamp_>.nc```
+        * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
+        * ```{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc```
 
-timestamp = <_year_><_month_><_day_>T<_hour_>Z (UTC or Zulu Time Zone)
+timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone).
 
 Parameters
 ------------
