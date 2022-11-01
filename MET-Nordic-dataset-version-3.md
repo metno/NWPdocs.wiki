@@ -33,13 +33,6 @@ Operational analyses and forecasts are archived and made available (called the "
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
-| Time period | Modelling system  |
-|-----------|-----------------|
-| 2020.02.04 - now | [MEPS (ensemble, 30 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
-| 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
-| 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
-| 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
-
 We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time. Note that the rerun and the operational archive may differ for overlapping periods since operational runs are updated with new methodology and also because reruns may have more observations available. In case of significant updates a new rerun will be provided. 
 
 | Availability | Archive dataset | Description |
@@ -62,6 +55,13 @@ We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to
     * Extend the time period covered by the dataset up to December 2019.
 * **MET Nordic archive version 1** released June 2019.
 * **MET Nordic operational stream** established March 2018.
+
+| Time period | Modelling system  |
+|-----------|-----------------|
+| 2020.02.04 - now | [MEPS (ensemble, 30 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
+| 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
+| 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
+| 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
 
 ## Files
 
