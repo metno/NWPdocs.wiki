@@ -35,6 +35,8 @@ We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to
 | 2013.09.01 - 2020.08.31 | Rerun version 2 | |
 | 2013.09.09 - 2019.06.30 | Rerun version 1 | |
 
+* **MET Nordic operational archive**:
+    * Updated every hour
 * **MET Nordic archive version 3** released November 2022. Changes relative to version 2:
     * Fixed a bug in short-wave radiation
     * Added long-wave radiation
