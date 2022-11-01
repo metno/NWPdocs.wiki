@@ -27,7 +27,7 @@ The current operational stream is based on **Version 3 of the MET Nordic dataset
 The grid has a spacing of 1km. The coordinate reference system used is Lambert conformal conic and the proj4 string is
 ```+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06```.
 
-## Reruns
+## Historical archive
 
 We occasionally rerun the system back in time to create an archive of historical analyses and forecasts. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
