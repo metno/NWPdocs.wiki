@@ -29,7 +29,9 @@ The grid has a spacing of 1km. The coordinate reference system used is Lambert c
 
 ## Historical archive
 
-We occasionally rerun the system back in time to create an archive of historical analyses and forecasts. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
+Operational analyses and forecasts are archived and made available (called the "operational archive"). Additionally, we occasionally rerun the system back in time to create an updated archive of historical analyses and forecasts (called the "rerun archive"). The choice and settings of the methods we use is consistent for the entire rerun.
+
+The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
 | Time period | Modelling system  |
 |-----------|-----------------|
