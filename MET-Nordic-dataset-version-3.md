@@ -31,7 +31,7 @@ The various archives are described as follows:
     * Fixed a bug in short-wave radiation
     * Added long-wave radiation
     * Changed algorithm for estimating precipitation
-    * Improved cloud cover using web cameras
+    * Improved cloud cover using webcameras
     * Changes to operational system that reduces the number of holes in archive
     * Availability: 2013.09.01 - 2022.10.31
 * **MET Nordic archive version 2** released August 2020. Changes relative to Version 1:
@@ -88,7 +88,7 @@ Here are the variables that are available in the dataset. The starting point is 
 |--------------------------------- | ------------------------------------------------------------------------ |
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. Nearest neighbour. |
 | air_temperature_2m               | Instantaneous temperature at 2 m. Downscaling from 2.5 km to 1 km using elevation gradient approach. Bias-correction using optimal interpolation observations from Netatmo, WMO-stations from MET and FMI, and other non-WMO stations in Norway. Forecast correction using a weighted average of recent temperature biases. |
-| cloud_area_fraction | Fraction of sky covered by cloud. Bias corrected using webcaeras from Luftambulansen. Correction to forecast 3 hours into the future. Nearest neighbour. 
+| cloud_area_fraction | Fraction of sky covered by cloud. Bias corrected using webcameras from Luftambulansen. Correction to forecast 3 hours into the future. Nearest neighbour. 
 | integral_of_surface_downwelling_shortwave_flux_in_air_wrt_time | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
 | integral_of_surface_downwelling_longwave_flux_in_air_wrt_time | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. Not yet available in reruns |
 | precipitation_amount | Precipitation accumulated over the hour leading up to the timestamp. Nearest neighbour downscaling. Bias-correction using observations from Netatmo, WMO-stations from MET and FMI, non-WMO stations in Norway, and radar. No forecast correction.|
