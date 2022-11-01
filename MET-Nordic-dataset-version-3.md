@@ -18,7 +18,7 @@ The forecast fields are used operationally on Yr (https://www.yr.no) and are fre
 
 ## Historical archive
 
-Operational analyses and forecasts are archived and made freely available (called the "operational archive"). Additionally, we occasionally rerun the system back in time to create an updated archive of historical analyses and forecasts (called the "rerun archive"). The choice and settings of the methods we use is consistent for the entire rerun.
+Operational analyses and forecasts are archived and made freely available (called the "**operational archive**"). Additionally, we occasionally rerun the system back in time to create an updated archive of historical analyses and forecasts (called the "**rerun archive**"). The choice and settings of the methods we use is consistent for the entire rerun.
 
 The latest rerun is **Version 3**. This was released in November 2022, and covers the time period 2013.09.01 - 2022.10.31. This archive can be combined with the operational archive to form a continuous time series from 2013.09.01 to the current time. For the time period where there is an overlap in operational and reruns, you should preferentially use the data from the latest rerun archive, since these will have been produced using newer and better methods. The older versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. This is because we wish to end users of the operational forecasts (e.g. Yr) to always receive the best forecasts we can make.
 
