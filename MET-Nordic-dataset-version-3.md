@@ -24,14 +24,14 @@ The grid has a spacing of 1km. The coordinate reference system used is Lambert c
 
 ## Historical archive
 
-Operational analyses and forecasts are archived and made available (called the "operational archive"). Additionally, we occasionally rerun the system back in time to create an updated archive of historical analyses and forecasts (called the "rerun archive"). The choice and settings of the methods we use is consistent for the entire rerun.
+Operational analyses and forecasts are archived and made freely available (called the "operational archive"). Additionally, we occasionally rerun the system back in time to create an updated archive of historical analyses and forecasts (called the "rerun archive"). The choice and settings of the methods we use is consistent for the entire rerun.
 
 We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time. Note that the rerun and the operational archive may differ for overlapping periods since operational runs are updated with new methodology and also because reruns may have more observations available. In case of significant updates a new rerun will be provided. 
 
 | Availability | Archive dataset | Description |
 |-----------|-----------------|---|
-| 2022.11.01 - now | Operational archive | |
-| 2013.09.01 - 2022.10.31 | Rerun version 3 |  * Fixed a bug in short-wave radiation    * Added long-wave radiation    * Changed algorithm for estimating precipitation    * Improved cloud cover analysis    * Changes to operational system that reduces the number of holes in archive|
+| 2022.11.01 - now | Operational archive | Analyses and forecasts made operationally on the dates the files are available for. |
+| 2013.09.01 - 2022.10.31 | Rerun version 3 | This rerun has a number of improvements relative to version 2: (a) Fixed a bug in short-wave radiation; (b) Added long-wave radiation; (c) Changed algorithm for estimating precipitation; (d) Improved cloud cover analysis; (e) Changes to operational system that reduces the number of holes in archive|
 | 2013.09.01 - 2020.08.31 | Rerun version 2 | |
 | 2013.09.09 - 2019.06.30 | Rerun version 1 | |
 
