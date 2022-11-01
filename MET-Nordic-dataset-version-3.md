@@ -53,7 +53,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Files
 
-The files are available through thredds.met.no. Ssee the [Data access](Data-access) page for information on how to download data. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts.
+The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html). See the [Data access](Data-access) page for information on how to download data. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts.
 
 ![Data layout](images/data_layout.png)
 
