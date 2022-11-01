@@ -45,11 +45,7 @@ We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to
 | Availability | Archive dataset | Description |
 |-----------|-----------------|---|
 | 2022.11.01 - now | Operational archive | |
-| 2013.09.01 - 2022.10.31 | Rerun version 3 |  * Fixed a bug in short-wave radiation
-    * Added long-wave radiation
-    * Changed algorithm for estimating precipitation
-    * Improved cloud cover analysis
-    * Changes to operational system that reduces the number of holes in archive|
+| 2013.09.01 - 2022.10.31 | Rerun version 3 |  * Fixed a bug in short-wave radiation    * Added long-wave radiation    * Changed algorithm for estimating precipitation    * Improved cloud cover analysis    * Changes to operational system that reduces the number of holes in archive|
 | 2013.09.01 - 2020.08.31 | Rerun version 2 | |
 | 2013.09.09 - 2019.06.30 | Rerun version 1 | |
 
