@@ -42,8 +42,6 @@ The various archives are described as follows:
 * **MET Nordic archive version 1** released June 2019.
 * **MET Nordic operational stream** established March 2018.
 
-![Data layout](images/data_layout.png)
-
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
 | Time period | Modelling system  |
@@ -55,8 +53,9 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Files
 
-The files are available through thredds.met.no (see the [Data access](Data-access) page for information on how to download data).
-The files are organized as follows. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 1** folder contains analyses for Autumn 2013 to Winter 2018. The **Archive/Rerun version 2** folder a recently rerun of analyses for Autumn 2013 to Spring 2020.
+The files are available through thredds.met.no. Ssee the [Data access](Data-access) page for information on how to download data. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts.
+
+![Data layout](images/data_layout.png)
 
 Filenames are organized as follows:
 
