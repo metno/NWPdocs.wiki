@@ -87,7 +87,7 @@ Here are the variables that are available in the dataset. The starting point is 
 |NetCDF name                       | Description
 |--------------------------------- | ------------------------------------------------------------------------ |
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. Nearest neighbour. |
-| air_temperature_2m               | Instantaneous temperature at 2 m. Downscaling from 2.5 km to 1 km using elevation gradient approach. Bias-correction using optimal interpolation observations from Netatmo, WMO-stations from MET and FMI, Bergensværet, Norwegian road authority, and other non-WMO stations in Norway. Forecast correction using a weighted average of recent temperature biases. |
+| air_temperature_2m               | Instantaneous temperature at 2 m. Downscaling from 2.5 km to 1 km using elevation gradient approach. Bias-correction using optimal interpolation observations from Netatmo, WMO-stations from MET and FMI, and other non-WMO stations in Norway. Forecast correction using a weighted average of recent temperature biases. |
 | cloud_area_fraction | Fraction of sky covered by cloud. Bias corrected using webcaeras from Luftambulansen. Correction to forecast 3 hours into the future. Nearest neighbour. 
 | integral_of_surface_downwelling_shortwave_flux_in_air_wrt_time | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. |
 | integral_of_surface_downwelling_longwave_flux_in_air_wrt_time | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour. Not yet available in reruns |
