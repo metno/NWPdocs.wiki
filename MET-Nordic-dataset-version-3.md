@@ -27,14 +27,14 @@ The various archives are described as follows:
 * **MET Nordic operational archive**:
     * Updated every hour
     * Availability: 2018.03.01 - now
-* **MET Nordic archive version 3** released November 2022. Changes relative to version 2:
+* **MET Nordic archive version 3** released November 2022. Changes relative to Version 2:
     * Fixed a bug in short-wave radiation
     * Added long-wave radiation
     * Changed algorithm for estimating precipitation
-    * Improved cloud cover analysis
+    * Improved cloud cover using web cameras
     * Changes to operational system that reduces the number of holes in archive
     * Availability: 2013.09.01 - 2022.10.31
-* **MET Nordic archive version 2** released August 2020. Changes relative to version 1.:
+* **MET Nordic archive version 2** released August 2020. Changes relative to Version 1:
     * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
     * Fixed minor issues for the other variables.
     * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
