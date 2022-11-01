@@ -28,13 +28,6 @@ Operational analyses and forecasts are archived and made freely available (calle
 
 The latest rerun is **Version 3**. This was released in November 2022, and covers the time period 2013.09.01 - 2022.10.31. This archive can be combined with the operational archive to form a continuous time series from 2013.09.01 - now. You use preferentially use the data from the latest rerun archive over the operational, since it was run with newer and better methods. The older versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. This is because we wish to end users of the operational forecasts to always receive the best forecasts we can make. 
 
-| Availability | Archive dataset | Description |
-|-----------|-----------------|---|
-| 2022.11.01 - now | Operational archive | Analyses and forecasts made operationally on the dates the files are available for. |
-| 2013.09.01 - 2022.10.31 | Rerun version 3 | This rerun has a number of improvements relative to version 2: (a) Fixed a bug in short-wave radiation; (b) Added long-wave radiation; (c) Changed algorithm for estimating precipitation; (d) Improved cloud cover analysis; (e) Changes to operational system that reduces the number of holes in archive|
-| 2013.09.01 - 2020.08.31 | Rerun version 2 | |
-| 2013.09.09 - 2019.06.30 | Rerun version 1 | |
-
 * **MET Nordic operational archive**:
     * Updated every hour
     * Availability: 2018.03.01 - now
