@@ -20,7 +20,7 @@ The MET Nordic datasets are post-processed products that describe: the current a
 
 The forecast fields are used operationally on yr.no.
 
-Version 3 of the MET Nordic dataset was launched on xxxx.xx.xx. This version comes with a number of improvements when compared to the previous version. This includes:
+The current operational stream is based on **Version 3 of the MET Nordic dataset**, which was launched on xxxx.xx.xx.
 
 ## Spatial grid
 
