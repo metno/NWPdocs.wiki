@@ -118,12 +118,8 @@ C Lussana, IA Seierstad, TN Nipen, L Cantarello, _Q J R Meteorol Soc._, 2019
 
 More information
 ----------------
-You may find more information in the [open issues](https://github.com/metno/NWPdocs/issues) or [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). 
+You may find more information in the [open issues](https://github.com/metno/NWPdocs/issues) or [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). If you want to contact us for something related to the dataset, we encourage you to open an [issue](https://github.com/metno/NWPdocs/issues). If you want to send us a mail, please put all on cc:
 
-If you want to contact us for something related to the dataset, we encourage you to open an [issue](https://github.com/metno/NWPdocs/issues).
-
-If you want to send us a mail, please put all on cc 
-
-Ivar Seierstad (ivaras[at]met.no)
-Thomas Nipen (thomasn[at]met.no)
-Cristian Lussana (cristianl[at]met.no)
+- Ivar Seierstad (ivaras[at]met.no)
+- Thomas Nipen (thomasn[at]met.no)
+- Cristian Lussana (cristianl[at]met.no)
