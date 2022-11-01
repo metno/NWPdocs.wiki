@@ -55,7 +55,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Files
 
-The files are available through thredds.met.no (
+The files are available through thredds.met.no (see the [Data-access] page for information on how to download data).
 The files are organized as follows. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 1** folder contains analyses for Autumn 2013 to Winter 2018. The **Archive/Rerun version 2** folder a recently rerun of analyses for Autumn 2013 to Spring 2020.
 
 Filenames are organized as follows:
