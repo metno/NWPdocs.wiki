@@ -42,7 +42,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time. Note that the rerun and the operational archive may differ for overlapping periods since operational runs are updated with new methodology and also because reruns may have more observations available. In case of significant updates a new rerun will be provided. 
 
-| Availability | Modelling system  |
+| Availability | Archive dataset |
 |-----------|-----------------|
 | 2022.11.01 - now | Operational archive |
 | 2013.09.01 - 2022.10.31 | Rerun version 3 |
