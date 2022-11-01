@@ -29,6 +29,8 @@ The grid has a spacing of 1km. The coordinate reference system used is Lambert c
 
 ## Reruns
 
+This version comes with a number of improvements when compared to the previous version. This includes:
+
 We have occasionally rerun the post-processing back in time to create an archive of historical analyses. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period.
 
 We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time. Note that the rerun and the operational archive may differ for overlapping periods since operational runs are updated with new methodology and also because reruns may have more observations available. In case of significant updates a new rerun will be provided. 
@@ -42,6 +44,12 @@ We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to W
 
 ## History 
 
+* **MET Nordic archive version 3** released November 2022. Changes relative to version 2:
+    * Fixed a bug in short-wave radiation
+    * Added long-wave radiation
+    * Changed algorithm for estimating precipitation
+    * Improved cloud cover analysis
+    * Changes to operational system that reduces the number of holes in archive
 * **MET Nordic archive version 2** released August 2020. Changes relative to version 1.:
     * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
     * Fixed minor issues for the other variables.
@@ -128,12 +136,7 @@ Cristian Lussana (cristianl[at]met.no)
 
 
 ## History 
-* **MET Nordic archive version 3** released October 2022. Changes relative to version 2:
-    * Fixed a bug in short-wave radiation
-    * Added long-wave radiation
-    * Changed algorithm for estimating precipitation
-    * Improved cloud cover analysis
-    * Changes to operational system that reduces the number of holes in archive
+
 
 ![Data layout](images/data_layout.png)
 
