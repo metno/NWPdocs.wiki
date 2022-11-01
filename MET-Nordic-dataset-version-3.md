@@ -29,11 +29,7 @@ The grid has a spacing of 1km. The coordinate reference system used is Lambert c
 
 ## Reruns
 
-This version comes with a number of improvements when compared to the previous version. This includes:
-
-We have occasionally rerun the post-processing back in time to create an archive of historical analyses. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period.
-
-We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time. Note that the rerun and the operational archive may differ for overlapping periods since operational runs are updated with new methodology and also because reruns may have more observations available. In case of significant updates a new rerun will be provided. 
+We occasionally rerun the system back in time to create an archive of historical analyses and forecasts. The choice and settings of the methods we use is consistent for the entire rerun. The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
 | Time period | Modelling system  |
 |-----------|-----------------|
@@ -41,6 +37,8 @@ We have made two reruns. **Rerun version 1** contains data from Autumn 2013 to W
 | 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
+
+We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to Winter 2018. **Rerun version 2** contains data for Autumn 2013 to Spring 2020. In addition, we archive all operational analyses. This means that the operational archive combined with Rerun version 2 gives a complete archive from Autumn 2013 up until the current time. Note that the rerun and the operational archive may differ for overlapping periods since operational runs are updated with new methodology and also because reruns may have more observations available. In case of significant updates a new rerun will be provided. 
 
 ## History 
 
