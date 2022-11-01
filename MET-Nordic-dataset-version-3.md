@@ -12,11 +12,9 @@
 
 ## Overview
 
-The MET Nordic datasets are post-processed products that describe: the current and past weather (analyses), and our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from professional stations, citizen stations, and radar. These products are **deterministic**, that is they contain only a single realization of the weather.
+The MET Nordic datasets are post-processed products that (a) describe the current and past weather (analyses), and (b) gives our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from professional stations, citizen stations, and radar. These products are **deterministic**, that is they contain only a single realization of the weather.
 
-**MET Nordic Analysis** is the analysis product, which contains the weather for a given hour.
-
-**MET Nordic Forecast** is the most up-to-date forecast forward in time. Note that the forecast length can vary from 58 to 64 hours, depending on how recent the available model input is. Both datasets are updated every hour as new observations and model fields become available. The datasets cover Norway, Denmark, Sweden, Finland, and part of the Baltic countries.
+**MET Nordic Analysis** is the analysis product, which contains the weather for a given hour. **MET Nordic Forecast** is the most up-to-date forecast forward in time. The forecast length can vary from 58 to 64 hours, depending on how recent the available model input is. Both datasets are updated every hour as new observations and model fields become available. The datasets cover Norway, Denmark, Sweden, Finland, and part of the Baltic countries.
 
 The forecast fields are used operationally on yr.no.
 
