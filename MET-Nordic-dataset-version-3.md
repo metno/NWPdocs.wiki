@@ -54,6 +54,8 @@ We have made three reruns. **Rerun version 1** contains data from Autumn 2013 to
 * **MET Nordic archive version 1** released June 2019.
 * **MET Nordic operational stream** established March 2018.
 
+![Data layout](images/data_layout.png)
+
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
 | Time period | Modelling system  |
@@ -86,8 +88,6 @@ Filenames are organized as follows:
         * ```{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc```
 
 timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z.
-
-![Data layout](images/data_layout.png)
 
 Parameters
 ------------
