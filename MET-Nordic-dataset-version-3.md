@@ -9,18 +9,20 @@
 
 ## Overview
 
-The MET Nordic datasets are post-processed products that (a) describe the current and past weather (analyses), and (b) gives our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from various observational sources, including crowdsourced weather station measurements. These products are **deterministic**, that is they contain only a single realization of the weather.
+The MET Nordic dataset consists of post-processed products that (a) describe the current and past weather (analyses), and (b) gives our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from various observational sources, including crowdsourced weather stations. These products are **deterministic**, that is they contain only a single realization of the weather.
 
-**MET Nordic Analysis** is the analysis product, which contains the weather for a given hour. **MET Nordic Forecast** is the most up-to-date forecast forward in time. The forecast length can vary from 58 to 64 hours, depending on how recent the available model input is. Both datasets are updated every hour as new observations and model fields become available. The datasets cover Norway, Denmark, Sweden, Finland, and part of the Baltic countries (see map on [overview page](https://github.com/metno/NWPdocs/wiki)).The grid has a spacing of 1km. The coordinate reference system used is Lambert conformal conic and the proj4 string is
+**MET Nordic Analysis** is the analysis product, which contains the weather for a given hour. **MET Nordic Forecast** is the most up-to-date forecast forward in time. The forecast length can vary from 58 to 64 hours, depending on how recent the available model input is. Both products are updated every hour as new observations and model fields become available. The dataset covers Norway, Denmark, Sweden, Finland, and part of the Baltic countries (see map on [overview page](https://github.com/metno/NWPdocs/wiki)). The grid has a spacing of 1 km. The coordinate reference system used is Lambert conformal conic and the proj4 string is
 ```+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06```.
 
-The forecast fields are used operationally on Yr (https://www.yr.no) and are freely available for download.
+The forecast product forms the basis for the forecasts on Yr (https://www.yr.no). Both analyses and forecasts and are freely available for download.
 
 ## Historical archive
 
-Operational analyses and forecasts are archived and made freely available (called the "**operational archive**"). Additionally, we occasionally rerun the system back in time to create an updated archive of historical analyses and forecasts (called the "**rerun archive**"). The choice and settings of the methods we use is consistent for the entire rerun.
+Operational analyses and forecasts are archived and made freely available (called the "**operational archive**"). Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts (called the "**rerun archive**"). The methods uswd and their setttings are consistent throughout the entire rerun.
 
-The latest rerun is **Version 3**. This was released in November 2022, and covers the time period 2013.09.01 - 2022.10.31. This archive can be combined with the operational archive to form a continuous time series from 2013.09.01 to the current time. For the time period where there is an overlap in operational and reruns, you should preferentially use the data from the latest rerun archive, since these will have been produced using newer and better methods. The older versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. This is because we wish to end users of the operational forecasts (e.g. Yr) to always receive the best forecasts we can make.
+The latest rerun is **Version 3**. This was released in November 2022, and covers the time period 2013.09.01 - 2022.10.30. This archive can be combined with the operational archive to form a continuous time series from 2013.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
+
+The older rerun versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. We generally operationalize new improved methods as soon as they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
 
 The various archives are described as follows:
 
@@ -53,7 +55,9 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Files
 
-The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html). See the [Data access](Data-access) page for information on how to download data. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts.
+The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html). See the [Data access](Data-access) page for information on how to download data. The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts. Note that both archive folders are only available in one of our datahalls. When that particulsr datahall is down for maintenance  then the archive will temporarily not be available.
+
+This diagram shows in what folders you can expect to find files for certain time periods:
 
 ![Data layout](images/data_layout.png)
 
