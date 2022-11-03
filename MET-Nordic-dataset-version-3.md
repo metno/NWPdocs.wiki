@@ -69,13 +69,13 @@ This diagram shows in what folders you can expect to find files for certain time
 Filenames are organized as follows:
 
 * [MET post-processed products](https://thredds.met.no/thredds/metno.html)
-   * [Latest](https://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Directory structure:
+   * [Latest](https://thredds.met.no/thredds/catalog/metpplatest/catalog.html) Real-time updates and most recent data (latest 4 days). Files ending in `_latest.nc` always point to the most recently produced files. The directory structure is as follows:
       * ```met_analysis_1_0km_nordic_latest.nc```
       * ```met_analysis_1_0km_nordic_{timestamp}.nc```
       * ```met_forecast_1_0km_nordic_latest.nc```
       * ```met_forecast_1_0km_nordic_{timestamp}.nc```
    * [Archive](https://thredds.met.no/thredds/metno.html) 
-     * [Operational](https://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Real-time products are moved into this directory after 4 days
+     * [Operational](https://thredds.met.no/thredds/catalog/metpparchive/catalog.html) Archive of teal-time products:
         * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
         * ```{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc```
      * [Rerun_version_3](https://thredds.met.no/thredds/catalog/metpparchivev3/catalog.html) Most recent re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory). Analyses for every hour are stored, however only the 00Z, 06Z, 12Z, and 18Z run of the forecast are stored.
