@@ -28,12 +28,10 @@ The various archives are described as follows:
 
 * **MET Nordic operational archive**:
     * Availability: 2018.03.01 - now
-    * Analyses available for every hour
-    * Forecasts available for 00Z, 06Z, 12Z, and 18Z.
+    * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
 * **MET Nordic archive version 3** released November 2022.
     * Availability: 2013.09.01 - 2022.10.31
-    * Analyses available for every hour
-    * Forecasts available for 00Z, 06Z, 12Z, and 18Z.
+    * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
     * Changes relative to Version 2:
        * Fixed a bug in short-wave radiation
        * Added long-wave radiation to analyses and forecasts
