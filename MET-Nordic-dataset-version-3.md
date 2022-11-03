@@ -71,22 +71,17 @@ HTTP download can be done by prepending the path with https://thredds.met.no/thr
 
 OpenDAP can be accessed by prepending the path with https://thredds.met.no/thredds/dodsC/
 
-| Stream | HTTP link/ OpenDap link |
+| Stream | Filenames |
 |---------|-----------|
-| Real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc` |
-|           | `metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` |
-|           | `metpplatest/met_analysis_1_0km_nordic_latest.nc` |
-|           | `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
+| Real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
+| Operational archive | `metpparchive/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun 3 archive     | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun 2 archive     | `metpparchivev2/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev2/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun 1 archive     | `metpparchivev1/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev1/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 
-| Operational archive | `metpparchive/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` | 
-|                     | `metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
-| Rerun 3 archive     | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` |
-|                     | `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 
-where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z.
-Year is a 4-digit number (e.g. 2022), month  is a 2-digit number (e.g. 02 for February), and day is a 2-digit number.
 
-Files ending in `_latest.nc` always point to the most recently produced files.
+where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files.
 
 Parameters
 ------------
