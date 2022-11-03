@@ -16,37 +16,42 @@ The MET Nordic dataset consists of post-processed products that (a) describe the
 
 The forecast product forms the basis for the forecasts on Yr (https://www.yr.no). Both analyses and forecasts and are freely available for download.
 
-## Historical archive
+## Available data streams
 
-Operational analyses and forecasts are archived and made freely available (called the "**operational archive**"). Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts (called the "**rerun archive**"). The methods uswd and their setttings are consistent throughout the entire rerun.
+MET Nordic products are available in real-time and an archive.
+
+Operational analyses and forecasts are archived and made freely available (called the "**operational archive**"). Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts (called the "**rerun archive**"). The methods used and their setttings are consistent throughout the entire rerun.
 
 The latest rerun is **Version 3**. This was released in November 2022, and covers the time period 2013.09.01 - 2022.10.30. This archive can be combined with the operational archive to form a continuous time series from 2013.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
 
 The older rerun versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. We generally operationalize new improved methods as soon as they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
 
-The various archives are described as follows:
+The various data streams are described as follows:
 
-* **MET Nordic operational archive**:
+* **MET Nordic operational real-time stream**:
+    * Availability: last 4 days
+    * Analyses and forecasts runs every hour
+* **MET Nordic operational archive stream**:
     * Availability: 2018.03.01 - now
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
-* **MET Nordic archive version 3**:
+* **MET Nordic archive version 3 stream**:
     * Released November 2022.
     * Availability: 2013.09.01 - 2022.10.31
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
-    * Changes relative to Version 2:
+    * Changes relative to Version 22:
        * Fixed a bug in short-wave radiation
        * Added long-wave radiation to analyses and forecasts
        * Changed algorithm for estimating precipitation
        * Improved cloud cover analyses and forecasts using webcameras
        * Changes to operational system that reduces the number of holes in archive
-* **MET Nordic archive version 2**:
+* **MET Nordic archive version 2 stream**:
     * Released August 2020.
     * Changes relative to Version 1:
        * Improved Data quality control for precipitation. A larger number of observations have been used.
        * Fixed minor issues for the other variables.
        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
        * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic archive version 1**:
+* **MET Nordic archive version 1 stream**:
     * released June 2019
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
