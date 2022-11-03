@@ -66,6 +66,18 @@ This diagram shows in what folders you can expect to find files for certain time
 
 ![Data layout](images/data_layout.png)
 
+| Product | HTTP link/ OpenDap link |
+|---------|-----------|
+| Real-time analyses | https://thredds.met.no/thredds/fileServer/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc|
+| Real-time forecasts | https://thredds.met.no/thredds/fileServer/metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc|
+| Archived operational analyses | https://thredds.met.no/thredds/fileServer/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc|
+| Archived operational forecasts | https://thredds.met.no/thredds/fileServer/metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc|
+| Rerun 3 analyses | https://thredds.met.no/thredds/fileServer/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatestv3/met_analysis_1_0km_nordic_{timestamp}.nc|
+| Rerun 3 forecasts | https://thredds.met.no/thredds/fileServer/metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc|
+
+
+
+
 The products have the following filenames:
 - Analyses: `met_analysis_1_0km_nordic_{timestamp}.nc`
 - `met_forecast_1_0km_nordic_{timestamp}.nc`
