@@ -1,7 +1,8 @@
 **NOTE: Under development**
 
 [[Overview|MET-Nordic-dataset#overview]]<br>
-[[Available data streams|MET-Nordic-dataset#Available-data-streams]]<br>
+[Available data streams](#ads)<br>
+[[Available data streams|#Available-data-streams]]<br>
 [[Files|MET-Nordic-dataset#files]]<br>
 [[Parameters|MET-Nordic-dataset#parameters]]<br>
 [[References|MET-Nordic-dataset#references]]<br>
@@ -16,7 +17,7 @@ The MET Nordic dataset consists of post-processed products that (a) describe the
 
 The forecast product forms the basis for the forecasts on Yr (https://www.yr.no). Both analyses and forecasts and are freely available for download.
 
-## Available data streams
+## [Available data streams](#test)
 
 The MET Nordic products are available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. 
 
