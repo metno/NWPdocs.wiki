@@ -75,7 +75,8 @@ Links to the products are described in the table below. To download a file over 
 | Rerun archive version 2 | `metpparchivev2/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev2/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 | Rerun archive version 1 | `metpparchivev1/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev1/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 
-where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files. An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200612T12.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200612T12.nc.
+where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files.
+An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200612T12.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200612T12.nc.
 
 Parameters
 ------------
