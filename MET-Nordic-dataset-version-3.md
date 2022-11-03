@@ -100,7 +100,7 @@ Here are the variables that are available in the dataset. The starting point is 
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
-We have added three experimental fields in the rerun archive version 3. They are different quantities of the probability distribution and thereby given an estimate of the uncertainty of the analyses and forecasts:
+In addition to the above parameters, the files in Rerun archive version 3 also contain three experimental fields. They are different quantities of the probability distribution and thereby given an estimate of the uncertainty of the analyses and forecasts:
 
 |NetCDF name                       | Description
 |--------------------------------- | ------------------------------------------------------------------------ |
