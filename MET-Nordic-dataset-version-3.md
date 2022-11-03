@@ -32,19 +32,20 @@ The various archives are described as follows:
     * Forecasts available for 00Z, 06Z, 12Z, and 18Z.
 * **MET Nordic archive version 3** released November 2022.
     * Availability: 2013.09.01 - 2022.10.31
-    * Changes relative to Version 2:
-       * Fixed a bug in short-wave radiation
-       * Added long-wave radiation
-       * Changed algorithm for estimating precipitation
-       * Improved cloud cover using webcameras
-       * Changes to operational system that reduces the number of holes in archive
     * Analyses available for every hour
     * Forecasts available for 00Z, 06Z, 12Z, and 18Z.
-* **MET Nordic archive version 2** released August 2020. Changes relative to Version 1:
-    * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
-    * Fixed minor issues for the other variables.
-    * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
-    * Extend the time period covered by the dataset up to December 2019.
+    * Changes relative to Version 2:
+       * Fixed a bug in short-wave radiation
+       * Added long-wave radiation to analyses and forecasts
+       * Changed algorithm for estimating precipitation
+       * Improved cloud cover analyses and forecasts using webcameras
+       * Changes to operational system that reduces the number of holes in archive
+* **MET Nordic archive version 2** released August 2020.
+    * Changes relative to Version 1:
+       * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
+       * Fixed minor issues for the other variables.
+       * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
+       * Extend the time period covered by the dataset up to December 2019.
 * **MET Nordic archive version 1** released June 2019.
 * **MET Nordic operational stream** established March 2018.
 
