@@ -17,7 +17,7 @@ The MET Nordic dataset consists of post-processed products that (a) describe the
 
 The forecast product forms the basis for the forecasts on Yr (https://www.yr.no). Both analyses and forecasts and are freely available for download.
 
-## [Available data streams](#test)
+## [Available data streams](#ads)
 
 The MET Nordic products are available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. 
 
