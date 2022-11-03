@@ -29,13 +29,13 @@ The older rerun versions (1 and 2) should no longer be used. They are kept for r
 
 The various data streams are described as follows:
 
-* **MET Nordic operational real-time stream**:
+* **MET Nordic operational real-time**:
     * Availability: last 4 days
     * Analyses and forecasts runs every hour
-* **MET Nordic operational archive stream**:
+* **MET Nordic operational archive**:
     * Availability: 2018.03.01 - now
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
-* **MET Nordic archive version 3 stream**:
+* **MET Nordic rerun archive version 3**:
     * Released November 2022.
     * Availability: 2013.09.01 - 2022.10.31
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
@@ -45,14 +45,14 @@ The various data streams are described as follows:
        * Changed algorithm for estimating precipitation
        * Improved cloud cover analyses and forecasts using webcameras
        * Changes to operational system that reduces the number of holes in archive
-* **MET Nordic archive version 2 stream**:
+* **MET Nordic rerun archive version 2**:
     * Released August 2020.
     * Changes relative to Version 1:
        * Improved Data quality control for precipitation. A larger number of observations have been used.
        * Fixed minor issues for the other variables.
        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
        * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic archive version 1 stream**:
+* **MET Nordic rerun archive version 1**:
     * released June 2019
 
 The data availability can be visualized like this:
