@@ -42,7 +42,7 @@ The various archives are described as follows:
 * **MET Nordic archive version 2**:
     * Released August 2020.
     * Changes relative to Version 1:
-       * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
+       * Improved Data quality control for precipitation. A larger number of observations have been used.
        * Fixed minor issues for the other variables.
        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
        * Extend the time period covered by the dataset up to December 2019.
