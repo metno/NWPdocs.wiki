@@ -61,20 +61,27 @@ The data availability can be visualized like this. Users wanting the best contin
 
 ## Files
 
-The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html). See the [Data access](Data-access) page for information on how to download data.
+The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data.
 
-The **Latest** folder contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. The **Archive/Operational** folder  contains the analyses and forecasts that were produced operationally at the time. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts. Note that the archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
+The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
 
 Links to the products are described here:
 
-| Product | HTTP link/ OpenDap link |
+HTTP download can be done by prepending the path with https://thredds.met.no/thredds/fileServer/
+
+OpenDAP can be accessed by prepending the path with https://thredds.met.no/thredds/dodsC/
+
+| Stream | HTTP link/ OpenDap link |
 |---------|-----------|
-| Real-time analyses | https://thredds.met.no/thredds/fileServer/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc|
-| Real-time forecasts | https://thredds.met.no/thredds/fileServer/metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc|
-| Archived operational analyses | https://thredds.met.no/thredds/fileServer/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc|
-| Archived operational forecasts | https://thredds.met.no/thredds/fileServer/metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc|
-| Rerun 3 analyses | https://thredds.met.no/thredds/fileServer/metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpplatestv3/met_analysis_1_0km_nordic_{timestamp}.nc|
-| Rerun 3 forecasts | https://thredds.met.no/thredds/fileServer/metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc </br> https://thredds.met.no/thredds/dodsC/metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc|
+| Real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc` |
+|           | `metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` |
+|           | `metpplatest/met_analysis_1_0km_nordic_latest.nc` |
+|           | `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
+
+| Operational archive | `metpparchive/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` | 
+|                     | `metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun 3 archive     | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` |
+|                     | `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z.
 Year is a 4-digit number (e.g. 2022), month  is a 2-digit number (e.g. 02 for February), and day is a 2-digit number.
