@@ -77,7 +77,7 @@ Filenames are organized as follows:
         * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
      * [Rerun_version_2](https://thredds.met.no/thredds/catalog/metpparchivev2/catalog.html) Old re-run of past periods.
         * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
-     * [Rerun_version_1](https://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html) Old re-run of past periods. The methods used might not coincide with the current operational methods (i.e. files in _Latest_ and _Archive_ directories might differ from the files in this directory). Analyses for every hour are stored, however only the 06Z run of the forecast is stored.
+     * [Rerun_version_1](https://thredds.met.no/thredds/catalog/metpparchivev1/catalog.html) Old re-run of past periods.
         * ```{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc```
         * ```{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc```
 
