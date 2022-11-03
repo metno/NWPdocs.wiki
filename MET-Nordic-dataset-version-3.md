@@ -7,6 +7,8 @@
 [References](#references)<br>
 [More information](#more-information)<br>
 
+**Updated: November 1, 2022**
+
 ## Overview
 
 The MET Nordic dataset consists of post-processed products that (a) describe the current and past weather (analyses), and (b) gives our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from various observational sources, including crowdsourced weather stations. These products are **deterministic**, that is they contain only a single realization of the weather.
