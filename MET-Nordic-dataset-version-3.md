@@ -27,7 +27,7 @@ The latest rerun is **Version 3**. This was released in November 2022, and cover
 
 The older rerun versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. We generally operationalize new improved methods as soon as they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
 
-The various data streams are described as follows:
+The various data streams are summarized as follows:
 
 * **MET Nordic operational real-time**:
     * Availability: last 4 days
@@ -55,7 +55,7 @@ The various data streams are described as follows:
 * **MET Nordic rerun archive version 1**:
     * released June 2019
 
-The data availability can be visualized like this:
+The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with solid colours:
 
 ![Data layout](images/data_layout.png)
 
