@@ -65,23 +65,19 @@ The files are available through [https://thredds.met.no/thredds/metno.html](http
 
 The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
 
-Links to the products are described here:
-
-HTTP download can be done by prepending the path with https://thredds.met.no/thredds/fileServer/
-
-OpenDAP can be accessed by prepending the path with https://thredds.met.no/thredds/dodsC/
+Links to the products are described in the table below. To download a file over HTTPS, prepend the filename with `https://thredds.met.no/thredds/fileServer/`. To access data with OpenDAP, prepend the path with `https://thredds.met.no/thredds/dodsC/`.
 
 | Stream | Filenames |
 |---------|-----------|
-| Real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
+| Operational real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
 | Operational archive | `metpparchive/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
-| Rerun 3 archive     | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
-| Rerun 2 archive     | `metpparchivev2/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev2/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
-| Rerun 1 archive     | `metpparchivev1/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev1/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun archive version 3  | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun archive version 2 | `metpparchivev2/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev2/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun archive version 1 | `metpparchivev1/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev1/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 
 
 
-where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files.
+where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files. An example of a HTTPS url is: `https://thredds.met.no/thredds/fileServer/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200612T12.nc`. An example OpenDAP url is: `https://thredds.met.no/thredds/dodsC/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200612T12.nc`.
 
 Parameters
 ------------
