@@ -29,7 +29,8 @@ The various archives are described as follows:
 * **MET Nordic operational archive**:
     * Availability: 2018.03.01 - now
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
-* **MET Nordic archive version 3** released November 2022.
+* **MET Nordic archive version 3**:
+    * Released November 2022.
     * Availability: 2013.09.01 - 2022.10.31
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
     * Changes relative to Version 2:
@@ -38,14 +39,15 @@ The various archives are described as follows:
        * Changed algorithm for estimating precipitation
        * Improved cloud cover analyses and forecasts using webcameras
        * Changes to operational system that reduces the number of holes in archive
-* **MET Nordic archive version 2** released August 2020.
+* **MET Nordic archive version 2**:
+    * Released August 2020.
     * Changes relative to Version 1:
        * Data quality control for precipitation has been significantly improved. A larger number of observations have been used.
        * Fixed minor issues for the other variables.
        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
        * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic archive version 1** released June 2019.
-* **MET Nordic operational stream** established March 2018.
+* **MET Nordic archive version 1**:
+    * released June 2019
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
