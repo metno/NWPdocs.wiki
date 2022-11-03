@@ -18,9 +18,10 @@ The forecast product forms the basis for the forecasts on Yr (https://www.yr.no)
 
 ## Available data streams
 
-MET Nordic products are available in real-time and in an archive.
+The MET Nordic products are available in real-time and in our archive. The real-time stream contains the most recently produced (last 4 days) analyses and forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability. 
 
-Operational analyses and forecasts are archived, called the "**operational archive**". Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts, called the "**rerun archive*. The methods used and their setttings are consistent throughout such a rerun.
+Operationally produced data are archived, called the "**operational archive**". 
+Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts, called the "**rerun archive*. The methods used and their settings are consistent throughout such a rerun.
 
 The latest rerun is **Version 3**. This was released in November 2022, and covers the time period 2013.09.01 - 2022.10.30. This archive can be combined with the operational archive to form a continuous time series from 2013.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
 
