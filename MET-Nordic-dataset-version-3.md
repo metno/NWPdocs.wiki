@@ -1,8 +1,8 @@
 **NOTE: Under development**
 
 [[Overview|MET-Nordic-dataset#overview]]<br>
-[Available data streams](#ads)<br>
-[[Available data streams|#Available-data-streams]]<br>
+[Available data streams](#available-data-streams)<br>
+[[Available data streams|#available-data-streams]]<br>
 [[Files|MET-Nordic-dataset#files]]<br>
 [[Parameters|MET-Nordic-dataset#parameters]]<br>
 [[References|MET-Nordic-dataset#references]]<br>
