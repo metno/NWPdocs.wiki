@@ -101,15 +101,6 @@ Here are the variables that are available in the dataset. The starting point is 
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
-## Experimental probabilistic parameters
-
-In addition to the above parameters, the files in Rerun archive version 3 also contain three experimental fields. They are different quantities of the probability distribution and thereby given an estimate of the uncertainty of the analyses and forecasts. They are only available for the time period 2016.11.08-2022.11.30 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
-
-|NetCDF name|Description|Units|
-|-----------|-----------|-----|
-precipitation_amount_quantile | 10th and 90th percentiles of precipitation.|K|
-precipitation_amount_gt | Probability of  exceeding 0.1 mm. |1|
-
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
 | Time period | Modelling system  |
@@ -118,6 +109,15 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 | 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
+
+## Experimental probabilistic parameters
+
+In addition to the above parameters, the files in Rerun archive version 3 also contain experimental parameters that aim to represent precipitation uncertainty. They are only available for the time period 2016.11.08-2022.11.30 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
+
+|NetCDF name|Description|Units|
+|-----------|-----------|-----|
+precipitation_amount_quantile | 10th and 90th percentiles of the precipitation distribution.|K|
+precipitation_amount_gt | Probability of exceeding 0.1 mm of precipitation.|1|
 
 ## References 
 
