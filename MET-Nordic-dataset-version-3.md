@@ -4,6 +4,7 @@
 [Available data streams](#available-data-streams)<br>
 [Files](#files)<br>
 [Parameters](#parameters)<br>
+[Experimental probabilistic parameters](#experimental-probabilistic-parameters)<br>
 [References](#references)<br>
 [More information](#more-information)<br>
 
@@ -100,11 +101,12 @@ Here are the variables that are available in the dataset. The starting point is 
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
+## Experimental probabilistic parameters
+
 In addition to the above parameters, the files in Rerun archive version 3 also contain three experimental fields. They are different quantities of the probability distribution and thereby given an estimate of the uncertainty of the analyses and forecasts. They are only available for the time period 2016.11.08-2022.11.30 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
 
 |NetCDF name|Description|Units|
 |-----------|-----------|-----|
-air_temperature_2m_quantile | 10th and 90th percentiles of temperature.|K|
 precipitation_amount_quantile | 10th and 90th percentiles of precipitation.|K|
 precipitation_amount_gt | Probability of  exceeding 0.1 mm. |1|
 
