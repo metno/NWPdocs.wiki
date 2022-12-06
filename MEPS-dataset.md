@@ -80,7 +80,7 @@ The levels are defined in the variable ``pressure``
 
 
 ## Archive strategy 
-MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) as described above. Files are kept under MEPS latest for a few days.
+MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) and [MEPS old archive](https://thredds.met.no/thredds/catalog/mepsoldarchive/catalog.html) as described above. The MEPS old archive is used when we need to reduce capacity on the regular archive, and contains the oldest data in the archive. Files are kept under MEPS latest for a few days. 
 
 Most of the files under archive are kept indefinitely, however after 16 months the following files are removed (see [notification ticket](https://status.met.no/incidents/2z3n79hq5lgh): <br>
 meps\_det\_\*.nc on 03,09,15,21Z, i.e. control runs on intermediate cycles <br>
