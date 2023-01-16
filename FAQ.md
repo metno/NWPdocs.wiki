@@ -15,6 +15,17 @@ For MEPS, see [these references](MEPS-dataset#references).
 For Arome-Arctic, see [these references](AROME-Arctic-dataset#references).
 For MET Nordic, see [these references](MET-Nordic-dataset#references).
 
+### The proj4 string is gone! What do I do now?
+We will soon remove the proj4 string from the projection information. We encourage you to adapt to using the other projection information available. The projection information is given as follows (example for an arome-arctic file), and from there you can see how to contruct the proj4 string: <br>
+
+    projection_lambert:grid_mapping_name = "lambert_conformal_conic" ;   
+    projection_lambert:standard_parallel = 77.5, 77.5 ;   
+    projection_lambert:longitude_of_central_meridian = -25. ;   
+    projection_lambert:latitude_of_projection_origin = 77.5 ;   
+    projection_lambert:earth_radius = 6371000. ;   
+    projection_lambert:proj4 = "+proj=lcc +lat_0=77.5 +lon_0=-25 +lat_1=77.5 +lat_2=77.5 +no_defs +R=6.371e+06" ;
+
+
 ### Model level height: how to calculate?
 
 Some files in e.g. AROME-Arctic full files have parameters on model levels, such as "air_temperature_ml". The height of the model level is usually derived from the parameter "geopotential_ml", but sometimes this parameter might not be available. We explain the procedure [here](Examples/#calculating-model-level-height).
