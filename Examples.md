@@ -90,8 +90,14 @@ plt.show()
 
 ```
 
+    /tmp/ipykernel_25126/1695849048.py:8: UserWarning: The input coordinates to pcolormesh are interpreted as cell centers, but are not monotonically increasing or decreasing. This may lead to incorrectly calculated cell edges, in which case, please supply explicit cell edges to pcolormesh.
+      plt.pcolormesh(longitudes, latitudes, temperature)
 
-![png](Examples_files/Examples_5_0.png)
+
+
+    
+![png](Examples_files/Examples_5_1.png)
+    
 
 
 ## Retrieving a 2D slice
@@ -119,13 +125,13 @@ print(ncfile.variables["air_temperature_2m"][timestep,0,ensemble_member,:,:]);
 ```
 
     (62, 1, 30, 1069, 949)
-    [[282.79193 282.81927 282.81927 ... 282.59467 282.5683  282.52826]
-     [282.8144  282.8144  282.82318 ... 282.53705 282.498   282.44916]
-     [282.78802 282.81927 282.82318 ... 282.45795 282.42767 282.35736]
+    [[278.7257  278.7516  278.7472  ... 281.93176 281.92297 281.84583]
+     [278.67834 278.68665 278.69104 ... 281.90198 281.8756  281.91858]
+     [278.5963  278.5963  278.6046  ... 281.91467 281.8927  281.90198]
      ...
-     [257.0429  257.1054  257.17084 ... 264.62396 264.88275 264.6855 ]
-     [256.9511  257.0302  257.09662 ... 264.2802  264.46967 264.35052]
-     [256.94623 256.9687  257.039   ... 264.08197 264.09564 263.831  ]]
+     [254.05334 254.04504 254.02356 ... 257.29016 257.3849  257.21692]
+     [254.01477 254.01038 254.00208 ... 256.81604 256.81165 256.69934]
+     [254.02795 253.9845  253.98938 ... 256.3849  256.32874 256.1261 ]]
 
 
 ## Retrieving a 2D slice using _xarray_
@@ -151,7 +157,55 @@ ncfile.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).
 
 
 
+    
 ![png](Examples_files/Examples_9_1.png)
+    
+
+
+## Creating a projection-Transformer object from the CF-standard
+This short example shows how to create Transformers from ESPG:4326 (WGS:84) for two of our projections (Arome Arctic and MEPS).
+See the next example for where to find this information from MEPS.
+
+
+```python
+import pyproj
+
+# Define CRS from the cf_variables
+crs_MEPS = pyproj.CRS.from_cf(
+    {
+        "grid_mapping_name": "lambert_conformal_conic",
+        "standard_parallel": [63.3, 63.3],
+        "longitude_of_central_meridian": 15.0,
+        "latitude_of_projection_origin": 63.3,
+        "earth_radius": 6371000.0,
+    }
+)
+crs_AA = pyproj.CRS.from_cf(
+    {
+        "grid_mapping_name": "lambert_conformal_conic",
+        "standard_parallel": [77.5, 77.5],
+        "longitude_of_central_meridian": -25.0,
+        "latitude_of_projection_origin": 77.5,
+        "earth_radius": 6371000.0,
+    }
+)
+
+# Create Transformators with start projection and target projection
+proj_MEPS = pyproj.Proj.from_crs("4326", crs_MEPS)
+proj_AA = pyproj.Proj.from_crs("4326", crs_AA)
+
+# This can then be used to transform lat lon to the carthesian coordinates in the projections
+lat = 69
+lon = 18
+x_MEPS,y_MEPS = proj_MEPS.transform(lon,lat)
+x_AA,y_AA = proj_AA.transform(lon,lat)
+print(f"lat={lat},lon={lon} is projected to x={x_MEPS},y={y_MEPS} for MEPS")
+print(f"lat={lat},lon={lon} is projected to x={x_AA},y={y_AA} for AA")
+
+```
+
+    lat=69,lon=18 is projected to x=6494946.203717616,y=-2594300.23766366 for MEPS
+    lat=69,lon=18 is projected to x=8954720.907351136,y=1689422.3515892928 for AA
 
 
 
@@ -172,12 +226,39 @@ import matplotlib.pyplot as plt
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
 ncfile   = netCDF4.Dataset(filename,"r")
 
+print(ncfile.variables["projection_lambert"])
+```
+
+    <class 'netCDF4._netCDF4.Variable'>
+    int32 projection_lambert()
+        grid_mapping_name: lambert_conformal_conic
+        standard_parallel: [63.3 63.3]
+        longitude_of_central_meridian: 15.0
+        latitude_of_projection_origin: 63.3
+        earth_radius: 6371000.0
+        proj4: +proj=lcc +lat_0=63.3 +lon_0=15 +lat_1=63.3 +lat_2=63.3 +no_defs +R=6.371e+06
+    unlimited dimensions: 
+    current shape = ()
+    filling off
+
+
+
+```python
+crs = pyproj.CRS.from_cf(
+    {
+        "grid_mapping_name": "lambert_conformal_conic",
+        "standard_parallel": [63.3, 63.3],
+        "longitude_of_central_meridian": 15.0,
+        "latitude_of_projection_origin": 63.3,
+        "earth_radius": 6371000.0,
+    }
+)
+# Transformer to project from ESPG:4368 (WGS:84) to our lambert_conformal_conic
+proj = pyproj.Proj.from_crs("4326", crs)
+# Compute projected coordinates of lat/lon point
 lat = 60
 lon = 10
-proj = pyproj.Proj(ncfile.variables["projection_lambert"].proj4)
-
-# Compute projected coordinates of lat/lon point
-X,Y = proj(lon,lat)
+X,Y = proj.transform(lon,lat)
 
 # Find nearest neighbour
 x = ncfile.variables["x"][:]
@@ -187,7 +268,6 @@ Ix = np.argmin(np.abs(x - X))
 Iy = np.argmin(np.abs(y - Y))
 
 ensemble_member = 0
-
 times        = ncfile.variables["time"][:]
 temperatures = ncfile.variables["air_temperature_2m"][:,0,ensemble_member,Iy,Ix]
 
@@ -195,7 +275,9 @@ plt.plot(times,temperatures);
 ```
 
 
-![png](Examples_files/Examples_11_0.png)
+    
+![png](Examples_files/Examples_14_0.png)
+    
 
 
 ## Plotting timeseries for a lon, lat point using xarray
@@ -208,24 +290,51 @@ In this example we plot a timeseries for a single point, defined by its latitude
 import xarray as xr
 import pyproj
 
-
 filename = "https://thredds.met.no/thredds/dodsC/mepslatest/meps_lagged_6_h_latest_2_5km_latest.nc"
 ncfile = xr.open_dataset(filename)
+print(ncfile.projection_lambert)
+
+```
+
+    <xarray.DataArray 'projection_lambert' ()>
+    [1 values with dtype=int32]
+    Attributes:
+        grid_mapping_name:              lambert_conformal_conic
+        standard_parallel:              [63.3 63.3]
+        longitude_of_central_meridian:  15.0
+        latitude_of_projection_origin:  63.3
+        earth_radius:                   6371000.0
+        proj4:                          +proj=lcc +lat_0=63.3 +lon_0=15 +lat_1=63...
+
+
+
+```python
+crs = pyproj.CRS.from_cf(
+    {
+        "grid_mapping_name": "lambert_conformal_conic",
+        "standard_parallel": [63.3, 63.3],
+        "longitude_of_central_meridian": 15.0,
+        "latitude_of_projection_origin": 63.3,
+        "earth_radius": 6371000.0,
+    }
+)
+# Transformer to project from ESPG:4368 (WGS:84) to our lambert_conformal_conic
+proj = pyproj.Proj.from_crs("4326", crs)
+# Compute projected coordinates of lat/lon point
 lat = 60
 lon = 10
-ensemble_member = 0
-proj = pyproj.Proj(ncfile.projection_lambert.proj4)
-
-# Compute projected coordinates of lat/lon point
-X,Y = proj(lon,lat)
+X,Y = proj.transform(lon,lat)
 
 # Find nearest neighbour and plot directly
+ensemble_member = 0
 ncfile.air_temperature_2m.sel(x=X,y=Y,method="nearest").isel(ensemble_member=ensemble_member).plot();
 
 ```
 
 
-![png](Examples_files/Examples_13_0.png)
+    
+![png](Examples_files/Examples_17_0.png)
+    
 
 
 ## Plotting vertical cross-sections and profiles
@@ -298,7 +407,9 @@ plt.gca().invert_yaxis()
 ```
 
 
-![png](Examples_files/Examples_19_0.png)
+    
+![png](Examples_files/Examples_23_0.png)
+    
 
 
 
@@ -324,7 +435,9 @@ plt.gca().invert_yaxis()
 ```
 
 
-![png](Examples_files/Examples_21_0.png)
+    
+![png](Examples_files/Examples_25_0.png)
+    
 
 
 ## Wind direction obtained from x y wind
@@ -333,8 +446,8 @@ In the files you might find wind vectors such as **x_wind_10m**, **y_wind_10m**,
 
 
 ```python
-from netCDF4 import Dataset as NetCDFFile
-import math
+import xarray as xr
+import numpy as np
 #******************************************************************************
 # This routine calculates the local grid rotation (alpha) from input file, 
 # and writes to a separate output file.
@@ -382,25 +495,25 @@ def distance(origin, destination):
     lat2, lon2 = destination
     radius = 6371  # km
 
-    dlat = math.radians(lat2 - lat1)
-    dlon = math.radians(lon2 - lon1)
-    a = (math.sin(dlat / 2) * math.sin(dlat / 2) +
-         math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) *
-         math.sin(dlon / 2) * math.sin(dlon / 2))
-    c = 2 * math.atan2(math.sqrt(a), math.sqrt(1 - a))
+    dlat = np.radians(lat2 - lat1)
+    dlon = np.radians(lon2 - lon1)
+    a = (np.sin(dlat / 2) * np.sin(dlat / 2) +
+         np.cos(np.radians(lat1)) * np.cos(np.radians(lat2)) *
+         np.sin(dlon / 2) * np.sin(dlon / 2))
+    c = 2 * np.arctan2(np.sqrt(a), np.sqrt(1 - a))
     d = radius * c
 
     return d
 
 #*****************************************************************************
 
-nc = NetCDFFile(infile)       
+nc = xr.open_dataset(infile)       
 
 # Variables 
-xx = nc.variables['x'][:]
-yy = nc.variables['y'][:]
-lat = nc.variables['latitude'][:]
-lon = nc.variables['longitude'][:]
+xx = nc.x
+yy = nc.y
+lat = nc.latitude
+lon = nc.longitude
 alpha=lat #Target matrix
 
 for j in range(0,yy.size-1):
@@ -418,7 +531,7 @@ for j in range(0,yy.size-1):
         dlatykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j2,i1],lon[j1,i1]])
         dlonykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j1,i1],lon[j2,i1]])
 
-        alpha[j,i]=math.atan2(dlatykm,dlonykm)*180/math.pi - 90
+        alpha[j,i]=np.arctan2(dlatykm,dlonykm)*180/np.pi - 90
 
 # Make NetCDF file
 rg = NetCDFFile(outfile, "w", format="NETCDF4")
@@ -429,6 +542,163 @@ alph[:]=alpha
 rg.close()
 
 ```
+
+
+    ---------------------------------------------------------------------------
+
+    KeyboardInterrupt                         Traceback (most recent call last)
+
+    Cell In[18], line 83
+         80 else:
+         81     i1=i; i2=i+1
+    ---> 83 dlatykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j2,i1],lon[j1,i1]])
+         84 dlonykm=distance([lat[j1,i1],lon[j1,i1]],[lat[j1,i1],lon[j2,i1]])
+         86 alpha[j,i]=np.arctan2(dlatykm,dlonykm)*180/np.pi - 90
+
+
+    Cell In[18], line 51, in distance(origin, destination)
+         48 radius = 6371  # km
+         50 dlat = np.radians(lat2 - lat1)
+    ---> 51 dlon = np.radians(lon2 - lon1)
+         52 a = (np.sin(dlat / 2) * np.sin(dlat / 2) +
+         53      np.cos(np.radians(lat1)) * np.cos(np.radians(lat2)) *
+         54      np.sin(dlon / 2) * np.sin(dlon / 2))
+         55 c = 2 * np.arctan2(np.sqrt(a), np.sqrt(1 - a))
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/_typed_ops.py:209, in DataArrayOpsMixin.__sub__(self, other)
+        208 def __sub__(self, other):
+    --> 209     return self._binary_op(other, operator.sub)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/dataarray.py:4358, in DataArray._binary_op(self, other, f, reflexive)
+       4354 other_variable = getattr(other, "variable", other)
+       4355 other_coords = getattr(other, "coords", None)
+       4357 variable = (
+    -> 4358     f(self.variable, other_variable)
+       4359     if not reflexive
+       4360     else f(other_variable, self.variable)
+       4361 )
+       4362 coords, indexes = self.coords._merge_raw(other_coords, reflexive)
+       4363 name = self._result_name(other)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/_typed_ops.py:399, in VariableOpsMixin.__sub__(self, other)
+        398 def __sub__(self, other):
+    --> 399     return self._binary_op(other, operator.sub)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/variable.py:2634, in Variable._binary_op(self, other, f, reflexive)
+       2632     other_data, self_data, dims = _broadcast_compat_data(other, self)
+       2633 else:
+    -> 2634     self_data, other_data, dims = _broadcast_compat_data(self, other)
+       2635 keep_attrs = _get_keep_attrs(default=False)
+       2636 attrs = self._attrs if keep_attrs else None
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/variable.py:3120, in _broadcast_compat_data(self, other)
+       3119 def _broadcast_compat_data(self, other):
+    -> 3120     if all(hasattr(other, attr) for attr in ["dims", "data", "shape", "encoding"]):
+       3121         # `other` satisfies the necessary Variable API for broadcast_variables
+       3122         new_self, new_other = _broadcast_compat_variables(self, other)
+       3123         self_data = new_self.data
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/variable.py:3120, in <genexpr>(.0)
+       3119 def _broadcast_compat_data(self, other):
+    -> 3120     if all(hasattr(other, attr) for attr in ["dims", "data", "shape", "encoding"]):
+       3121         # `other` satisfies the necessary Variable API for broadcast_variables
+       3122         new_self, new_other = _broadcast_compat_variables(self, other)
+       3123         self_data = new_self.data
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/variable.py:435, in Variable.data(self)
+        433     return self._data
+        434 else:
+    --> 435     return self.values
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/variable.py:608, in Variable.values(self)
+        605 @property
+        606 def values(self):
+        607     """The variable's data as a numpy.ndarray"""
+    --> 608     return _as_array_or_item(self._data)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/variable.py:314, in _as_array_or_item(data)
+        300 def _as_array_or_item(data):
+        301     """Return the given values as a numpy array, or as an individual item if
+        302     it's a 0d datetime64 or timedelta64 array.
+        303 
+       (...)
+        312     TODO: remove this (replace with np.asarray) once these issues are fixed
+        313     """
+    --> 314     data = np.asarray(data)
+        315     if data.ndim == 0:
+        316         if data.dtype.kind == "M":
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/indexing.py:653, in MemoryCachedArray.__array__(self, dtype)
+        652 def __array__(self, dtype=None):
+    --> 653     self._ensure_cached()
+        654     return np.asarray(self.array, dtype=dtype)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/indexing.py:650, in MemoryCachedArray._ensure_cached(self)
+        648 def _ensure_cached(self):
+        649     if not isinstance(self.array, NumpyIndexingAdapter):
+    --> 650         self.array = NumpyIndexingAdapter(np.asarray(self.array))
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/indexing.py:623, in CopyOnWriteArray.__array__(self, dtype)
+        622 def __array__(self, dtype=None):
+    --> 623     return np.asarray(self.array, dtype=dtype)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/indexing.py:524, in LazilyIndexedArray.__array__(self, dtype)
+        522 def __array__(self, dtype=None):
+        523     array = as_indexable(self.array)
+    --> 524     return np.asarray(array[self.key], dtype=None)
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/backends/netCDF4_.py:85, in NetCDF4ArrayWrapper.__getitem__(self, key)
+         84 def __getitem__(self, key):
+    ---> 85     return indexing.explicit_indexing_adapter(
+         86         key, self.shape, indexing.IndexingSupport.OUTER, self._getitem
+         87     )
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/core/indexing.py:815, in explicit_indexing_adapter(key, shape, indexing_support, raw_indexing_method)
+        793 """Support explicit indexing by delegating to a raw indexing method.
+        794 
+        795 Outer and/or vectorized indexers are supported by indexing a second time
+       (...)
+        812 Indexing result, in the form of a duck numpy-array.
+        813 """
+        814 raw_key, numpy_indices = decompose_indexer(key, shape, indexing_support)
+    --> 815 result = raw_indexing_method(raw_key.tuple)
+        816 if numpy_indices.tuple:
+        817     # index the loaded np.ndarray
+        818     result = NumpyIndexingAdapter(np.asarray(result))[numpy_indices]
+
+
+    File ~/anaconda3/envs/Dokumentasjon/lib/python3.10/site-packages/xarray/backends/netCDF4_.py:98, in NetCDF4ArrayWrapper._getitem(self, key)
+         96     with self.datastore.lock:
+         97         original_array = self.get_array(needs_lock=False)
+    ---> 98         array = getitem(original_array, key)
+         99 except IndexError:
+        100     # Catch IndexError in netCDF4 and return a more informative
+        101     # error message.  This is most often called when an unsorted
+        102     # indexer is used before the data is loaded from disk.
+        103     msg = (
+        104         "The indexing operation you are attempting to perform "
+        105         "is not valid on netCDF4.Variable object. Try loading "
+        106         "your data into memory first by calling .load()."
+        107     )
+
+
+    KeyboardInterrupt: 
+
 
 ## Calculating model level height
 
@@ -492,12 +762,14 @@ height_at_k.isel(hybrid=0).plot()
 
 
 
-    <matplotlib.collections.QuadMesh at 0x7ff3ed0ee2e0>
+    <matplotlib.collections.QuadMesh at 0x7fcdbec9a4a0>
 
 
 
 
-![png](Examples_files/Examples_26_1.png)
+    
+![png](Examples_files/Examples_30_1.png)
+    
 
 
 
@@ -508,10 +780,12 @@ height_at_k.isel(hybrid=max_k).plot()
 
 
 
-    <matplotlib.collections.QuadMesh at 0x7ff3ecfe6160>
+    <matplotlib.collections.QuadMesh at 0x7fcdbeb57340>
 
 
 
 
-![png](Examples_files/Examples_27_1.png)
+    
+![png](Examples_files/Examples_31_1.png)
+    
 
