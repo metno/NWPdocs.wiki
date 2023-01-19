@@ -115,6 +115,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Known data issues
 
+1) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
 
 ## Experimental probabilistic parameters
 
