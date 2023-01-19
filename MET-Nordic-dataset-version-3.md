@@ -114,8 +114,11 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 | 2013.09.17 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
 
 ## Known data issues
+1) The background NWP model used changes significantly on 2016-11-08. Period to this, NWP modelling system contains a single determinsitic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
 
-1) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
+2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
+
+3) Longwave radiation does not exist for the time period 2014-01-01T00Z to 2014-09-30T23Z.
 
 ## Experimental probabilistic parameters
 
