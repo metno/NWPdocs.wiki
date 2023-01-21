@@ -4,8 +4,8 @@
 [Available data streams](#available-data-streams)<br>
 [Files](#files)<br>
 [Parameters](#parameters)<br>
-[Known data issues](#known-data-issues)<br>
 [Experimental probabilistic parameters](#experimental-probabilistic-parameters)<br>
+[Known data issues](#known-data-issues)<br>
 [References](#references)<br>
 [More information](#more-information)<br>
 
@@ -114,13 +114,6 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 | 2013.12.21 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
 | 2012.09.01 - 2013.12.21 | MET AROME MetCoOp reforecast (determinsitic) |
 
-## Known data issues
-1) The background NWP model used changes significantly on 2016-11-08. Period to this, NWP modelling system contains a single determinsitic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
-
-2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
-
-3) Longwave radiation does not exist for the time period 2014-01-01T00Z to 2014-09-30T23Z.
-
 ## Experimental probabilistic parameters
 
 In addition to the above parameters, the files in Rerun archive version 3 also contain experimental parameters that aim to represent precipitation uncertainty. They are only available for the time period 2016.11.08-2022.11.30 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
@@ -129,6 +122,14 @@ In addition to the above parameters, the files in Rerun archive version 3 also c
 |-----------|-----------|-----|
 precipitation_amount_quantile | 10th and 90th percentiles of the precipitation distribution.|K|
 precipitation_amount_gt | Probability of exceeding 0.1 mm of precipitation.|1|
+
+## Known data issues
+Here are a list of issues with the dataset that we are aware of:
+1) The background NWP model used changes significantly on 2016-11-08. Period to this, NWP modelling system contains a single determinsitic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
+
+2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
+
+3) Longwave radiation does not exist for the time period 2014-01-01T00Z to 2014-09-30T23Z.
 
 ## References 
 
