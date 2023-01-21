@@ -40,9 +40,9 @@ The various data streams are summarized as follows:
     * Availability: 2018.03.01 - now
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
 * **MET Nordic rerun archive version 3**:
-    * Released November 2022.
-    * Availability: 2013.09.01 - 2022.10.31
-    * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
+    * Released January 2023.
+    * Availability: 2013.09.01 - 2023.01.31
+    * Analyses available for every hour
     * Changes relative to Version 22:
        * Fixed a bug in short-wave radiation
        * Added long-wave radiation to analyses and forecasts
