@@ -116,7 +116,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Experimental probabilistic parameters
 
-In addition to the above parameters, the files in Rerun archive version 3 also contain experimental parameters that aim to represent precipitation uncertainty. They are only available for the time period 2016.11.08-2022.11.30 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
+In addition to the above parameters, the files in Rerun archive version 3 also contain experimental parameters that aim to represent precipitation uncertainty. They are only available for the time period 2016.11.08-2023.01.31 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
 
 |NetCDF name|Description|Units|
 |-----------|-----------|-----|
