@@ -43,12 +43,11 @@ The various data streams are summarized as follows:
     * Released January 2023.
     * Availability: 2013.09.01 - 2023.01.31
     * Analyses available for every hour
-    * Changes relative to Version 22:
+    * Changes relative to Version 2:
        * Fixed a bug in short-wave radiation
-       * Added long-wave radiation to analyses and forecasts
+       * Added long-wave radiation
        * Changed algorithm for estimating precipitation
        * Improved cloud cover analyses and forecasts using webcameras
-       * Changes to operational system that reduces the number of holes in archive
 * **MET Nordic rerun archive version 2**:
     * Released August 2020.
     * Changes relative to Version 1:
