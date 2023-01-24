@@ -16,7 +16,7 @@
 The MET Nordic dataset consists of post-processed products that (a) describe the current and past weather (analyses), and (b) gives our best estimate of the weather in the future (forecasts). The products integrate output from MetCoOp Ensemble Prediction System (MEPS) as well as measurements from various observational sources, including crowdsourced weather stations. These products are **deterministic**, that is they contain only a single realization of the weather.
 
 **MET Nordic Analysis** is the analysis product, which contains the weather for a given hour. **MET Nordic Forecast** is the most up-to-date forecast forward in time. The forecast length can vary from 58 to 64 hours, depending on how recent the available model input is. Both products are updated every hour as new observations and model fields become available. The dataset covers Norway, Denmark, Sweden, Finland, and part of the Baltic countries (see map on [overview page](https://github.com/metno/NWPdocs/wiki)). The grid has a spacing of 1 km. The coordinate reference system used is Lambert conformal conic and the proj4 string is
-```+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06```.
+"+proj=lcc +lat_0=63 +lon_0=15 +lat_1=63 +lat_2=63 +no_defs +R=6.371e+06".
 
 The forecast product forms the basis for the forecasts on Yr (https://www.yr.no). Both analyses and forecasts and are freely available for download.
 
