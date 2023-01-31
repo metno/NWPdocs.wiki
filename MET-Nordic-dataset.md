@@ -1,3 +1,6 @@
+**Updated: January 31, 2023**: MET Nordic Renalysis Version 3 released
+
+
 [Overview](#overview)<br>
 [Available data streams](#available-data-streams)<br>
 [Files](#files)<br>
@@ -6,8 +9,6 @@
 [Known data issues](#known-data-issues)<br>
 [References](#references)<br>
 [More information](#more-information)<br>
-
-**Updated: January 31, 2023**
 
 ## Overview
 
