@@ -24,7 +24,9 @@ We will soon remove the proj4 string from the projection information. We encoura
     projection_lambert:latitude_of_projection_origin = 77.5 ;   
     projection_lambert:earth_radius = 6371000. ;   
     projection_lambert:proj4 = "+proj=lcc +lat_0=77.5 +lon_0=-25 +lat_1=77.5 +lat_2=77.5 +no_defs +R=6.371e+06" ;
-A complete example is described [here](https://github.com/metno/NWPdocs/wiki/Examples#creating-a-projection-transformer-object-from-the-cf-standard):
+A complete example is described [here](https://github.com/metno/NWPdocs/wiki/Examples#creating-a-projection-transformer-object-from-the-cf-standard). <br>
+More info and background can be found here: https://pyproj4.github.io/pyproj/latest/build_crs_cf.html and https://cfconventions.org/cf-conventions/cf-conventions.html#appendix-grid-mappings
+
 
 
 ### Model level height: how to calculate?
