@@ -41,7 +41,7 @@ The various data streams are summarized as follows:
 * **MET Nordic rerun archive version 3**:
     * Released January 2023.
     * Availability: 2013.09.01 - 2023.01.31
-    * Analyses available for every hour
+    * Includes analyses only
     * Changes relative to Version 2:
        * Fixed a bug in short-wave radiation
        * Added long-wave radiation
