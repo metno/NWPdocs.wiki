@@ -29,6 +29,20 @@ Test files without the proj4-string are available here: https://thredds.met.no/t
 More info and background can be found here: https://pyproj4.github.io/pyproj/latest/build_crs_cf.html and https://cfconventions.org/cf-conventions/cf-conventions.html#appendix-grid-mappings 
 
 
+### Handling slight change in MEPS grid since 30. January 2023
+On 2023-01-30 09:00 the MEPS grid changed slightly due to the production enviroment was moved to new infrastructure. This has no geophysical significance as the change is in order of cm, but might give trouble if you are expecting a constant grid. A workaround to transform the grid to the old one can be:
+
+    import numpy as np
+    import xarray as xr
+    
+    new_grid_file= xr.open_dataset(
+        'https://thredds.met.no/thredds/dodsC/meps25epsarchive/2023/01/30/meps_det_2_5km_20230130T09Z.nc'
+    )
+    old_grid_file = new_grid_file.assign_coords(
+        x=np.round(new_grid_file.indexes['x'] + 84.0) - 84.0,
+        y=np.round(new_grid_file.indexes['y'] + 17.875) - 17.875
+    )
+
 
 ### Model level height: how to calculate?
 
