@@ -4,7 +4,7 @@ Previously, we archived typically a "det" file for the control run and a "subset
 
 Test data: <br>
 https://thredds.met.no/thredds/catalog/metusers/eivinds/meps_new_archive/archive/catalog.html <br>
-**File names and directory structures are temporary and subject to change**
+**File names and directory structures are temporary and subject to change. Final version ready latest April 18th**
 
     meps_det_sfc_20230228T03Z.ncml -> Control member for 03 cycle, single surface parameters
     meps_det_hl_20230228T03Z.ncml  -> Control member for 03 cycle, height level parameters
