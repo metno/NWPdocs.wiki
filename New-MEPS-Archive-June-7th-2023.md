@@ -17,6 +17,6 @@ https://thredds.met.no/thredds/catalog/metusers/eivinds/meps_new_archive/archive
 Some notes:
 * For control members, we archive all parameters as before. For perturbed members, we only archive a subset of the parameters, similar to what was in the subset file before. However, since we do not do lagged products, we now have an added benefit of **providing all 0-66 time steps for all members**.
 * Cleaning of e.g. model level files and some of the members  will be done over time, **we will not keep everything indefinitely**. Details to come later
-* There will be a transition period. We will keep the current subset files for 30 days in the archive before being removed. We will also rewrite the entire archive to fit the new archive regime as far as we can, details to be decided later. (We are not able to fully move to new system since the lagged files do not contain all necessary information for all time steps)
+* There will be a transition period. We will **keep the current subset files for 30 days** in the archive before being removed. We will also rewrite the entire archive to fit the new archive regime as far as we can, details to be decided later. (We are not able to fully move to new system since the lagged files do not contain all necessary information for all time steps)
 
 
