@@ -10,7 +10,7 @@ https://thredds.met.no/thredds/catalog/metusers/eivinds/meps_new_archive/archive
     meps_det_hl_20230228T03Z.ncml  -> Control member for 03 cycle, height level parameters
     meps_det_pl_20230228T03Z.ncml  -> Control member for 03 cycle, pressure level parameters
     meps_det_ml_20230228T03Z.ncml  -> Control member for 03 cycle, model level parameters
-    meps_mbr003_sfc_20230228T04Z.ncml -> Perturbed member nr 03 for 04 cycle, surface parameters
+    meps_mbr003_sfc_20230228T04Z.ncml -> Perturbed member nr 03 for 04 cycle, single surface parameters
     (..)
     meps_mbrxxx_levtype_yyyymmddThhZ.ncml 
 
