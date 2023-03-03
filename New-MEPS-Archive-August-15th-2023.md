@@ -1,5 +1,5 @@
-# MEPS Archive files to be changed June 7th 2023
-Due to limitations of scalability in current archive strategy of MEPS, we will change how archiving is done, starting on **June 7th 2023**.<br>
+# MEPS Archive files to be changed August 15th 2023
+Due to limitations of scalability in current archive strategy of MEPS, we will change how archiving is done, starting on **August 15th 2023**.<br>
 Previously, we archived typically a "det" file for the control run and a "subset" file which contained ensemble data for a selected number of parameters. This will fundamentally change. Going forwards, we will instead split up, and **archive each member separately**. Further, we will split so there is one file per hour, and one file per level type. We will enable ncml-overbinding so you will have one file per cycle, member and level type. However, we will **no longer provide lagged ensemble products**. These will have to be produced by the user utilising the data available. All the data required to do so will be available.
 
 Test data: <br>
