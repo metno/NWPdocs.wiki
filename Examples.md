@@ -191,8 +191,8 @@ crs_AA = pyproj.CRS.from_cf(
 )
 
 # Create Transformators with start projection and target projection
-proj_MEPS = pyproj.Proj.from_crs("4326", crs_MEPS)
-proj_AA = pyproj.Proj.from_crs("4326", crs_AA)
+proj_MEPS = pyproj.Proj.from_crs(4326, crs_MEPS, always_xy=True)
+proj_AA = pyproj.Proj.from_crs(4326, crs_AA, always_xy=True)
 
 # This can then be used to transform lat lon to the carthesian coordinates in the projections
 lat = 69
@@ -254,7 +254,7 @@ crs = pyproj.CRS.from_cf(
     }
 )
 # Transformer to project from ESPG:4368 (WGS:84) to our lambert_conformal_conic
-proj = pyproj.Proj.from_crs("4326", crs)
+proj = pyproj.Proj.from_crs(4326, crs, always_xy=True)
 # Compute projected coordinates of lat/lon point
 lat = 60
 lon = 10
@@ -319,7 +319,7 @@ crs = pyproj.CRS.from_cf(
     }
 )
 # Transformer to project from ESPG:4368 (WGS:84) to our lambert_conformal_conic
-proj = pyproj.Proj.from_crs("4326", crs)
+proj = pyproj.Proj.from_crs(4326, crs, always_xy=True)
 # Compute projected coordinates of lat/lon point
 lat = 60
 lon = 10
