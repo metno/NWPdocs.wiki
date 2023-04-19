@@ -127,7 +127,7 @@ Here are a list of issues with the dataset that we are aware of:
 
 2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
 
-3) Longwave radiation is not available in the reanalysis for the time period 2014-01-01T00Z to 2014-09-30T23Z and 2019-03-03T13 to 2019-03-04T02.
+3) Longwave radiation is not available in the reanalysis for the time period 2014-01-01T00Z to 2014-09-30T23Z, most of 2016, and 2019-03-03T13 to 2019-03-04T02.
 
 ## References 
 
