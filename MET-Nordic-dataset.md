@@ -141,6 +141,7 @@ _Advances in Science and Research_ **17**, 153-163
 C Lussana, TN Nipen, IA Seierstad, CA Elo  _Nonlinear Processes in Geophysics_, 2021
 * [Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations](https://doi.org/10.1002/qj.3646)
 C Lussana, IA Seierstad, TN Nipen, L Cantarello, _Q J R Meteorol Soc._, 2019
+* [Exploratory analysis of citizen observations of hourly precipitation over Scandinavia](https://asr.copernicus.org/articles/20/35/2023/) C Lussana, E. Baietti, L. B{\aa}serud, T. N. Nipen, and I. A. Seierstad, _Advances in Science and Research_, 2023
 
 More information
 ----------------
