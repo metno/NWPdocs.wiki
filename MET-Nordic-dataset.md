@@ -132,16 +132,16 @@ Here are a list of issues with the dataset that we are aware of:
 ## References 
 
 * [Adopting Citizen Observations in Operational Weather Prediction](https://journals.ametsoc.org/view/journals/bams/101/1/bams-d-18-0237.1.xml)
-TN Nipen, IA Seierstad, C Lussana, J Kristiansen, Ø Hov
+TN Nipen, IA Seierstad, C Lussana, J Kristiansen, Ø Hov, 2020:
 _Bulletin of the American Meteorological Society_ **101** (1), E43-E57
 *  [TITAN automatic spatial quality control of meteorological in-situ observations](https://asr.copernicus.org/articles/17/153/2020/)
 L Båserud, C Lussana, TN Nipen, IA Seierstad, L Oram, T Aspelien
 _Advances in Science and Research_ **17**, 153-163
 * [Ensemble-based statistical interpolation with Gaussian anamorphosis for the spatial analysis of precipitation](https://npg.copernicus.org/articles/28/61/2021/)
-C Lussana, TN Nipen, IA Seierstad, CA Elo  _Nonlinear Processes in Geophysics_, 2021
+C Lussana, TN Nipen, IA Seierstad, and CA Elo, 2021: _Nonlinear Processes in Geophysics_
 * [Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations](https://doi.org/10.1002/qj.3646)
-C Lussana, IA Seierstad, TN Nipen, L Cantarello, _Q J R Meteorol Soc._, 2019
-* [Exploratory analysis of citizen observations of hourly precipitation over Scandinavia](https://asr.copernicus.org/articles/20/35/2023/) C Lussana, E. Baietti, L. Båserud, T. N. Nipen, and I. A. Seierstad, _Advances in Science and Research_, 2023
+C Lussana, IA Seierstad, TN Nipen, and L Cantarello, 2019: _Q J R Meteorol Soc._
+* [Exploratory analysis of citizen observations of hourly precipitation over Scandinavia](https://asr.copernicus.org/articles/20/35/2023/) C Lussana, E. Baietti, L. Båserud, T. N. Nipen, and I. A. Seierstad, 2023: _Advances in Science and Research_, 20, 35-48.
 
 More information
 ----------------
