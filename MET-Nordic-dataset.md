@@ -97,6 +97,8 @@ Here are the variables that are available in the dataset. The starting point is 
 | relative_humidity_2m | Instantaneous relative humidity at 2 m.  Bilinear interpolation from 2.5 km NWP. |1|
 | wind_speed_10m | 10 minute average speed of wind at 10m. Downscaling using an elevation gradient method. |m/s|
 | wind_direction_10m | 10 minute average direction of wind at 10m. Direction is where wind is from, and 0 indicates wind from North. Downscaling using an elevation gradient method. Nearest neighbour interpolation from 2.5 km NWP. |degree|
+| altitude | Altitude above sea-level of each grid cell |m|
+| land_area_fraction | Fraction of each grid cell that is land (not sea) |1|
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
