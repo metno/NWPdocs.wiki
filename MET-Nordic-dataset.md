@@ -7,7 +7,7 @@
 [Parameters](#parameters)<br>
 [Known data issues](#known-data-issues)<br>
 [Experimental probabilistic parameters](#experimental-probabilistic-parameters)<br>
-[Experimental product: MET Nordic long-term consistent](#experimental-product-MET-Nordic-long-term-consistent)<br>
+[Experimental long-term consistent product](#experimental-long-term-consistent-product)<br>
 [References](#references)<br>
 [More information](#more-information)<br>
 
@@ -132,7 +132,7 @@ In addition to the above parameters, the files in Rerun archive version 3 also c
 precipitation_amount_quantile | 10th and 90th percentiles of the precipitation distribution.|K|
 precipitation_amount_gt | Probability of exceeding 0.1 mm of precipitation.|1|
 
-## Experimental product: MET Nordic long-term consistent
+## Experimental long-term consistent product
 
 We have plans to post-process climate reanalysis datasets with similar methods as those used for MET Nordic analysis, such that additional data streams will be added to those presented above in Section [Available data streams](#available-data-streams).
 Datasets based on reanalyses will allow for: i) reconstruction of longer time periods; ii) provide long-term consistent gridded fields of near-surface variables.
@@ -149,10 +149,11 @@ The data stream is summarized as follows:
     * Includes analyses only
     * based on NORA3 hourly fields of near-surface variables
 
-Files
+The dataset can be accessed as described in Section [Files](#files), at the path:
+
 | Stream | Filenames |
 |---------|-----------|
-| Operational real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
+| Long-term consistent | `metppltcarchivev1/{year}/{month}/{day}/met_analysis_ltc_1_0km_nordic_{timestamp}.nc` |
 
 ## References 
 
