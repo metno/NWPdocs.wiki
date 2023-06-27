@@ -7,7 +7,7 @@
 [Parameters](#parameters)<br>
 [Known data issues](#known-data-issues)<br>
 [Experimental probabilistic parameters](#experimental-probabilistic-parameters)<br>
-[Experimental product: MET Nordic analysis long-term consistent](#experimental-product-MET-Nordic-long-term-consistent)<br>
+[Experimental product: MET Nordic long-term consistent](#experimental-product-MET-Nordic-long-term-consistent)<br>
 [References](#references)<br>
 [More information](#more-information)<br>
 
