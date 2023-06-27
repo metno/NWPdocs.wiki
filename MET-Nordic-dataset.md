@@ -158,10 +158,10 @@ The dataset can be accessed as described in Section [Files](#files), at the path
 
 ## Derived products
 
-For the convenience of users, we also make available some products derived from the original MET Nordic analysis hourly gridded fields.
+We make available some products derived from the original MET Nordic analysis hourly gridded fields.
 The derived products can be divided in two main classes: i) 3-hour or daily time-aggregated products; ii) climate indices.
 
-These products are provided with limited support. The products will be updated periodically according to our convenience. You are welcome to use the products and report problems with it, but we reserve the right to respond and resolve reported problems with lower priority than for the other MET Nordic products.
+These products are provided with limited support. The products will be updated periodically at our best convenience. You are welcome to use the products and report issues, but we reserve the right to respond and resolve reported problems with lower priority than for the other MET Nordic products.
 
 Links to the products are similar to what described in Section [Files](#files).
 The specific indications for these files are shown in the following table:
