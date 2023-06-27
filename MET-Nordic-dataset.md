@@ -7,6 +7,7 @@
 [Parameters](#parameters)<br>
 [Known data issues](#known-data-issues)<br>
 [Experimental probabilistic parameters](#experimental-probabilistic-parameters)<br>
+[Experimental product: MET Nordic analysis long-term consistent](#experimental-product-MET-Nordic-long-term-consistent)<br>
 [References](#references)<br>
 [More information](#more-information)<br>
 
@@ -131,6 +132,28 @@ In addition to the above parameters, the files in Rerun archive version 3 also c
 precipitation_amount_quantile | 10th and 90th percentiles of the precipitation distribution.|K|
 precipitation_amount_gt | Probability of exceeding 0.1 mm of precipitation.|1|
 
+## Experimental product: MET Nordic long-term consistent
+
+We have plans to post-process climate reanalysis datasets with similar methods as those used for MET Nordic analysis, such that additional data streams will be added to those presented above in Section [Available data streams](#available-data-streams).
+Datasets based on reanalyses will allow for: i) reconstruction of longer time periods; ii) provide long-term consistent gridded fields of near-surface variables.
+
+Currently, we have post-processed the NORA3 dataset (Haakenstad et al. 2021; Haakenstad and Breivik 2022) with statistical methods and the NORA3 near-surface fields are now available on the MET Nordic grid (1 km of grid spacing). The parameters considered are those described in the Table [Parameters](#parameters).
+
+It is worth remarking that i) currently we have not combined NORA3 variables with observational data, though this is in our plan for the future; ii) this data stream is made available to the general public as an experimental product, which means that we have carried out a limited quality check of the data and that the dataset may change without warnings.
+
+The data stream is summarized as follows:
+
+* **MET Nordic long-term consistent**:
+    * Released June 2023.
+    * Availability: 1975.01.01 - 2022.12.31 (updated with the latest data 3-4 times a year)
+    * Includes analyses only
+    * based on NORA3 hourly fields of near-surface variables
+
+Files
+| Stream | Filenames |
+|---------|-----------|
+| Operational real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
+
 ## References 
 
 * [Adopting Citizen Observations in Operational Weather Prediction](https://journals.ametsoc.org/view/journals/bams/101/1/bams-d-18-0237.1.xml)
@@ -144,6 +167,8 @@ C Lussana, TN Nipen, IA Seierstad, and CA Elo, 2021: _Nonlinear Processes in Geo
 * [Spatial interpolation of two‐metre temperature over Norway based on the combination of numerical weather prediction ensembles and in situ observations](https://doi.org/10.1002/qj.3646)
 C Lussana, IA Seierstad, TN Nipen, and L Cantarello, 2019: _Q J R Meteorol Soc._
 * [Exploratory analysis of citizen observations of hourly precipitation over Scandinavia](https://asr.copernicus.org/articles/20/35/2023/) C Lussana, E. Baietti, L. Båserud, T. N. Nipen, and I. A. Seierstad, 2023: _Advances in Science and Research_, 20, 35-48.
+* [NORA3: A Nonhydrostatic High-Resolution Hindcast of the North Sea, the Norwegian Sea, and the Barents Sea](https://journals.ametsoc.org/view/journals/apme/60/10/JAMC-D-21-0029.1.xml) Haakenstad, H., Ø. Breivik, B. R. Furevik, M. Reistad, P. Bohlinger, and O. J. Aarnes, 2021: NORA3: A Nonhydrostatic High-Resolution Hindcast of the North Sea, the Norwegian Sea, and the Barents Sea. J. Appl. Meteor. Climatol., 60, 1443–1464, https://doi.org/10.1175/JAMC-D-21-0029.1. 
+* [NORA3. Part II: Precipitation and Temperature Statistics in Complex Terrain Modeled with a Nonhydrostatic Model](https://journals.ametsoc.org/view/journals/apme/61/10/JAMC-D-22-0005.1.xml) Haakenstad, H., and Ø. Breivik, 2022: NORA3. Part II: Precipitation and Temperature Statistics in Complex Terrain Modeled with a Nonhydrostatic Model. J. Appl. Meteor. Climatol., 61, 1549–1572, https://doi.org/10.1175/JAMC-D-22-0005.1. 
 
 More information
 ----------------
