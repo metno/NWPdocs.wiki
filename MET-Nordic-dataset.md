@@ -156,6 +156,8 @@ The dataset can be accessed as described in Section [Files](#files), at the path
 |---------|-----------|
 | Long-term consistent version 1 | `metppltcarchivev1/{year}/{month}/{day}/met_analysis_ltc_1_0km_nordic_{timestamp}.nc` |
 
+An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metppltcarchivev1/2020/06/01/met_analysis_ltc_1_0km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/metppltcarchivev1/2020/06/01/met_analysis_ltc_1_0km_nordic_20200601T12Z.nc.
+
 ## Derived products
 
 We make available some products derived from the original MET Nordic analysis hourly gridded fields.
