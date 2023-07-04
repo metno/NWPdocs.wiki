@@ -1,5 +1,5 @@
 ## IMPORTANT -- NEW ARCHIVE REGIME FROM 30. SEPTEMBER 
-Due to limitations of scalability in the current archive strategy of MEPS, we need to DRAMATICALLY change how archiving is done. <br>
+Due to limitations of scalability in the current archive strategy of MEPS, we need to change how archiving is done. <br>
 We want to enforce the new regime by **September 30th 2023**. We strongly encourage users to adapt to this regime as soon as possible.
 
 [TEST DATA](https://thredds.met.no/thredds/catalog/metusers/eivinds/meps_new_archive/archive/2023/05/10/catalog.html)
