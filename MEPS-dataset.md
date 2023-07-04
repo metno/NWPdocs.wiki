@@ -1,7 +1,6 @@
 [About MEPS](#about-meps) <br>
 [MEPS file overview](#meps-file-overview) <br>
 [MEPS parameters](#meps-parameters) <br>
-[IMPORTANT -- NEW ARCHIVE REGIME FROM 30. SEPTEMBER](#important----new-archive-regime-from-30-september)<br>
 [Archive strategy](#archive-strategy) <br>
 [Differences between MEPS and AROME-Arctic](#differences-between-meps-and-arome-arctic) <br>
 [Domains](#domains) <br>
