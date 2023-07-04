@@ -32,7 +32,7 @@ We currently plan to keep the following after 16 months:
 * det_sfc: Keep everything
 * det_pl, det_hl: Keep 00,06,12,18z cycles
 * det_ml: Keep only 00z cycle
-* mbr_sfc: Keep only 2 out of 5 members per hour; 12 members per 6 hours (inc control member)
-* mbr_pl: Keep 00,06,12,18z cycles , 2/5 members/hour
+* mbr_sfc, mbr_pl: There will be reduction of members archived, details not yet decided.
+
 
 
