@@ -1,4 +1,4 @@
-**Updated: January 31, 2023**: MET Nordic Renalysis Version 3 released
+**Updated: September 22, 2023**: MET Nordic Reanalysis version 1 and 2 will be decommissioned on November 30th, and the data will no longer be accessible. Please refer to MET Nordic Reanalysis Version 3.
 
 
 [Overview](#overview)<br>
@@ -49,14 +49,14 @@ The various data streams are summarized as follows:
        * Added long-wave radiation
        * Changed algorithm for estimating precipitation
        * Improved cloud cover analyses and forecasts using webcameras
-* **MET Nordic rerun archive version 2**:
+* **MET Nordic rerun archive version 2 (WARNING: This data stream will be decommissioned on November 30th, and the data will no longer be accessible)**:
     * Released August 2020.
     * Changes relative to Version 1:
        * Improved Data quality control for precipitation. A larger number of observations have been used.
        * Fixed minor issues for the other variables.
        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
        * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic rerun archive version 1**:
+* **MET Nordic rerun archive version 1 (WARNING: This data stream will be decommissioned on November 30th, and the data will no longer be accessible)**:
     * released June 2019
 
 The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with solid colours:
