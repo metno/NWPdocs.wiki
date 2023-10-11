@@ -36,22 +36,11 @@ Unless otherwise specified, the file is only available as ncml.
   * Available as ncml or nc.
 * meps_lagged_6_h_vc_2_5km_YYYYMMDDThhZ.ncml
   * Output from ensemble. Contains vertical profiles and cross sections.
-* meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
-  * Contains output for lightning related products (thunderstorm_index_combined and helicopter_triggered_index)
-* meps_det_ppalgs_2_5km_YYYYMMDDThhZ.ncml
-  * To be phased out.
 * archive
   * Link to the latest files added to MEPS archive, including static url for the latest files.
 
 ### Contents of MEPS archive catalogue ###
-All files available as NetCDF
-* meps_det_2_5km_YYYYMMDDThhZ.nc
-  * Updated every 3 hours
-* meps_lagged_6_h_subset_2_5km_YYYYMMDDThhZ.nc
-  * Updated every 6 hours
-* meps_det_thunder_2_5km_YYYYMMDDThhZ.nc
-* meps_det_ppalgs_2_5km_YYYYMMDDThhZ.nc
-
+NOTE The MEPS archive regime has [changed](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023).
 
 ## MEPS parameters
 There is a wide range of parameters available in the output files. Below is an explanation for some of the parameters. For the others we refer to the metadata in the files themselves.
@@ -110,6 +99,9 @@ Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-pr
 
 
 ## MEPS Changelog
+### 2023.10.01 (New MEPS Archive regime)
+The MEPS Archive regime has changed. No longer archiving meps_det_*.nc and meps_subset_*.nc NetCDF-files. Rather we produce one file per member, level type and time step, and ncml-files pointing to these.  [More details here](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023)
+
 ### 2021.03.23 (MEPS upgraded to cy43)
 MEPS will upgrade to cy43 on March 23rd 2021. This will have some minor impacts on forecast quality. More details on the upgrade and meteorological impacts are described [here](https://github.com/metno/NWPdocs/blob/master/documents/MEPS_update_cy43.pdf).  In case of extreme weather, the upgrade will be postponed.
 
