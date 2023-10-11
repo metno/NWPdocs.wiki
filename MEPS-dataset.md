@@ -69,12 +69,12 @@ The levels are defined in the variable ``pressure``
 
 
 ## Archive strategy 
-MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue, and some files are copied to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) and [MEPS old archive](https://thredds.met.no/thredds/catalog/mepsoldarchive/catalog.html) as described above. The MEPS old archive is used when we need to reduce capacity on the regular archive, and contains the oldest data in the archive. Files are kept under MEPS latest for a few days. 
+MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue. In parallell, files are written to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). Some older files are placed under [MEPS old archive](https://thredds.met.no/thredds/catalog/mepsoldarchive/catalog.html). Files are kept under MEPS latest for a few days. <br> 
+For description of the file structure in the MEPS archive, please consult the [updated MEPS archive](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023) page which details the changes after 30. September 2023, including the updated cleaning strategy.<br><br>
 
-Most of the files under archive are kept indefinitely, however after 16 months the following files are removed (see [notification ticket](https://status.met.no/incidents/2z3n79hq5lgh): <br>
+The old cleaning strategy is as follows (see [notification ticket](https://status.met.no/incidents/2z3n79hq5lgh): <br>
 meps\_det\_\*.nc on 03,09,15,21Z, i.e. control runs on intermediate cycles <br>
 meps\_lagged\_6\_h\_vc\_\*.nc on 06,12,18Z - vertical profiles/sections for all except 00Z cycle <br>
-meps\_det\_ppalgs\_\*.nc - all except 00Z <br>  
 
 
 ## Differences between MEPS and AROME-Arctic
