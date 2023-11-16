@@ -9,7 +9,7 @@ For each **control cycle** (hh=00,03,..,21):
 These point to files under subfolders, e.g. 
 * meps_det_sfc_20231101T00Z.ncml -> 00/member_00/meps_sfc_*_20231101T00Z.nc <br>
 Thus, you have available files for each time step as NetCDF files, if you prefer to use those directly instead of the ncml files. <br><br>
-For each **perturbed member** (hh=00,01,02,..,23, ensemble_member=0,1,2,..14) you will find ncml files under each respective folder, i.e. 
+For each **perturbed member** (hh=00,01,02,..,23, ensemble_member=0,1,2,..14) you will find ncml files under each respective folder, i.e. for member 13 which is produced on cycle 01: 
 * 01/meps_mbr013_sfc_20231101T01Z.ncml -> 01/member_13/meps_sfc_*_20231101T00Z.nc <br>
 Note that we produce much less on perturbed members than on the control member. For instance there is no model level parameters on perturbed members.
 
