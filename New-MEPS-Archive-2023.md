@@ -16,7 +16,7 @@ Note that we archive much fewer parameters on perturbed members than on the cont
 
 ### Cleaning strategy
 The cleaning strategy will be revised in 2024. <br>
-The old archive files will still be produced, but will be removed after 30 days:
+The following old archive files will still be produced, but will be removed after 30 days:
 * meps_lagged_6_h_subset_2_5km_yyyymmddThhZ.nc
 * meps_det_2_5km_yyyymmddThhZ.nc <br><br>
 
