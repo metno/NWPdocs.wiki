@@ -1,6 +1,6 @@
 ## IMPORTANT - NEW ARCHIVE REGIME FROM 30. SEPTEMBER 
 Due to limitations of scalability in the current archive strategy of MEPS, we need to change how archiving is done. <br>
-We want to enforce the new regime by **September 30th 2023**. We strongly encourage users to adapt to this regime as soon as possible.<br> 
+We want to enforce the new regime for files produced after **September 30th 2023**. We strongly encourage users to adapt to this regime as soon as possible.<br> 
 Please note that this is only affects the [MEPS Archive/](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). The production folder [MEPS Latest/](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) stays unchanged. 
 
 Test data here: [archive](https://thredds.met.no/thredds/catalog/metusers/eivinds/meps_new_archive/archive/2023/08/28/catalog.html)
