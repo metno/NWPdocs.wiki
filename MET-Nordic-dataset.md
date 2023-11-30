@@ -1,4 +1,4 @@
-**Updated: September 22, 2023**: MET Nordic Reanalysis version 1 and 2 will be decommissioned on November 30th, and the data will no longer be accessible. Please refer to MET Nordic Reanalysis Version 3.
+**Updated: November 30, 2023**: MET Nordic Reanalysis version 1 and 2 are no longer accessible. Please refer to MET Nordic Reanalysis Version 3.
 
 
 [Overview](#overview)<br>
