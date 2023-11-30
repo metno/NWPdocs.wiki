@@ -28,9 +28,8 @@ The MET Nordic products are available in real-time and in our archive. The **rea
 Operationally produced data are archived, called the **operational archive**. 
 Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts, called the **rerun archive**. The methods used and their settings are consistent throughout such a rerun.
 
-The latest rerun is **Version 3**. This was released in January 2023, and covers the time period 2012.09.01 - 2023.01.31. This archive can be combined with the operational archive to form a continuous time series from 2012.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
-
-The older rerun versions (1 and 2) should no longer be used. They are kept for reference purposes. We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. We generally operationalize new improved methods as soon as they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
+The latest rerun is **Version 3**. This was released in January 2023, and covers the time period 2012.09.01 - 2023.01.31. This archive can be combined with the operational archive to form a continuous time series from 2012.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods. The older rerun versions (1 and 2) are no longer accessible.
+We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. We generally operationalize new improved methods as soon as they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
 
 The various data streams are summarized as follows:
 
@@ -49,14 +48,14 @@ The various data streams are summarized as follows:
        * Added long-wave radiation
        * Changed algorithm for estimating precipitation
        * Improved cloud cover analyses and forecasts using webcameras
-* **MET Nordic rerun archive version 2 (WARNING: This data stream will be decommissioned on November 30th, and the data will no longer be accessible)**:
+* **MET Nordic rerun archive version 2 (WARNING: This data stream is no longer accessible)**:
     * Released August 2020.
     * Changes relative to Version 1:
        * Improved Data quality control for precipitation. A larger number of observations have been used.
        * Fixed minor issues for the other variables.
        * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
        * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic rerun archive version 1 (WARNING: This data stream will be decommissioned on November 30th, and the data will no longer be accessible)**:
+* **MET Nordic rerun archive version 1 (WARNING: This data stream is no longer accessible)**:
     * released June 2019
 
 The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with solid colours:
@@ -76,8 +75,6 @@ Links to the products are described in the table below. To download a file over 
 | Operational real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
 | Operational archive | `metpparchive/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 | Rerun archive version 3  | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
-| Rerun archive version 2 | `metpparchivev2/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev2/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
-| Rerun archive version 1 | `metpparchivev1/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev1/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files.
 
