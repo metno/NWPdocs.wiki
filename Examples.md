@@ -272,6 +272,7 @@ times        = ncfile.variables["time"][:]
 temperatures = ncfile.variables["air_temperature_2m"][:,0,ensemble_member,Iy,Ix]
 
 plt.plot(times,temperatures);
+plt.show()
 ```
 
 
