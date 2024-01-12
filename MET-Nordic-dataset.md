@@ -111,7 +111,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 | 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.12.21 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
-| 2012.09.01 - 2013.12.21 | MET AROME MetCoOp reforecast (determinsitic) |
+| 2012.09.01 - 2013.12.21 | MET AROME MetCoOp reforecast (deterministic) |
 
 ## Known data issues
 Here are a list of issues with the dataset that we are aware of:
