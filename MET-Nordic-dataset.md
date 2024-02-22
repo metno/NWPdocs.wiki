@@ -157,10 +157,10 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metppltc
 
 ## Derived products
 
-We make available some products derived from the original MET Nordic analysis hourly gridded fields.
+We make available some products derived from the original MET Nordic analysis hourly gridded fields on the native grid of the original product.
 The derived products can be divided in two main classes: i) 3-hour or daily time-aggregated products; ii) climate indices.
 
-These products are provided with limited support. The products will be updated periodically at our best convenience. You are welcome to use the products and report issues, but we reserve the right to respond and resolve reported problems with lower priority than for the other MET Nordic products.
+These products are provided with limited support. The derived products for the data stream "Operational real-time" are updated on a daily/3-hourly basis. The other products will be updated periodically at our best convenience. You are welcome to use the products and report issues, but we reserve the right to respond and resolve reported problems with lower priority than for the other MET Nordic products.
 
 Links to the products are similar to what described in Section [Files](#files).
 The specific indications for these files are shown in the following table:
@@ -168,7 +168,6 @@ The specific indications for these files are shown in the following table:
 | Product | Data Stream | Filenames |
 |---------|-------------|-----------|
 | Time aggregation | Operational real-time | `force_derived_products/met_nordic_analysis/{year}/{month}/{day} met_analysis_1_0km_nordic_{variable}_{timeAgg}_{timestamp}.nc` |
-| Time aggregation | Rerun archive version 2 | `force_derived_products/met_nordic_analysis/{year}/{month}/{day} met_analysis_1_0km_nordic_{variable}_{timeAgg}_{timestamp}.nc` |
 | Time aggregation | Rerun archive version 3 | `force_derived_products/met_nordic_analysis/archive/rerun_version_3/daily_products/{year}/{month}/{day}/met_analysis_1_0km_nordic_{variable}_{timeAgg}_{timestamp}.nc` |
 | Climate indices | Rerun archive version 3 | `force_derived_products/archive/rerun_version_3/climate_indices/{category}/{year}/ met_analysis_ltc_1_0km_nordic_{climateIndex}_{timeAggIndex}_{timestamp}.nc` |
 | Time aggregation | Long-term consistent version 1 | `force_derived_products/met_nordic_analysis/long_term_consistent/version_1/daily_products/{year}/{month}/{day}/met_analysis_ltc_1_0km_nordic_{variable}_{timeAgg}_{timestamp}.nc` |
