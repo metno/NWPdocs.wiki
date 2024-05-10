@@ -550,88 +550,95 @@ Some files in e.g. [AROME-Arctic det files](https://thredds.met.no/thredds/dodsC
 
 The model level coordinate is a hybrid that follows the ground near bottom, and gradually converts to pressure level coordinates higher in the atmosphere.
 The height of each model level depends on place and time (weather). Originally, the matter is made more complicated since the pressure is given on “half-levels” whereas T, u, v and q are on full levels; however, in the NetCDF output all parameters are given on full levels so we avoid this complication.
+Nevertheless, thickness of a model level depends on air temperature and in the model output $T_\mathrm{k}$ represents the temperature of a layer between $l_\mathrm{k - ½}$ and $l_\mathrm{k + ½}$, and getting accurate model level heights still requires working with half-level pressures.
 
-Pressure on the different model levels is given by p = a0 + b0*ps where a0 and b0 are constants in the NetCDF-file, and ps is surface pressure.
+<p align="center">
+    <img src="Examples_files/harmonie-vertical-grid.png" alt="harmonie vertical grid" width="400">
+</p>
+
+Pressure on the different model levels is given by $p = a_p + b\cdot ps$ where $a_p$ and $b$ are constants in the NetCDF-file, and ps is surface pressure. But, as it was mentioned above, this pressure would be full-level pressure and we need half-level values. Thus, before computing $p$, $a^½_p$ and $b^½$ should be recomputed from $a_p$ and $b$. This can be achieved by using the following relation (which applies for both $a_p$ and $b$)
+
+$$
+X_\mathrm{k} = \frac{X_{\mathrm{k} - ½} + X_{\mathrm{k} + ½}}{2}
+$$
+
+then, taking $a_{p,\mathrm{N + ½}} = 0$ and $b_{\mathrm{N + ½}} = 1$, $a^½_p$ and $b^½$ can be found by applying the equation recursively going from the surface to the top of the model atmosphere.
+
 Then one must integrate from ground up, approximately assuming hydrostatic balance (dp/dz = -air density * g).  The approximation of Z may be given by
 
 $$
-\begin{align*} 
-Z_k = Z_{k+1} + \frac{R T_k }{g} \cdot \ln \frac{p_{k+1}}{ p_k} 
+\begin{align*}
+Z_\mathrm{k - ½} = Z_{\mathrm{k}+½} + \frac{R T^v_\mathrm{k}}{g} \cdot \ln \frac{p_{\mathrm{k}+½}}{p_{\mathrm{k} - ½}}
 \end{align*}
 $$
 
-where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), T is temperature in Kelvin (really virtual temperature, but T approximately) and p is pressure. The first Z from ground is found by using surface pressure, lowest model level is not surface
+where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), $T^v$  virtual temperature, $T^v \approx T(1 + 0.61 \cdot q)$, and p is pressure. The height of the lower-most half-level is zero as it coincides with the model surface (i.e. $Z_{\mathrm{N}+½} = 0$).
+Then finally, height of the full model levels can be assumed as an arithmetic mean of the corresponding half-level heights (which is a very close approximation, but not the exact relation).
+Note, that for the top-most half-level $p_{½} = 0~\text{Pa}$, thus the above formulation breaks. Thus, the height of the top-most **full** level should be computed as $h_\mathrm{1} = h_\mathrm{1½} + R T^v_1 / g \cdot \ln 2$.
 
 
 
 ```python
-import xarray
+from netCDF4 import Dataset as ncfile
 import numpy as np
 
+opendap_prefix = "https://thredds.met.no/thredds/dodsC/aromearcticlatest/archive"
+opendap_url = opendap_prefix + "/arome_arctic_det_2_5km_latest.nc"
+# Use only time=0 to reduce the problem size
+# Also ask for height0=0 to remove the 4th dimension in surface_air_pressure
+with ncfile(opendap_url, 'r') as nc:
+  nl = nc.dimensions['hybrid'].size
+  ny = nc.dimensions['y'     ].size
+  nx = nc.dimensions['x'     ].size
 
-opendap_url = "https://thredds.met.no/thredds/dodsC/aromearcticlatest/"+\
-              "archive/arome_arctic_det_2_5km_latest.nc"
-#Ask for time=0 to make the calculation smaller, height0=0 to remove the 4th dimension
-ds = xarray.open_dataset(opendap_url).isel(time=0,height0=0)
+  ap   = nc.variables['ap'][:]
+  b    = nc.variables['b' ][:]
+  ps   = nc.variables['surface_air_pressure'][0,0,:,:]
+  tair = nc.variables['air_temperature_ml'  ][0,:,:,:]
+  qair = nc.variables['specific_humidity_ml'][0,:,:,:]
+
+  t_virt = tair*(1 + 0.61*qair)
+
+ap_half = [0.0]
+b__half = [1.0]
+for (ak,bk) in zip(ap[::-1], b[::-1]):
+  ap_half.append(2*ak - ap_half[-1])
+  b__half.append(2*bk - b__half[-1])
+
+ap_half = np.array(ap_half)[::-1]
+b__half = np.array(b__half)[::-1]
 
 # Formula to calculate pressure from hybrid: p(n,k,j,i) = ap(k) + b(k)*ps(n,j,i)"
-ap = ds.ap
-b = ds.b
-surface_pressure = ds.surface_air_pressure
+# Note that k = 0 is top of atmosphere (ToA), and k = 64 is the lowest model level
+pressure_at_k_half = np.empty((nl+1,ny,nx), ps.dtype)
+for l,ak,bk in zip(range(ap_half.size), ap_half, b__half):
+  pressure_at_k_half[l,:,:] = ak + (bk*ps)
 
-# Note that k = 0 is top of atmosphere (ToA), and k = 64 is surface
-pressure_at_k = (ap + (b*surface_pressure))
-temperature_at_k = ds.air_temperature_ml
 R = 287.058
 g = 9.81
 
-height_at_k = xarray.full_like(pressure_at_k, fill_value=0)
+# Compute half-level heights
+height_at_k_half = np.empty_like(pressure_at_k_half)
+height_at_k_half[-1,:,:] = 0
+for l in range(nl - 1, 0, -1):
+  height_at_k_half[l,:,:] = height_at_k_half[l+1,:,:] + (R*t_virt[l,:,:]/g)*np.log(pressure_at_k_half[l+1,:,:]/pressure_at_k_half[l,:,:])
 
-max_k = len(height_at_k.hybrid) -1
-# Compute the height of the lowest model level
-height_at_k.values[max_k,:,:] = (R*temperature_at_k.isel(hybrid=max_k))/g  
-height_at_k.values[max_k,:,:] *= np.log(surface_pressure / (pressure_at_k.isel(hybrid = max_k)))
+# Compute full-level heights
+height_at_k      = np.empty_like(t_virt)
+for l in range(nl - 1, 0, -1):
+  height_at_k[l,:,:] = 0.5*(height_at_k_half[l+1,:,:] + height_at_k_half[l,:,:])
 
-# Loop over the rest of the model levels
-for hybrid in range(max_k - 1,-1,-1):
-    height_at_k.values[hybrid,:,:] = (R*temperature_at_k.isel(hybrid=hybrid))/g  
-    height_at_k.values[hybrid,:,:] *= np.log((pressure_at_k.isel(hybrid = hybrid + 1)) / \
-                                             (pressure_at_k.isel(hybrid = hybrid)))
-    height_at_k.values[hybrid,:,:] += height_at_k.isel(hybrid=hybrid + 1)
+height_at_k[0,:,:] = height_at_k_half[1,:,:] + (R*t_virt[0,:,:]/g)*np.log(2)
 ```
 
+Examples of the computed model level heights:
 
-```python
-height_at_k.isel(hybrid=0).plot()
-```
+ToA:
 
-
-
-
-    <matplotlib.collections.QuadMesh at 0x7fcdbec9a4a0>
-
-
-
-
-    
 ![png](Examples_files/Examples_30_1.png)
-    
 
+Lowest model level:
 
-
-```python
-height_at_k.isel(hybrid=max_k).plot()
-```
-
-
-
-
-    <matplotlib.collections.QuadMesh at 0x7fcdbeb57340>
-
-
-
-
-    
 ![png](Examples_files/Examples_31_1.png)
-    
+
 
