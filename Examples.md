@@ -572,9 +572,9 @@ Z_\mathrm{k - ½} = Z_{\mathrm{k}+½} + \frac{R T^v_\mathrm{k}}{g} \cdot \ln \fr
 \end{align*}
 $$
 
-where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), $T^v$  virtual temperature, $T^v \approx T(1 + 0.61 \cdot q)$, and p is pressure. The height of the lower-most half-level is zero as it coincides with the model surface (i.e. $Z_{\mathrm{N}+½} = 0$).
+where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), $T^v$ is virtual temperature, $T^v \approx T(1 + 0.61 \cdot q)$, and p is pressure. The height of the lower-most half-level is zero as it coincides with the model surface (i.e. $Z_{\mathrm{N}+½} = 0$).
 Then finally, height of the full model levels can be assumed as an arithmetic mean of the corresponding half-level heights (which is a very close approximation, but not the exact relation).
-Note, that for the top-most half-level $p_{½} = 0~\text{Pa}$, thus the above formulation breaks. Thus, the height of the top-most **full** level should be computed as $h_\mathrm{1} = h_\mathrm{1½} + R T^v_1 / g \cdot \ln 2$.
+Note, that for the top-most half-level $p_{½} = 0~\text{Pa}$, thus the above formulation breaks. Thus, the height of the top-most **full** level should be computed as $Z_\mathrm{1} = Z_\mathrm{1½} + R T^v_1 / g \cdot \ln 2$.
 
 
 
