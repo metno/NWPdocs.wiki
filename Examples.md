@@ -550,7 +550,7 @@ Some files in e.g. [AROME-Arctic det files](https://thredds.met.no/thredds/dodsC
 
 The model level coordinate is a hybrid that follows the ground near bottom, and gradually converts to pressure level coordinates higher in the atmosphere.
 The height of each model level depends on place and time (weather). Originally, the matter is made more complicated since the pressure is given on “half-levels” whereas T, u, v and q are on full levels; however, in the NetCDF output all parameters are given on full levels so we avoid this complication.
-Nevertheless, thickness of a model level depends on air temperature and in the model output $T_\mathrm{k}$ represents the temperature of a layer between $l_\mathrm{k - ½}$ and $l_\mathrm{k + ½}$, and getting accurate model level heights still requires working with half-level pressures.
+Nevertheless, thickness of a model level depends on air temperature and in the model output $T_\mathrm{k}$ represents the temperature of a layer between $l_\mathrm{k - ½}$ and $l_\mathrm{k + ½}$, so, getting accurate model level heights still requires working with half-level pressures.
 
 <p align="center">
     <img src="Examples_files/harmonie-vertical-grid.png" alt="harmonie vertical grid" width="400">
@@ -574,7 +574,7 @@ $$
 
 where k is level number, R=287.058 J/kg⋅K (specific gas constant for dry air), $T^v$ is virtual temperature, $T^v \approx T(1 + 0.61 \cdot q)$, and p is pressure. The height of the lower-most half-level is zero as it coincides with the model surface (i.e. $Z_{\mathrm{N}+½} = 0$).
 Then finally, height of the full model levels can be assumed as an arithmetic mean of the corresponding half-level heights (which is a very close approximation, but not the exact relation).
-Note, that for the top-most half-level $p_{½} = 0~\text{Pa}$, thus the above formulation breaks. Thus, the height of the top-most **full** level should be computed as $Z_\mathrm{1} = Z_\mathrm{1½} + R T^v_1 / g \cdot \ln 2$.
+Note, that for the top-most half-level $p_{½} = 0~\text{Pa}$ and the above formulation breaks. Thus, the height of the top-most **full** level should be computed as $Z_\mathrm{1} = Z_\mathrm{1½} + R T^v_1 / g \cdot \ln 2$.
 
 
 
