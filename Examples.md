@@ -163,7 +163,7 @@ ncfile.air_temperature_2m.isel(time = timestep,ensemble_member=ensemble_member).
 
 
 ## Creating a projection-Transformer object from the CF-standard
-This short example shows how to create Transformers from ESPG:4326 (WGS:84) for two of our projections (Arome Arctic and MEPS).
+This short example shows how to create Transformers from EPSG:4326 (WGS:84) for two of our projections (Arome Arctic and MEPS).
 See the next example for where to find this information from MEPS.
 
 
@@ -253,7 +253,7 @@ crs = pyproj.CRS.from_cf(
         "earth_radius": 6371000.0,
     }
 )
-# Transformer to project from ESPG:4368 (WGS:84) to our lambert_conformal_conic
+# Transformer to project from EPSG:4326 (WGS:84) to our lambert_conformal_conic
 proj = pyproj.Proj.from_crs(4326, crs, always_xy=True)
 # Compute projected coordinates of lat/lon point
 lat = 60
@@ -319,7 +319,7 @@ crs = pyproj.CRS.from_cf(
         "earth_radius": 6371000.0,
     }
 )
-# Transformer to project from ESPG:4368 (WGS:84) to our lambert_conformal_conic
+# Transformer to project from EPSG:4326 (WGS:84) to our lambert_conformal_conic
 proj = pyproj.Proj.from_crs(4326, crs, always_xy=True)
 # Compute projected coordinates of lat/lon point
 lat = 60
