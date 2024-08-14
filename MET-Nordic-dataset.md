@@ -95,7 +95,7 @@ Here are the variables that are available in the dataset. The starting point is 
 | precipitation_amount | Precipitation accumulated over the hour leading up to the timestamp. Nearest neighbour downscaling. Bias-correction using observations from Netatmo, WMO-stations from MET and FMI, non-WMO stations in Norway, and radar. No forecast correction.|mm|
 | relative_humidity_2m | Instantaneous relative humidity at 2 m.  Bilinear interpolation from 2.5 km NWP. |1|
 | wind_speed_10m | 10 minute average speed of wind at 10m. Downscaling using an elevation gradient method. |m/s|
-| wind_direction_10m | 10 minute average direction of wind at 10m. Direction is where wind is from, and 0 indicates wind from North. Downscaling using an elevation gradient method. Nearest neighbour interpolation from 2.5 km NWP. |degree|
+| wind_direction_10m | 10 minute average direction of wind at 10m. Direction is where wind is from, and 0 indicates wind from North (90 is from East). Downscaling using an elevation gradient method. Nearest neighbour interpolation from 2.5 km NWP. |degree|
 | altitude | Altitude above sea-level of each grid cell |m|
 | land_area_fraction | Fraction of each grid cell that is land (not sea) |1|
 
