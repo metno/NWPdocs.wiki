@@ -6,4 +6,6 @@ The following files will **no longer** be produced:<br>
 Previously, we only ran one control cycle every 3 hours. The lagged ensemble product was thus constructed as a 12-hour lagged product consisting of 4 control members. Now we will instead produce a 6-hour lagged product with 2 controls and 4 perturbed members. Thus file naming and dimensions in the output files will change! <br><br> 
 Example of **new** arome-arctic subset file can be found here <br>
 [arome_arctic_lagged_6_h_subset_2_5km_20240826T00Z.nc](https://thredds.met.no/thredds/catalog/metusers/eivinds/arome_arctic_6memEPS/catalog.html?dataset=metusers/eivinds/arome_arctic_6memEPS/arome_arctic_lagged_6_h_subset_2_5km_20240826T00Z.nc) and <br>
-[arome_arctic_lagged_6_h_latest_2_5km_latest.nc](https://thredds.met.no/thredds/catalog/metusers/eivinds/arome_arctic_6memEPS/catalog.html?dataset=metusers/eivinds/arome_arctic_6memEPS/arome_arctic_lagged_6_h_latest_2_5km_latest.nc)
+[arome_arctic_lagged_6_h_latest_2_5km_latest.nc](https://thredds.met.no/thredds/catalog/metusers/eivinds/arome_arctic_6memEPS/catalog.html?dataset=metusers/eivinds/arome_arctic_6memEPS/arome_arctic_lagged_6_h_latest_2_5km_latest.nc) <br><br>
+
+Please prepare your routines for the update happening on **Tuesday 17th September.**
