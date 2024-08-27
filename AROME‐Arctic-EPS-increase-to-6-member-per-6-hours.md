@@ -1,11 +1,12 @@
-We are planning an update to the AROME-Arctic EPS files, introducing one member each hour. <br> 
+We are planning an update to the AROME-Arctic EPS files, which will change the file name and format. This change is scheduled **Tuesday 17th September** If you are using these files, e.g. [arome_arctic_lagged_12_h_subset_2_5km_20240826T00Z.nc](https://thredds.met.no/thredds/catalog/aromearcticarchive/2024/08/26/catalog.html?dataset=aromearcticarchive/2024/08/26/arome_arctic_lagged_12_h_subset_2_5km_20240826T00Z.nc), please pay attention.<br> 
+
 Previously, we only ran one control cycle every 3 hours. The lagged ensemble product was thus constructed as a 12-hour lagged product consisting of 4 control members.<br>
 Now we will instead produce a 6-hour lagged product with 2 controls and 4 perturbed members.<br> 
 Example of new arome-arctic subset file can be found here
 [arome_arctic_lagged_6_h_subset_2_5km_20240826T00Z.nc](https://thredds.met.no/thredds/catalog/metusers/eivinds/arome_arctic_6memEPS/catalog.html?dataset=metusers/eivinds/arome_arctic_6memEPS/arome_arctic_lagged_6_h_subset_2_5km_20240826T00Z.nc)
 
 Old files are here
-[arome_arctic_lagged_12_h_subset_2_5km_20240826T00Z.nc](https://thredds.met.no/thredds/catalog/aromearcticarchive/2024/08/26/catalog.html?dataset=aromearcticarchive/2024/08/26/arome_arctic_lagged_12_h_subset_2_5km_20240826T00Z.nc)
+
 
 
 Files will now be 6-hour lagged with 6 members instead of 12-hours with 4 members. The control member files will be unaffected.
