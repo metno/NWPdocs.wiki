@@ -99,6 +99,8 @@ Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-pr
 
 
 ## MEPS Changelog
+### 2024.12.10 (MEPS Archive cleaning)
+Introducing cleaning of MEPS archive. More details [here](https://github.com/metno/NWPdocs/wiki/Updates-to-MEPS-and-AROME%E2%80%90Arctic-archive-and-cleaning-2024)
 ### 2023.10.01 (New MEPS Archive regime)
 The MEPS Archive regime has changed. No longer archiving meps_det_*.nc and meps_subset_*.nc NetCDF-files. Rather we produce one file per member, level type and time step, and ncml-files pointing to these.  [More details here](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023)
 
