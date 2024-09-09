@@ -32,7 +32,7 @@ Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-pr
 
 
 ## AROME-Arctic changelog
-### 2024.09.17 (AROME-Arctic EPS update to 6 members/6 hours)
+### 2024.09.24 (AROME-Arctic EPS update to 6 members/6 hours)
 The AROME-Arctic EPS system will increase number of members and change file name! [More details here.](https://github.com/metno/NWPdocs/wiki/AROME‐Arctic-EPS-increase-to-6-member-per-6-hours)
 
 ### 2022.03.15 (AROME-Arctic production change)
