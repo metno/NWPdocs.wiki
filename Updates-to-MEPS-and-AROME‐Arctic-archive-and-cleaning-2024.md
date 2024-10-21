@@ -5,6 +5,9 @@ This effects data under [MEPS archive on thredds](https://thredds.met.no/thredds
 The following cleaning will be applied: 
 
 ## MEPS
+### No archive of EPS files
+- Subset files will **no longer** be produced. e.g. meps_lagged_6_h_subset_2_5km_yyyymmddThhZ.nc. These are already cleaned after 30 days, but from now, they will **not be produced at all.** If you need lagged EPS products, please look at the ncml files produced under https://thredds.met.no/thredds/catalog/mepslatest/catalog.html
+
 ### Cleaning after 30 days
 - Deterministic NetCDF files e.g. meps_det_2_5km_yyyymmddThhZ.nc (already in effect) <br><br>
 
