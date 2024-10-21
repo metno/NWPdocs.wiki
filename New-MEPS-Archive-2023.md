@@ -15,7 +15,7 @@ Note that we archive much fewer parameters on perturbed members than on the cont
 
 
 ### Cleaning strategy
-The cleaning strategy will be revised in 2024. <br>
+The cleaning strategy will be revised in 2024. -> See [update here](https://github.com/metno/NWPdocs/wiki/Updates-to-MEPS-and-AROME%E2%80%90Arctic-archive-and-cleaning-2024) <br>
 The following old archive files will still be produced, but will be removed after 30 days:
 * meps_det_2_5km_yyyymmddThhZ.nc <br><br>
 This file will NO LONGER BE PRODUCED after September 2024:
