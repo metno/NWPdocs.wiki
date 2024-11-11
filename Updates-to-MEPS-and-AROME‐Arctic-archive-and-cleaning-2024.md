@@ -19,7 +19,7 @@ The following cleaning will be applied:
 We reduce number of ensemble members by half, such that for cycles 00,06,12,18 there will be 15 lagged members available. Thus we will keep:<br>
 5 members from cycles 04,05,06Z, 10,11,12Z, 16,17,18Z, and 22,23,00Z.
 
-### Reduced time steps for pl fields
+#### Reduced time steps for pl fields
 For pressure level files, we will reduce the number of time steps available. We will keep: <br>
 00,01,02,..,24,27,30,..,66 for cycles on 00,06,12,18 <br> 
 00,01,02,..,24, (27,30,..,66)+offset for other cycles such that they correspond with times on main cycles <br>  
