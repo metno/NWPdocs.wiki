@@ -39,8 +39,6 @@ Unless otherwise specified, the file is only available as ncml.
 * archive
   * Link to the latest files added to MEPS archive, including static url for the latest files.
 
-### Contents of MEPS archive catalogue ###
-NOTE The MEPS archive regime has [changed](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023).
 
 ## MEPS parameters
 There is a wide range of parameters available in the output files. Below is an explanation for some of the parameters. For the others we refer to the metadata in the files themselves.
