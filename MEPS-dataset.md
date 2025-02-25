@@ -70,7 +70,7 @@ The levels are defined in the variable ``pressure``
 
 ## Archive strategy 
 MEPS output are produced in the [MEPS latest](https://thredds.met.no/thredds/catalog/mepslatest/catalog.html) catalogue. In parallell, files are written to [MEPS archive](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html). Files are kept under MEPS latest for a few days. <br> 
-For description of the file structure in the MEPS archive, please consult the [updated MEPS archive](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023) page which details the changes after 30. September 2023. Some files in the archive are removed after some time, please consult the [cleaning strategy](https://github.com/metno/NWPdocs/wiki/Updates-to-MEPS-and-AROME%E2%80%90Arctic-archive-and-cleaning-2024) page., including the updated cleaning strategy.<br><br>
+For description of the file structure in the MEPS archive, please consult the [updated MEPS archive](https://github.com/metno/NWPdocs/wiki/New-MEPS-Archive-2023) page which details the changes after 30. September 2023. Some files in the archive are removed after some time, please consult the [cleaning strategy](https://github.com/metno/NWPdocs/wiki/Updates-to-MEPS-and-AROME%E2%80%90Arctic-archive-and-cleaning-2024) page.<br><br>
 
 ## Differences between MEPS and AROME-Arctic
 In general, AA is following MEPS updates after some delay <br>
