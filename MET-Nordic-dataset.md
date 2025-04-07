@@ -195,8 +195,4 @@ C Lussana, IA Seierstad, TN Nipen, and L Cantarello, 2019: _Q J R Meteorol Soc._
 
 More information
 ----------------
-You may find more information in the [open issues](https://github.com/metno/NWPdocs/issues) or [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). If you want to contact us for something related to the dataset, we encourage you to open an [issue](https://github.com/metno/NWPdocs/issues). If you want to send us a mail, please put all on cc:
-
-- Ivar Seierstad (ivaras[at]met.no)
-- Thomas Nipen (thomasn[at]met.no)
-- Cristian Lussana (cristianl[at]met.no)
+You may find more information in the [open issues](https://github.com/metno/NWPdocs/issues) or [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). If you want to contact us for something related to the dataset, we encourage you to open an [issue](https://github.com/metno/NWPdocs/issues). If you have any questions regarding the MET Nordic datasets please use this email address: metnordic[at]met.no
