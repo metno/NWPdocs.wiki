@@ -12,7 +12,7 @@ There is a dedicated AROME-Arctic page on met.no: [About AROME-Arctic](https://w
 
 
 ## AROME-Arctic file overview
-After 15th March 2022 these files are very similar to the MEPS production described [here](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview)
+These files are very similar to the MEPS production described [here](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-file-overview)
 
 
 ## AROME-Arctic parameters
@@ -20,7 +20,7 @@ Please see the [MEPS description](https://github.com/metno/NWPdocs/wiki/MEPS-dat
 
 
 ## AROME-Arctic archive strategy
-Please see [MEPS archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#archive-strategy)
+Please see the [MEPS/AA archive strategy](https://github.com/metno/NWPdocs/wiki/MEPS-AA-archive-strategy) page which also details the cleaning strategy of old data in the archive.
 
 
 ## Domains
