@@ -1,3 +1,8 @@
+<br><br><br>
+**This information is consolidated and moved to a new page. Please go [here](https://github.com/metno/NWPdocs/wiki/MEPS-AA-archive-strategy) for updated information.**
+<br><br><br><br><br><br>
+
+
 ## IMPORTANT - NEW ARCHIVE REGIME FROM 30. SEPTEMBER 
 The updated MEPS archive structure is as follows: <br>
 Each day we produce a set of NetCDF files per member, level type and time step. The easiest way to access these is through ncml files, e.g. for https://thredds.met.no/thredds/catalog/meps25epsarchive/2023/11/01/catalog.html: <br>
