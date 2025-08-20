@@ -189,6 +189,7 @@ For climate indices: category = {precipitation; multi; heat; drought; cold} plus
 
 ## References 
 
+* [Ensemble-based statistical interpolation of atmospheric variables near the surface](https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.5046) C Lussana, TN Nipen, B Ménétrier, IA Seierstad, 2025
 * [Adopting Citizen Observations in Operational Weather Prediction](https://journals.ametsoc.org/view/journals/bams/101/1/bams-d-18-0237.1.xml)
 TN Nipen, IA Seierstad, C Lussana, J Kristiansen, Ø Hov, 2020:
 _Bulletin of the American Meteorological Society_ **101** (1), E43-E57
