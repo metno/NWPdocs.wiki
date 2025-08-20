@@ -1,4 +1,4 @@
-**Updated: November 30, 2023**: MET Nordic Reanalysis version 1 and 2 are no longer accessible. Please refer to MET Nordic Reanalysis Version 3.
+**Updated: August 20, 2025**: MET Nordic Reanalysis version 1 and 2 are no longer accessible. MET Nordic Reanalysis version 3 will not be accessible after $${\color{orange}31th October}$$. Please refer to MET Nordic Reanalysis Version 4.
 
 
 [Overview](#overview)<br>
@@ -28,8 +28,8 @@ The MET Nordic products are available in real-time and in our archive. The **rea
 Operationally produced data are archived, called the **operational archive**. 
 Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts, called the **rerun archive**. The methods used and their settings are consistent throughout such a rerun.
 
-The latest rerun is **Version 3**. This was released in January 2023, and covers the time period 2012.09.01 - 2023.01.31. This archive can be combined with the operational archive to form a continuous time series from 2012.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods. The older rerun versions (1 and 2) are no longer accessible.
-We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. We generally operationalize new improved methods as soon as they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
+The latest rerun is **Version 4**. This was released in August 2025, and covers the time period 2012.09.01T03Z - 2025.07.19T23Z. This archive can be combined with the operational archive to form a continuous time series from 2012.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
+We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. For instance as of the present date (20th August 2025) the present operational archive is closer aligned with methods used in v3. We generally operationalize new improved methods soon after they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
 
 The various data streams are summarized as follows:
 
@@ -37,8 +37,18 @@ The various data streams are summarized as follows:
     * Availability: last 3 days
     * Analyses and forecasts runs every hour
 * **MET Nordic operational archive**:
-    * Availability: 2018.03.01 - now
+    * Availability: $${\color{orange}2018.03.01}$$ - now
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
+* **MET Nordic rerun archive version 4**:
+    * Released August 2025.
+    * Availability: 2012.09.01T3Z - 2025.07.19T23Z
+    * Includes analyses only
+    * Changes relative to Version 3:
+       * Fixed a bug: in v3 was the long-wave radiation missing for some dates
+       * Changed algorithm for estimating precipitation
+       * More precipitation observations were included
+       * The experimental variables precipitation_amount_quantile and precipitation_amount_gt were removed
+       * Variable others than precipitation_amount are copied from v3 and from the operational archive 
 * **MET Nordic rerun archive version 3**:
     * Released January 2023.
     * Availability: 2012.09.01 - 2023.01.31
@@ -47,7 +57,9 @@ The various data streams are summarized as follows:
        * Fixed a bug in short-wave radiation
        * Added long-wave radiation
        * Changed algorithm for estimating precipitation
+       * Experimental variables precipitation_amount_quantile (10th and 90th percentiles of the precipitation distribution) and precipitation_amount_gt (Probability of exceeding 0.1 mm of precipitation) are available for the time period 2016.11.08-2023.01.31
        * Improved cloud cover analyses and forecasts using webcameras
+
 * **MET Nordic rerun archive version 2 (WARNING: This data stream is no longer accessible)**:
     * Released August 2020.
     * Changes relative to Version 1:
@@ -58,15 +70,16 @@ The various data streams are summarized as follows:
 * **MET Nordic rerun archive version 1 (WARNING: This data stream is no longer accessible)**:
     * released June 2019
 
-The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with solid colours:
+The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with $${\color{orange}solid}$$ colours:
 
+${\color{orange}image_to_update}$$
 ![Data layout](images/data_layout.png)
 
 ## Files
 
 The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data.
 
-The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 3** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
+The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 4** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
 
 Links to the products are described in the table below. To download a file over HTTPS, prepend the filename with `https://thredds.met.no/thredds/fileServer/`. To access data with OpenDAP, prepend the path with `https://thredds.met.no/thredds/dodsC/`.
 
@@ -75,6 +88,8 @@ Links to the products are described in the table below. To download a file over 
 | Operational real-time | `metpplatest/met_analysis_1_0km_nordic_{timestamp}.nc`<br>`metpplatest/met_forecast_1_0km_nordic_{timestamp}.nc` <br> `metpplatest/met_analysis_1_0km_nordic_latest.nc` <br> `metpplatest/met_forecast_1_0km_nordic_latest.nc` |
 | Operational archive | `metpparchive/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchive/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
 | Rerun archive version 3  | `metpparchivev3/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev3/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+| Rerun archive version 4  | `metpparchivev4/{year}/{month}/{day}/met_analysis_1_0km_nordic_{timestamp}.nc` <br> `metpparchivev4/{year}/{month}/{day}/met_forecast_1_0km_nordic_{timestamp}.nc` |
+
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files.
 
@@ -101,7 +116,8 @@ Here are the variables that are available in the dataset. The starting point is 
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
-(**) This variable has missing data for most of 2014, 2016, and 14 hours in 2019 (see [Known data issues](#known-data-issues))
+(**) This variable is missing for 2013.01.01T0Z - 2014.09.30T08Z
+ (see [Known data issues](#known-data-issues))
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
@@ -117,18 +133,12 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 Here are a list of issues with the dataset that we are aware of:
 1) The background NWP model used changes significantly on 2016-11-08. Period to this, NWP modelling system contains a single determinsitic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
 
-2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. Unfortunately, we do not have longwave radation for this period.
+2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave radation from NORA3 for this period.
 
-3) Longwave radiation is not available in the reanalysis for the time period 2014-01-01T00Z to 2014-09-30T23Z, most of 2016, and 2019-03-03T13 to 2019-03-04T02.
+3) Longwave radiation is not available in the reanalysis for the time period 2013.01.01 0Z - 2014.09.30 08Z (AROME does not have longwave radiation for this period).
 
-## Experimental probabilistic parameters
+4) In 2012 and early 20213, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
 
-In addition to the above parameters, the files in Rerun archive version 3 also contain experimental parameters that aim to represent precipitation uncertainty. They are only available for the time period 2016.11.08-2023.01.31 since this is the time period for which an ensemble of NWP runs was available. The experimental parameters are:
-
-|NetCDF name|Description|Units|
-|-----------|-----------|-----|
-precipitation_amount_quantile | 10th and 90th percentiles of the precipitation distribution.|K|
-precipitation_amount_gt | Probability of exceeding 0.1 mm of precipitation.|1|
 
 ## Experimental long-term consistent product
 
