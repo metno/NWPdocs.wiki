@@ -118,13 +118,13 @@ Here are the variables that are available in the dataset. The starting point is 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
 (**) This variable is missing for 2012.09.01T03Z - 2014.09.30T08Z
- (see [Known data issues](#known-data-issues)) ($$ \color{red} CHECK$$ Should we fill in the gap with long-wave radiation from MET Nordic LTC/NORA3?)
+ (see [Known data issues](#known-data-issues)) ($$\color{red} CHECK$$ Should we fill in the gap with long-wave radiation from MET Nordic LTC/NORA3?)
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
 | Time period | Modelling system  |
 |-----------|-----------------|
-| 2020.02.04 - now | [MEPS (ensemble, 30 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
+| 2020.02.04 - now | [MEPS (ensemble, 30 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) $$\color{red} CHECK$$ We use only 10 members (both in v4 and in the real time) for the analysis and 15 for the forecast. Should we modify this row? In addition, the 29th of October 2024 we went from 10 to 15 members for the forecast (see gitlab), should we keep track of that? |
 | 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.12.21 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
@@ -132,13 +132,13 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 ## Known data issues
 Here are a list of issues with the dataset that we are aware of:
-1) The background NWP model used changes significantly on 2016-11-08. Period to this, NWP modelling system contains a single determinsitic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
+1) The background NWP model used changes significantly on 2016-11-08. Prior to this, NWP modelling system contains a single deterministic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
 
-2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave radation from NORA3 for this period.
+2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave radation from MET Nordic LTC/NORA3 for this period.
 
-3) Longwave radiation is not available in the reanalysis for the time period 2013.01.01T0Z - 2014.09.30T08Z (AROME does not have longwave radiation for this period).
+3) Longwave radiation is not available in the reanalysis for the time period 2012.09.01T03Z - 2014.09.30T08Z (AROME does not have longwave radiation for this period).
 
-4) In 2012 and early 20213, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
+4) In 2012 and early 2013, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
 
 
 ## Experimental long-term consistent product
