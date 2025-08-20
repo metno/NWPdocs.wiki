@@ -1,4 +1,4 @@
-**Updated: August 20, 2025**: MET Nordic Reanalysis version 1 and 2 are no longer accessible. MET Nordic Reanalysis version 3 will not be accessible after $${\color{orange}31th October}$$. Please refer to MET Nordic Reanalysis Version 4.
+**Updated: August 20, 2025**: MET Nordic Reanalysis version 1, 2 and 3 (Should we remove v3? From $${\color{orange}31th\ October}$$?) are no longer accessible. Please refer to MET Nordic Reanalysis Version 4.
 
 
 [Overview](#overview)<br>
