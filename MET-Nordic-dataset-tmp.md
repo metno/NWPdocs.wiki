@@ -135,7 +135,7 @@ Here are a list of issues with the dataset that we are aware of:
 
 2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave radation from NORA3 for this period.
 
-3) Longwave radiation is not available in the reanalysis for the time period 2013.01.01 0Z - 2014.09.30 08Z (AROME does not have longwave radiation for this period).
+3) Longwave radiation is not available in the reanalysis for the time period 2013.01.01T0Z - 2014.09.30T08Z (AROME does not have longwave radiation for this period).
 
 4) In 2012 and early 20213, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
 
