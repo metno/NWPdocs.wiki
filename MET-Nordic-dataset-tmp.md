@@ -141,7 +141,7 @@ Here are a list of issues with the dataset that we are aware of:
 4) In 2012 and early 2013, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
 
 
-## Experimental long-term consistent product
+## Experimental long-term consistent product ($$\color{red} CHECK$$ Cristian needs to check this)
 
 We have plans to post-process climate reanalysis datasets with similar methods as those used for MET Nordic analysis, such that additional data streams will be added to those presented above in Section [Available data streams](#available-data-streams).
 Datasets based on reanalyses will allow for: i) reconstruction of longer time periods; ii) provide long-term consistent gridded fields of near-surface variables.
@@ -152,7 +152,7 @@ It is worth remarking that i) currently we have not combined NORA3 variables wit
 
 The data stream is summarized as follows:
 
-* **MET Nordic long-term consistent**:
+* **MET Nordic long-term consistent**: ($$\color{red} CHECK$$ Cristian needs to check this)
     * Released June 2023.
     * Availability: 1975.01.01 - 2022.12.31 (updated with the latest data 3-4 times a year)
     * Includes analyses only
@@ -166,7 +166,7 @@ The dataset can be accessed as described in Section [Files](#files), at the path
 
 An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metppltcarchivev1/2020/06/01/met_analysis_ltc_1_0km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/metppltcarchivev1/2020/06/01/met_analysis_ltc_1_0km_nordic_20200601T12Z.nc.
 
-## Derived products
+## Derived products ($$\color{red} CHECK$$ Cristian needs to check this)
 
 We make available some products derived from the original MET Nordic analysis hourly gridded fields on the native grid of the original product.
 The derived products can be divided in two main classes: i) 3-hour or daily time-aggregated products; ii) climate indices.
