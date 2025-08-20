@@ -48,7 +48,7 @@ The various data streams are summarized as follows:
        * Changed algorithm for estimating precipitation (Lussana et al. 2025)
        * More precipitation observations were included
        * Added correction for wind-induced undercatch for all precipitation observations (Lussana MET report $$\color{red} CHECK $$)
-       * Added correction for underestimation of precipitation for crowdsourced data (Lussana and baietti $$\color{red} CHECK $$)
+       * Added correction for underestimation of precipitation for crowdsourced data (Lussana et al. 2023)
        * The experimental variables precipitation_amount_quantile and precipitation_amount_gt were removed
        * Variable others than precipitation_amount are copied from v3 and from the operational archive 
 * **MET Nordic rerun archive version 3 (WARNING: This data stream is no longer accessible)**:
