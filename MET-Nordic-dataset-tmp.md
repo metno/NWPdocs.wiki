@@ -1,5 +1,6 @@
 **Updated: August 20, 2025**: MET Nordic Reanalysis version 1, 2 and 3 (Should we remove v3? From $${\color{orange}31th\ October}$$ ?) are no longer accessible. Please refer to MET Nordic Reanalysis Version 4.
 
+**Important Note** Our archiving system may occasionally undergo planned maintenance or experience temporary outages. If you are unable to find the files as described below, please check the [system status](https://status.met.no/).
 
 [Overview](#overview)<br>
 [Available data streams](#available-data-streams)<br>
@@ -94,7 +95,9 @@ Links to the products are described in the table below. To download a file over 
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number. Files ending in `_latest.nc` always point to the most recently produced files.
 
-An example of a HTTPS URL is ($$\color{red} CHECK $$): https://thredds.met.no/thredds/fileServer/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200601T12Z.nc. An example OpenDAP URL is ($$\color{red} CHECK $$): https://thredds.met.no/thredds/dodsC/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200601T12Z.nc.
+An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/metpparchive/2020/06/01/met_analysis_1_0km_nordic_20200601T12Z.nc.
+
+$NOTE$ Our archiving system may occasionally undergo planned maintenance or experience temporary outages. If you are unable to find the files as described above, please check the [system status](https://status.met.no/).
 
 Parameters
 ------------
