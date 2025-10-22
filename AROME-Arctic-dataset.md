@@ -32,6 +32,9 @@ Framed by the Blue contour is Arome Arctic, Green is MEPS, and Red  is the YR-pr
 
 
 ## AROME-Arctic changelog
+### 2025.09.23 (cy46)
+AROME-Arctic is now updated to cy46 (https://status.met.no/incidents/t53jcy8ld6n4), with updated surface physics, many soil and snow layers, and explicit representation of the vegetation.
+
 ### 2024.12.10 (New archive regime)
 AROME-Arctic will adapt the archive regime used in MEPS. More details [here](https://github.com/metno/NWPdocs/wiki/Updates-to-MEPS-and-AROME%E2%80%90Arctic-archive-and-cleaning-2024)
 
