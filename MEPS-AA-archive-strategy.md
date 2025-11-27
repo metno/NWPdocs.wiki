@@ -38,3 +38,6 @@ For pressure level files, we will reduce the number of time steps available. **(
 00,01,02,..,24,27,30,..,66 for cycles on 00,06,12,18 <br> 
 00,01,02,..,24, (27,30,..,66)+offset for other cycles such that they correspond with times on main cycles <br>  
 
+## History 
+The current archive strategy affects data from 01. October 2023. Before this, please consult the https://github.com/metno/NWPdocs/wiki/MEPS-dataset#meps-changelog
+
