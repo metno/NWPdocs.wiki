@@ -137,7 +137,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 Here are a list of issues with the dataset that we are aware of:
 1) The background NWP model used changes significantly on 2016-11-08. Prior to this, NWP modelling system contains a single deterministic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
 
-2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave radation from MET Nordic LTC/NORA3 for this period.
+2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave and shortwave radations from MET Nordic LTC/NORA3 for this period.
 
 3) Longwave radiation is not available in the reanalysis for the time period 2012.09.01T03Z - 2014.09.30T08Z (AROME does not have longwave radiation for this period).
 
