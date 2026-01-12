@@ -1,4 +1,5 @@
-**Updated: August 20, 2025**: MET Nordic Reanalysis version 1, 2 and 3 (Should we remove v3? From $${\color{orange}31th\ October}$$ ?) are no longer accessible. Please refer to MET Nordic Reanalysis Version 4.
+**Updated: January, 2026**: MET Nordic Reanalysis Versions 1 and 2 are no longer accessible. Version 3 will remain available until 
+$${\color{red}DAYth\ MONTH YEAR}$$. Users are encouraged to transition to MET Nordic Reanalysis Version 4.
 
 **Important Note** Our archiving system may occasionally undergo planned maintenance or experience temporary outages. If you are unable to find the files as described below, please check the [system status](https://status.met.no/).
 
@@ -29,8 +30,8 @@ The MET Nordic products are available in real-time and in our archive. The **rea
 Operationally produced data are archived, called the **operational archive**. 
 Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical analyses and forecasts, called the **rerun archive**. The methods used and their settings are consistent throughout such a rerun.
 
-The latest rerun is **Version 4**. This was released in August 2025, and covers the time period 2012.09.01T03Z - 2025.07.19T23Z ($$\color{red} UPDATE$$ if needed). This archive can be combined with the operational archive to form a continuous time series from 2012.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
-We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. For instance as of the present date (20th August 2025) the present operational archive is closer aligned with methods used in v3. We generally operationalize new improved methods soon after they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
+The latest rerun is **Version 4**. This was firstly released in August 2025 and officially in January 2026, and covers the time period 2012.09.01T03Z - 2025.10.31T23Z ($$\color{red} UPDATE$$ if needed). This archive can be combined with the operational archive to form a continuous time series from 2012.09.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
+We aim to release new reruns in the future when the methodology of the operational forecasts change significantly. Note that the current operational forecasts are not guaranteed to use the same methods as the latest rerun archive. As of the present date (12th January 2026) the present operational archive is closer aligned with methods used in v4. We generally operationalize new improved methods soon after they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
 
 The various data streams are summarized as follows:
 
@@ -38,13 +39,13 @@ The various data streams are summarized as follows:
     * Availability: last 3 days
     * Analyses and forecasts runs every hour
 * **MET Nordic operational archive**:
-    * Availability: $${\color{orange}2018.03.01}$$ - now ($$\color{red} Question:$$ Should we remove all dates that overlaps with v4?)
+    * Availability: $${\color{red}2018.03.01}$$ - now ($$\color{red} CHECK$$)
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
 * **MET Nordic rerun archive version 4**:
-    * Released August 2025.
-    * Availability: 2012.09.01T03Z - 2025.07.19T23Z
+    * Released August 2025. ($$\color{red} CHECK$$)
+    * Availability: 2012.09.01T03Z - 2025.10.31T23Z ($$\color{red} CHECK$$)
     * Includes analyses only
-    * Changes relative to Version 3:
+    * Changes relative to Version 3 ($$\color{red} CHECK$$):
        * Fixed a bug: in v3 the long-wave radiation was missing for some dates
        * Changed algorithm for estimating precipitation (Lussana et al. 2025)
        * More precipitation observations were included
