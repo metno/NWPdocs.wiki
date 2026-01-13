@@ -74,14 +74,14 @@ The various data streams are summarized as follows:
 * **MET Nordic rerun archive version 1 (WARNING: This data stream is no longer accessible)**:
     * released June 2019
 
-The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with $${\color{orange}solid}$$ colours:
+The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with $${\color{orange}solid}$$ colours ${\color{red}CHECK the new figure: should we change the name of the streams e.g. Latest -> Real-time}$:
 
 ${\color{orange}image_to_update}$$
 ![Data layout](images/data_layout.png)
 
 ## Files
 
-The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data.
+The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data ${\color{red}The data access page should be updated}$.
 
 The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 4** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
 
