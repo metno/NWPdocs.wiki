@@ -156,7 +156,7 @@ It is worth remarking that i) currently we have not combined NORA3 variables wit
 
 The data stream is summarized as follows:
 
-* **MET Nordic long-term consistent**: ($$\color{red} CHECK$$ Cristian needs to check this)
+* **MET Nordic long-term consistent**:
     * Released June 2023. Last Update January 2026.
     * Availability: 1958.08.02 - 2025.12.31 (updated with the latest data 3-4 times a year)
     * Includes analyses only
