@@ -74,16 +74,16 @@ The various data streams are summarized as follows:
 * **MET Nordic rerun archive version 1 (WARNING: This data stream is no longer accessible)**:
     * released June 2019
 
-The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with $${\color{orange}solid}$$ colours ${\color{red}CHECK the new figure: should we change the name of the streams e.g. Latest -> Real-time}$:
+The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with ${\color{orange}solid}$ colours $${\color{red}\text{CHECK the new figure: should we change the name of the streams e.g. Latest -> Real-time}}$$:
 
-${\color{orange}image_to_update}$$
+$${\color{orange}\text{image to update}}$$
 ![Data layout](images/data_layout.png)
 
 ## Files
 
-The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data ${\color{red}The data access page should be updated}$.
+The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data $${\color{red}\text{The data access page should be updated}}$$.
 
-The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 4** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available.
+The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 4** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available (check the [system status](https://status.met.no/)).
 
 Links to the products are described in the table below. To download a file over HTTPS, prepend the filename with `https://thredds.met.no/thredds/fileServer/`. To access data with OpenDAP, prepend the path with `https://thredds.met.no/thredds/dodsC/`.
 
@@ -122,7 +122,7 @@ Here are the variables that are available in the dataset. The starting point is 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
 (**) This variable is missing for 2012.09.01T03Z - 2014.09.30T08Z
- (see [Known data issues](#known-data-issues)) ($$\color{red} CHECK$$ Should we fill in the gap with long-wave radiation from MET Nordic LTC/NORA3?)
+ (see [Known data issues](#known-data-issues)) ($${\color{red} \text{CHECK: Should we fill in the gap with long-wave radiation from MET Nordic LTC/NORA3?}}$$)
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
@@ -134,7 +134,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 | 2013.12.21 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
 | 2012.09.01 - 2013.12.21 | MET AROME MetCoOp reforecast (deterministic) |
 
-## Known data issues
+## Known data issues $${\color{red} \text{CHECK}}$$
 Here are a list of issues with the dataset that we are aware of:
 1) The background NWP model used changes significantly on 2016-11-08. Prior to this, NWP modelling system contains a single deterministic model run. After this date, the system consists of an ensemble of model runs. We have used different methods when assimilating observations into the MET Nordic dataset. Our view is that the dataset has higher quality after 2016-11-08.
 
@@ -145,7 +145,7 @@ Here are a list of issues with the dataset that we are aware of:
 4) In 2012 and early 2013, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
 
 
-## Experimental long-term consistent product ($$\color{red} CHECK$$ Cristian needs to check this)
+## Experimental long-term consistent product $$\color{green} CHECKED$$
 
 We have plans to post-process climate reanalysis datasets with similar methods as those used for MET Nordic analysis, such that additional data streams will be added to those presented above in Section [Available data streams](#available-data-streams).
 Datasets based on reanalyses will allow for: i) reconstruction of longer time periods; ii) provide long-term consistent gridded fields of near-surface variables.
@@ -157,8 +157,8 @@ It is worth remarking that i) currently we have not combined NORA3 variables wit
 The data stream is summarized as follows:
 
 * **MET Nordic long-term consistent**: ($$\color{red} CHECK$$ Cristian needs to check this)
-    * Released June 2023.
-    * Availability: 1975.01.01 - 2022.12.31 (updated with the latest data 3-4 times a year)
+    * Released June 2023. Last Update January 2026.
+    * Availability: 1958.08.02 - 2025.12.31 (updated with the latest data 3-4 times a year)
     * Includes analyses only
     * based on NORA3 hourly fields of near-surface variables
 
