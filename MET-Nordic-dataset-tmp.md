@@ -92,7 +92,7 @@ Here are the variables that are available in the dataset. The starting point is 
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level.  Bilinear interpolation from 2.5 km NWP. | pa|
 | air_temperature_2m | Instantaneous temperature at 2 m. Downscaling from 2.5 km to 1 km using elevation gradient approach. Bias-correction using optimal interpolation observations from Netatmo, WMO-stations from MET and FMI, and other non-WMO stations in Norway. Forecast correction using a weighted average of recent temperature biases. | K|
 | cloud_area_fraction | Fraction of sky covered by cloud. Bias corrected using webcameras from Luftambulansen. Correction to forecast 3 hours into the future. Bilinear interpolation from 2.5 km NWP. | 1|
-| integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour interpolation from 2.5 km NWP. |W s m⁻²|
+| integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time** | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour interpolation from 2.5 km NWP. |W s m⁻²|
 | integral_of_surface_downwelling_<br>longwave_flux_in_air_wrt_time** | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. Nearest neighbour interpolation from 2.5 km NWP. |W s m⁻²|
 | precipitation_amount | Precipitation accumulated over the hour leading up to the timestamp. Nearest neighbour downscaling. Bias-correction using observations from Netatmo, WMO-stations from MET and FMI, non-WMO stations in Norway, and radar. No forecast correction.|mm|
 | relative_humidity_2m | Instantaneous relative humidity at 2 m.  Bilinear interpolation from 2.5 km NWP. |1|
@@ -103,8 +103,7 @@ Here are the variables that are available in the dataset. The starting point is 
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
 
-(**) This variable is missing for 2012.09.01T03Z - 2014.09.30T08Z
- (see [Known data issues](#known-data-issues)) ($${\color{red} \text{CHECK: Should we fill in the gap with long-wave radiation from MET Nordic LTC/NORA3?}}$$)
+(**) The model data sources for these variables are clearly identified in the attributes as `source_longwave_flux` and `source_shortwave_flux`
 
 The reruns use whatever NWP modelling system was available at the time. The advantage of this rerun archive is that it offers a consistent set of filenames using a consistent domain, despite the fact that there a several different generations of the underlying model throughout the period. The history of the underlying NWP models used is:
 
