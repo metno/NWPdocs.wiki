@@ -1,5 +1,5 @@
 **Updated: January, 2026**: MET Nordic Reanalysis Versions 1 and 2 are no longer accessible. Version 3 will remain available until 
-$${\color{red}DAYth\ MONTH YEAR}$$. Users are encouraged to transition to MET Nordic Reanalysis Version 4.
+1st May 2026. Users are encouraged to transition to MET Nordic Reanalysis Version 4.
 
 **Important Note** Our archiving system may occasionally undergo planned maintenance or experience temporary outages. If you are unable to find the files as described below, please check the [system status](https://status.met.no/).
 
