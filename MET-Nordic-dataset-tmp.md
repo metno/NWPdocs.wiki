@@ -59,7 +59,7 @@ The various data streams are summarized as follows:
 The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with ${\color{orange}solid}$ colours $${\color{red}\text{CHECK the new figure: should we change the name of the streams e.g. Latest -> Real-time}}$$:
 
 $${\color{orange}\text{image to update}}$$
-![Data layout](images/data_layout.png)
+![Data layout](images/data_layout_1.png)
 
 ## Files
 
