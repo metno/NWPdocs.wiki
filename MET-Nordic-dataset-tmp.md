@@ -63,7 +63,7 @@ $${\color{orange}\text{image to update}}$$
 
 ## Files
 
-The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data $${\color{red}\text{The data access page should be updated}}$$.
+The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **MET post-processed products**. See the [Data access](Data-access) page for information on how to download data.
 
 The **Latest** folder contains the real-time stream of operational analyses and forecasts. The **Archive/Operational** folder contains the operational archive. The **Archive/Rerun version 4** folder contains the most recent rerun of analyses and forecasts. Note that archive folders are only available in one of our datahalls. When that particular datahall is down for maintenance then the archive will temporarily not be available (check the [system status](https://status.met.no/)).
 
