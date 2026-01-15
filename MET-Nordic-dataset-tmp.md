@@ -109,7 +109,7 @@ The reruns use whatever NWP modelling system was available at the time. The adva
 
 | Time period | Modelling system  |
 |-----------|-----------------|
-| 2020.02.04 - now | [MEPS (ensemble, 30 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) $$\color{red} CHECK$$ We use only 10 members (both in v4 and in the real time) for the analysis and 15 for the forecast. Should we modify this row? In addition, the 29th of October 2024 we went from 10 to 15 members for the forecast (see gitlab), should we keep track of that? |
+| 2020.02.04 - now | [MEPS (ensemble, 30 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2016.11.08 - 2020.02.03 | [MEPS (ensemble, 10 members)](https://thredds.met.no/thredds/catalog/meps25epsarchive/catalog.html) |
 | 2014.01.01 - 2016.11.07 | [MET AROME MetCoOp (deterministic)](https://thredds.met.no/thredds/catalog/aromemetcoopstarc/catalog.html) |
 | 2013.12.21 - 2013.12.31 | [MET AROME Norway (deterministic)](https://thredds.met.no/thredds/catalog/aromenorwayarchive/catalog.html) |
