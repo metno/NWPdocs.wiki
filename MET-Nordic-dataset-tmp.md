@@ -39,20 +39,23 @@ The various data streams are summarized as follows:
     * Availability: last 3 days
     * Analyses and forecasts runs every hour
 * **MET Nordic operational archive**:
-    * Availability: $${\color{red}2018.03.01}$$ - now ($$\color{red} CHECK$$)
+    * Availability: 2018.03.01 - now
     * Analyses available for every hour, forecasts available at 00Z, 06Z, 12Z, and 18Z.
 * **MET Nordic rerun archive version 4**:
-    * Released August 2025. ($$\color{red} CHECK$$)
-    * Availability: 2012.09.01T03Z - 2025.10.31T23Z ($$\color{red} CHECK$$)
+    * Experimental release 1st August 2025
+    * Official release 1st February 2026
+    * Availability: 2012.09.01T03Z - 2025.10.31T23Z
     * Includes analyses only
-    * Changes relative to Version 3 ($$\color{red} CHECK$$):
-       * Fixed a bug: in v3 the long-wave radiation was missing for some dates
+    * Changes relative to Version 3:
+       * Filled gaps for the long-wave radiation
        * Changed algorithm for estimating precipitation (Lussana et al. 2025)
        * More precipitation observations were included
        * Added correction for wind-induced undercatch for all precipitation observations (Lussana 2024)
        * Added correction for underestimation of precipitation for crowdsourced data (Lussana et al. 2023)
        * The experimental variables precipitation_amount_quantile and precipitation_amount_gt were removed
-       * Variable others than precipitation_amount are copied from v3 and from the operational archive 
+       * Variable others than precipitation_amount are copied from v3 and from the operational archive
+       * Better metadata (global attributes follows ACDD convention and CF convention)
+
 * **MET Nordic rerun archive version 3 (WARNING: This data stream is no longer accessible)**:
     * Released January 2023.
     * Availability: 2012.09.01 - 2023.01.31
