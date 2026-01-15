@@ -54,28 +54,7 @@ The various data streams are summarized as follows:
        * Added correction for underestimation of precipitation for crowdsourced data (Lussana et al. 2023)
        * The experimental variables precipitation_amount_quantile and precipitation_amount_gt were removed
        * Variable others than precipitation_amount are copied from v3 and from the operational archive
-       * Better metadata (global attributes follows ACDD convention and CF convention)
-
-* **MET Nordic rerun archive version 3 (WARNING: This data stream is no longer accessible)**:
-    * Released January 2023.
-    * Availability: 2012.09.01 - 2023.01.31
-    * Includes analyses only
-    * Changes relative to Version 2:
-       * Fixed a bug in short-wave radiation
-       * Added long-wave radiation
-       * Changed algorithm for estimating precipitation
-       * Experimental variables precipitation_amount_quantile (10th and 90th percentiles of the precipitation distribution) and precipitation_amount_gt (Probability of exceeding 0.1 mm of precipitation) are available for the time period 2016.11.08-2023.01.31
-       * Improved cloud cover analyses and forecasts using webcameras
-
-* **MET Nordic rerun archive version 2 (WARNING: This data stream is no longer accessible)**:
-    * Released August 2020.
-    * Changes relative to Version 1:
-       * Improved Data quality control for precipitation. A larger number of observations have been used.
-       * Fixed minor issues for the other variables.
-       * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
-       * Extend the time period covered by the dataset up to December 2019.
-* **MET Nordic rerun archive version 1 (WARNING: This data stream is no longer accessible)**:
-    * released June 2019
+       * Better metadata (global attributes follow ACDD convention and CF convention)
 
 The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with ${\color{orange}solid}$ colours $${\color{red}\text{CHECK the new figure: should we change the name of the streams e.g. Latest -> Real-time}}$$:
 
@@ -214,6 +193,30 @@ C Lussana, IA Seierstad, TN Nipen, and L Cantarello, 2019: _Q J R Meteorol Soc._
 * [NORA3: A Nonhydrostatic High-Resolution Hindcast of the North Sea, the Norwegian Sea, and the Barents Sea](https://journals.ametsoc.org/view/journals/apme/60/10/JAMC-D-21-0029.1.xml) Haakenstad, H., Ø. Breivik, B. R. Furevik, M. Reistad, P. Bohlinger, and O. J. Aarnes, 2021: NORA3: A Nonhydrostatic High-Resolution Hindcast of the North Sea, the Norwegian Sea, and the Barents Sea. J. Appl. Meteor. Climatol., 60, 1443–1464, https://doi.org/10.1175/JAMC-D-21-0029.1. 
 * [NORA3. Part II: Precipitation and Temperature Statistics in Complex Terrain Modeled with a Nonhydrostatic Model](https://journals.ametsoc.org/view/journals/apme/61/10/JAMC-D-22-0005.1.xml) Haakenstad, H., and Ø. Breivik, 2022: NORA3. Part II: Precipitation and Temperature Statistics in Complex Terrain Modeled with a Nonhydrostatic Model. J. Appl. Meteor. Climatol., 61, 1549–1572, https://doi.org/10.1175/JAMC-D-22-0005.1.
 * [Enhancing hourly precipitation estimates: Addressing wind-induced loss in the combination of modelled and observed data](https://www.met.no/publikasjoner/met-report/met-report-2024/_/attachment/inline/aed15bb3-21bb-4b76-8f48-ee418d0a6a8e:60e97ef716cd25566c95cb167349da640fce79d8/MET-report-5.2024-R2%20(1).pdf) C Lussana. MET report 05-2024.
+
+Previous MET Nordic datasets 
+----------------------------
+
+* **MET Nordic rerun archive version 3 (WARNING: This data stream is no longer accessible)**:
+    * Released January 2023.
+    * Availability: 2012.09.01 - 2023.01.31
+    * Includes analyses only
+    * Changes relative to Version 2:
+       * Fixed a bug in short-wave radiation
+       * Added long-wave radiation
+       * Changed algorithm for estimating precipitation
+       * Experimental variables precipitation_amount_quantile (10th and 90th percentiles of the precipitation distribution) and precipitation_amount_gt (Probability of exceeding 0.1 mm of precipitation) are available for the time period 2016.11.08-2023.01.31
+       * Improved cloud cover analyses and forecasts using webcameras
+
+* **MET Nordic rerun archive version 2 (WARNING: This data stream is no longer accessible)**:
+    * Released August 2020.
+    * Changes relative to Version 1:
+       * Improved Data quality control for precipitation. A larger number of observations have been used.
+       * Fixed minor issues for the other variables.
+       * Dataset delivers wind speed and direction, instead of x and y wind, which version 1 provides.
+       * Extend the time period covered by the dataset up to December 2019.
+* **MET Nordic rerun archive version 1 (WARNING: This data stream is no longer accessible)**:
+    * released June 2019
 
 More information
 ----------------
