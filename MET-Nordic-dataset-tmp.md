@@ -56,7 +56,7 @@ The various data streams are summarized as follows:
        * Variable others than precipitation_amount are copied from v3 and from the operational archive
        * Better metadata (global attributes follow ACDD convention and CF convention)
 
-The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with ${\color{orange}solid}$ colours $${\color{red}\text{CHECK the new figure: should we change the name of the streams e.g. Latest -> Real-time}}$$:
+The data availability can be visualized like this. Users wanting the best continuous timeseries should use the boxes filled with ${\color{orange}solid}$ colours:
 
 ![Data layout](images/data_layout_1.png)
 
