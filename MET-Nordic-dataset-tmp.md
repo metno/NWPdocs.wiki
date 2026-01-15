@@ -122,12 +122,11 @@ Here are a list of issues with the dataset that we are aware of:
 
 2) The background NWP model used for the analysis was not available for the time period 2019-03-03T13 to 2019-03-04T02. We have used forecast from the ECMWF model downscaled to 1.0 km to fill in this gap. We use longwave and shortwave radations from MET Nordic LTC/NORA3 for this period.
 
-3) Longwave radiation is not available in the reanalysis for the time period 2012.09.01T03Z - 2014.09.30T08Z (AROME does not have longwave radiation for this period).
 
-4) In 2012 and early 2013, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
+3) In 2012 and early 2013, FMI uses as convention -1 for 0 mm precipitation. Our algorithms ignores these values. 
 
 
-## Experimental long-term consistent product $$\color{green} CHECKED$$
+## Experimental long-term consistent product
 
 We have plans to post-process climate reanalysis datasets with similar methods as those used for MET Nordic analysis, such that additional data streams will be added to those presented above in Section [Available data streams](#available-data-streams).
 Datasets based on reanalyses will allow for: i) reconstruction of longer time periods; ii) provide long-term consistent gridded fields of near-surface variables.
@@ -152,7 +151,7 @@ The dataset can be accessed as described in Section [Files](#files), at the path
 
 An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/metppltcarchivev1/2020/06/01/met_analysis_ltc_1_0km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/metppltcarchivev1/2020/06/01/met_analysis_ltc_1_0km_nordic_20200601T12Z.nc.
 
-## Derived products $$\color{green} CHECKED$$
+## Derived products
 
 **Updated: 15th January, 2026**: Currently, we are producing the aggregated variables for version 4.
 
