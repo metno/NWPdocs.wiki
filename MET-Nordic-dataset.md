@@ -1,4 +1,4 @@
-**Updated: December 18, 2025**: We are presently working on the final steps to publish MET Nordic Reanalysis version 4. This new version of the dataset focuses on improved precipitation.  MET Nordic Reanalysis version 3 will not be accessible after 01/03/2026.
+**Updated: December 18, 2025**: We are presently working on the final steps to publish MET Nordic Reanalysis version 4. This new version of the dataset focuses on improved precipitation.  MET Nordic Reanalysis version 3 will not be accessible after 01/05/2026.
 
 **Updated: November 30, 2023**: MET Nordic Reanalysis version 1 and 2 are no longer accessible. Please refer to MET Nordic Reanalysis Version 3.
 
