@@ -44,15 +44,15 @@ Unless otherwise specified, the file is only available as ncml.
 There is a wide range of parameters available in the output files. Below is an explanation for some of the parameters. For the others we refer to the metadata in the files themselves.
 
 ### Precipitation type
-is an index integer value from 1 to 8:
-1. Drizzle
-2. Rain
-3. Sleet
-4. Snow
-5. Freezing drizzle
-6. Freezing rain
-7. Graupel
-8. Hail
+is an index integer value from 0 to 7:
+0. Drizzle
+1. Rain
+2. Sleet
+3. Snow
+4. Freezing drizzle
+5. Freezing rain
+6. Graupel
+7. Hail
 
 ### Forecast reference time
 [CF convention definition](https://cfconventions.org/Data/cf-standard-names/current/build/cf-standard-name-table.html)
