@@ -45,6 +45,7 @@ There is a wide range of parameters available in the output files. Below is an e
 
 ### Precipitation type
 is an index integer value from 0 to 7:
+
 0. Drizzle
 1. Rain
 2. Sleet
