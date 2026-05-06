@@ -54,7 +54,7 @@ First, [determine your data source](https://github.com/metno/NWPdocs/wiki/FAQ#wh
 
 ### What is an ensemble?
 
-Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere [Source: Wikipedia]. MEPS is an ensemble prediction system for the Nordics.
+Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere. MEPS is an ensemble prediction system for the Nordics.
 
 ### What are VC files?
 
