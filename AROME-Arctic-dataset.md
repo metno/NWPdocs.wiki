@@ -1,7 +1,7 @@
 [About AROME-Arctic](#about-arome-arctic) <br>
 [AROME-Arctic file overview](#arome-arctic-file-overview) <br>
 [AROME-Arctic parameters](#arome-arctic-parameters) <br>
-[Archive strategy](#archive-strategy) <br>
+[Archive strategy](#arome-arctic-archive-strategy) <br>
 [Differences between MEPS and AROME-Arctic](https://github.com/metno/NWPdocs/wiki/MEPS-dataset#differences-between-meps-and-arome-arctic) <br>
 [Domains](#domains) <br>
 [AROME-Arctic Changelog](#arome-arctic-changelog)
