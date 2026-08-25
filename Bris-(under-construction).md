@@ -12,6 +12,16 @@
 
 ## Available data streams
 
+Data from Bris is available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability.
+
+Operationally produced data are archived, called the **operational archive**. 
+Additionally, we occasionally rerun our system back in time in order to create an updated archive of historical forecasts, called the **rerun archive**. The model used is consistent throughout such a rerun.
+
+The latest rerun is **Version 1**. This was released in August 2026 (TODO) covering the time period 2020.02.01T00Z - 2025.10.31T23Z. This archive can be combined with the operational archive to form a continuous time series from 2020.02.01 to the current time. For the time period where there is an overlap in operational and rerun archives, you should preferentially use the data from the latest rerun archive, since these will potentially have been produced using newer and better methods.
+
+We aim to release new reruns in the future when the Bris model changes significantly. Note that the current operational forecasts is not guaranteed to be the same model as the latest rerun archive. As of the present date (12th January 2026) the present operational archive is closer aligned with methods used in v4. We generally operationalize new improved methods soon after they are ready, such that users of the operational forecasts (e.g. Yr) always receive the best forecasts we can make.
+
+
 The various data streams are summarized as follows:
 
 * **Bris operational real-time**:
