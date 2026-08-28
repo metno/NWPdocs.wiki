@@ -43,11 +43,11 @@ The files are available through [https://thredds.met.no/thredds/metno.html](http
 
 Operational stream
 
-Filename | Freq | Members | Lead times | Variables
+Filename | Update freq | Members | Lead times | Variables
 -- | -- | -- | -- | --
-bris_det_2_5km_<domain>_yyyymmddThhZ.nc | 3h | 1 | Hourly to 114h | Surface + Pressure levels
-bris_ens_2_5km_<domain>_yyyymmddThhZ.nc | 3h | 16 | Hourly to 90h | Surface
-bris_ens_2_5km _<domain>_6h_yyyymmddThhZ.nc | 12h | 30 | 6-hourly to 258h | Surface
+bris_det_2_5km_<domain>_<timestamp>.nc | 3h | 1 | Hourly to 114h | Surface + Pressure levels
+bris_ens_2_5km_<domain>_<timestamp>.nc | 3h | 16 | Hourly to 90h | Surface
+bris_ens_2_5km _<domain>_<timestamp>.nc | 12h | 30 | 6-hourly to 258h | Surface
 
 where
 * timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
