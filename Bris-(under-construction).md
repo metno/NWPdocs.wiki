@@ -11,6 +11,8 @@
 
 ## Overview
 
+Bris is MET Norway's data-driven weather model. It is a global model, with a high-resolution (2.5 km) grid over the Nordic and Norwegian Arctic regions. Bris provides an ensemble of forecasts 10 days into the future, at hourly resolution.
+
 ## Available data streams
 
 Data from Bris is available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability.
