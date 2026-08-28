@@ -35,7 +35,7 @@ The various data streams are summarized as follows:
 
 ## Domains
 
-Bris is run for two domains: Nordic (same as the [MEPS-dataset](MEPS) domain) and Arctic (same as the AROME Arctic domain).
+Bris is run for two domains: Nordic (same as the [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset) domain) and Arctic (same as the [AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset) domain).
 
 ## Files
 
