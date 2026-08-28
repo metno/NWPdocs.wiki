@@ -41,7 +41,7 @@ Operational stream
 |---------|-----------|
 | `bris_nordic_latest/bris_det_2_5km_{domain}_{timestamp}.nc` | Deterministic 1h |
 | `bris_nordic_latest/bris_ens_2_5km_{domain}_{timestamp}.nc` | Ensemble file 1h |
-| `bris_nordic_latest/bris_ens_2_5km_6h_{domain}_{timestamp}.nc` | Ensemble file6h |
+| `bris_nordic_latest/bris_ens_2_5km_6h_{domain}_{timestamp}.nc` | Ensemble file 6h |
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number, and domain is one of "nordic" or "arctic".
 
@@ -52,5 +52,7 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 ## Known data issues
 
 ## Reference
+
+E. M. Nordhagen, H. H. Haugen, A. F. S. Salihi, M. S. Ingstad, T. N. Nipen, I. A. Seierstad, I.-L. Frogner, M. C. A. Clare, S. Lang, M. Chantry, P. Dueben, and J. Kristiansen, 2025: High-Resolution Probabilistic Data-Driven Weather Modeling with a Stretched Grid. Preprint on arXiv, arXiv:2511.23043
 
 ## More information
