@@ -17,6 +17,8 @@ Bris is run with two grid configurations. One instance has high resolution over 
 
 Bris is an auto-regressive model with a 6-hour timestep. This means it advances the weather based on the previous time step.  Bris uses graph neural networks (GNN), a flexible approach that allows the grid in the model to vary arbitrarily. The model first encodes the 100 weather parameters on the input grid to a hidden grid at a coarsers resolution (around 8 km over the focus area, and 100 km elsewhere on the globe). The gridpoints in the hidden mesh communicate with each other such that weather can propagate. Finally, the latent space parameters are decoded back to the output grid producing the same physical variables that went into the model. This completes one 6-hour timestep. To produce hourly output, Bris includes a temporal interpolator. This is also an ML model that is very similar in structure as the 6-hour Bris forecaster. The interpolator takes two timesteps 6-hours apart, and outputs values in between at an hourly resolution.
 
+The model has 6 parameters on 13 pressure levels: u/v wind speed, temperature, specific humidity, geopotential, vertical wind speed and 12 surface/single-level parameters: skin temperature, 2m temperature, 2m dewpoint temperature, 10 m winds, surface pressure, mean sea-level pressure, .low/medium/high/total cloud area fraction, and total column integrated water. Additionally, it has 3 diagnostic variables (output variables that are not used as input variables to the model): precipitation amount and short/long downwelling radiation.
+
 ## Available data streams
 
 Data from Bris is available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability.
@@ -59,7 +61,24 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 
 ## Parameters
 
-The model has 6 parameters on 13 pressure levels: u/v wind speed, temperature, specific humidity, geopotential, vertical wind speed and 12 surface/single-level parameters: skin temperature, 2m temperature, 2m dewpoint temperature, 10 m winds, surface pressure, mean sea-level pressure, .low/medium/high/total cloud area fraction, and total column integrated water. Additionally, it has 3 diagnostic variables (output variables that are not used as input variables to the model): precipitation amount and short/long downwelling radiation.
+|NetCDF name |Description|Units|
+|------------|-----------|-----|
+| air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. | pa|
+| air_temperature_2m | Instantaneous temperature at 2 m. | K|
+| cloud_area_fraction | Fraction of sky covered by cloud. | 1|
+| integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time** | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
+| integral_of_surface_downwelling_<br>longwave_flux_in_air_wrt_time** | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
+| precipitation_amount_acc | Precipitation accumulated from the beginning of the forecast.|mm|
+| relative_humidity_2m | Instantaneous relative humidity at 2 m. |1|
+| wind_speed_10m | 10 minute average speed of wind at 10m. |m/s|
+| wind_direction_10m | 10 minute average direction of wind at 10m. Direction is where wind is from, and 0 indicates wind from North (90 is from East). |degree|
+| altitude | Altitude above sea-level of each grid cell |m|
+| land_area_fraction | Fraction of each grid cell that is land (not sea) |1|
+
+(*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
+
+(**) The model data sources for these variables are clearly identified in the attributes as `source_longwave_flux` and `source_shortwave_flux`
+
 
 ## Known data issues
 
