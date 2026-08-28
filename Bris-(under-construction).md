@@ -17,10 +17,6 @@ Bris is run with two grid configurations. One instance has high resolution over 
 
 Bris is an auto-regressive model with a 6-hour timestep. This means it advances the weather based on the previous time step.  Bris uses graph neural networks (GNN), a flexible approach that allows the grid in the model to vary arbitrarily. The model first encodes the 100 weather parameters on the input grid to a hidden grid at a coarsers resolution (around 8 km over the focus area, and 100 km elsewhere on the globe). The gridpoints in the hidden mesh communicate with each other such that weather can propagate. Finally, the latent space parameters are decoded back to the output grid producing the same physical variables that went into the model. This completes one 6-hour timestep. To produce hourly output, Bris includes a temporal interpolator. This is also an ML model that is very similar in structure as the 6-hour Bris forecaster. The interpolator takes two timesteps 6-hours apart, and outputs values in between at an hourly resolution.
 
-The model has 6 parameters on 13 pressure levels: u/v wind speed, temperature, specific humidity, geopotential, vertical wind speed and 12 surface/single-level parameters: skin temperature, 2m temperature, 2m dewpoint temperature, 10 m winds, surface pressure, mean sea-level pressure, .low/medium/high/total cloud area fraction, and total column integrated water. Additionally, it has 3 diagnostic variables (output variables that are not used as input variables to the model): precipitation amount and short/long downwelling radiation.
-
-
-
 ## Available data streams
 
 Data from Bris is available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability.
@@ -47,17 +43,21 @@ The files are available through [https://thredds.met.no/thredds/metno.html](http
 
 Operational stream
 
-| Filename | Description |
-|---------|-----------|
-| `bris_nordic_latest/bris_det_2_5km_{domain}_{timestamp}.nc` | Deterministic 1h |
-| `bris_nordic_latest/bris_ens_2_5km_{domain}_{timestamp}.nc` | Ensemble file 1h |
-| `bris_nordic_latest/bris_ens_2_5km_6h_{domain}_{timestamp}.nc` | Ensemble file 6h |
+Filename | Freq | Members | Lead times | Variables
+-- | -- | -- | -- | --
+bris_det_2_5km_<domain>_yyyymmddThhZ.nc | 3h | 1 | Hourly to 114h | Surface + Pressure levels
+bris_ens_2_5km_<domain>_yyyymmddThhZ.nc | 3h | 16 | Hourly to 90h | Surface
+bris_ens_2_5km _<domain>_6h_yyyymmddThhZ.nc | 12h | 30 | 6-hourly to 258h | Surface
 
-where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number, and domain is one of "nordic" or "arctic".
+where
+* timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
+* domain is one of "nordic" or "arctic".
 
 An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nordic_latest/bris_det_2_5km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/bris_nordic_latest/bris_det_2_5km_nordic_20200601T12Z.nc.
 
 ## Parameters
+
+The model has 6 parameters on 13 pressure levels: u/v wind speed, temperature, specific humidity, geopotential, vertical wind speed and 12 surface/single-level parameters: skin temperature, 2m temperature, 2m dewpoint temperature, 10 m winds, surface pressure, mean sea-level pressure, .low/medium/high/total cloud area fraction, and total column integrated water. Additionally, it has 3 diagnostic variables (output variables that are not used as input variables to the model): precipitation amount and short/long downwelling radiation.
 
 ## Known data issues
 
