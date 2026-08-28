@@ -56,3 +56,5 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 E. M. Nordhagen, H. H. Haugen, A. F. S. Salihi, M. S. Ingstad, T. N. Nipen, I. A. Seierstad, I.-L. Frogner, M. C. A. Clare, S. Lang, M. Chantry, P. Dueben, and J. Kristiansen, 2025: High-Resolution Probabilistic Data-Driven Weather Modeling with a Stretched Grid. Preprint on arXiv, arXiv:2511.23043
 
 ## More information
+
+You may find more information in the [open issues](https://github.com/metno/NWPdocs/issues) or [closed issues](https://github.com/metno/NWPdocs/issues?q=is%3Aissue+is%3Aclosed). If you want to contact us for something related to the dataset, we encourage you to open an [issue](https://github.com/metno/NWPdocs/issues). If you have any questions regarding the MET Nordic datasets please use this email address:  bris[at]met[dot]no.
