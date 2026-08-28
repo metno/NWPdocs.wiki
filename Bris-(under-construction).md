@@ -54,24 +54,32 @@ bris_ens_2_5km_\<domain\>_\<timestamp\>.nc | 12h | 30 | 6-hourly to 258h | Surfa
 where:
 * timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
 * domain is one of "nordic" or "arctic".
-* Surface variables: 2m temperature, 2m dewpoint, 10m winds components, MSLP, surface pressure, clouds (low, medium, high, total), short and longwave downwelling radiation, precipitation amount
-* Pressure level variables: geopotential height, wind components (u, v, w), temperature, specific humidity. These variables are available on model levels  500, 700, 850, and 925 hPa.
 
 An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nordic_latest/bris_det_2_5km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/bris_nordic_latest/bris_det_2_5km_nordic_20200601T12Z.nc.
 
 ## Parameters
 
+### Surface parameters
+* Surface variables: 2m temperature, 2m dewpoint, 10m winds components, MSLP, surface pressure, clouds (low, medium, high, total), short and longwave downwelling radiation, precipitation amount
+* Pressure level variables: geopotential height, wind components (u, v, w), temperature, specific humidity. These variables are available on model levels  500, 700, 850, and 925 hPa.
+
 |NetCDF name |Description|Units|
 |------------|-----------|-----|
 | air_pressure_at_sea_level | Instantaneous air pressure reduced to sea level. | pa|
+| air_temperature_0m | Instantaneous temperature at 0 m. | K|
 | air_temperature_2m | Instantaneous temperature at 2 m. | K|
 | cloud_area_fraction | Fraction of sky covered by cloud. | 1|
+| dew_point_temperature_2m | Instantaneous dew point temperature at 2 m. | K|
+| low_type_cloud_area_fraction | TODO. | 1|
+| medium_type_cloud_area_fraction | TODO. | 1|
+| high_type_cloud_area_fraction | TODO. | 1|
 | integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time** | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
 | integral_of_surface_downwelling_<br>longwave_flux_in_air_wrt_time** | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
 | precipitation_amount_acc | Precipitation accumulated from the beginning of the forecast.|mm|
 | relative_humidity_2m | Instantaneous relative humidity at 2 m. |1|
-| wind_speed_10m | 10 minute average speed of wind at 10m. |m/s|
-| wind_direction_10m | 10 minute average direction of wind at 10m. Direction is where wind is from, and 0 indicates wind from North (90 is from East). |degree|
+| surface_air_pressure | Instantaneous air pressure at surface. | pa|
+| x_wind_10m | 10 minute average x-component of wind speed at 10m. |m/s|
+| y_wind_10m | 10 minute average y-component of wind speed at 10m. |m/s|
 | altitude | Altitude above sea-level of each grid cell |m|
 | land_area_fraction | Fraction of each grid cell that is land (not sea) |1|
 
@@ -79,6 +87,16 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 
 (**) The model data sources for these variables are clearly identified in the attributes as `source_longwave_flux` and `source_shortwave_flux`
 
+### Pressure-level parameters
+
+|NetCDF name |Description|Units|
+|------------|-----------|-----|
+| air_temperature_pl | Instantaneous temperature at pressure level. | K |
+| geopotential_pl | Geopotential at pressure level. | m^2/s^2 |
+| specific_humidity_pl | Instantaneous temperature at pressure level. | kg/kg |
+| x_wind_pl | 10 minute average x-component of wind speed at pressure level. | m/s |
+| y_wind_pl | 10 minute average y-component of wind speed at pressure level. | m/s |
+| vertical_velocity_pl | Instantaneous vertical wind speed at pressure level. | m/s |
 
 ## Known data issues
 
