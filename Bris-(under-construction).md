@@ -52,6 +52,9 @@ bris_ens_2_5km _<domain>_<timestamp>.nc | 12h | 30 | 6-hourly to 258h | Surface
 where
 * timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
 * domain is one of "nordic" or "arctic".
+* Surface variables: 2m temperature, 2m dewpoint, 10m winds components, MSLP, surface pressure, clouds (low, medium, high, total), short and longwave downwelling radiation, precipitation amount
+* Pressure level variables: geopotential height, wind components (u, v, w), temperature, specific humidity. These variables are available on model levels  500, 700, 850, and 925 hPa.
+
 
 An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nordic_latest/bris_det_2_5km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/bris_nordic_latest/bris_det_2_5km_nordic_20200601T12Z.nc.
 
