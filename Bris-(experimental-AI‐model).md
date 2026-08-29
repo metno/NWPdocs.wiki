@@ -38,6 +38,8 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 
 ## Parameters
 
+Bris is a full 3D atmospheric model, which includes surface parameters as well as parameters on pressure levels. At the moment, we do not output all parameters in the model, focusing instead of parameters frequently requested by end users. These are described below.
+
 ### Surface parameters
 
 |NetCDF name |Description|Units|
