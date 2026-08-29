@@ -32,7 +32,7 @@ Bris is run for two domains: Nordic (same as the [MEPS](https://github.com/metno
 
 The files are available through
 [https://thredds.met.no/thredds/catalog/metno.html](https://thredds.met.no/thredds/catalog/metno.html)
-) under the folder called **Other forecasts/Bris**. See the [Data access](Data-access) page for information on how to download data.
+) under the folder called **Other products/Bris**. See the [Data access](Data-access) page for information on how to download data.
 
 Filename | Update freq | Members | Lead times | Variables
 -- | -- | -- | -- | --
