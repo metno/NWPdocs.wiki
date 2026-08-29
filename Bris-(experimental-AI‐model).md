@@ -30,7 +30,9 @@ The various data streams are summarized as follows:
 
 Bris is run for two domains: Nordic (same as the [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset) domain) and Arctic (same as the [AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset) domain).
 
-The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **Other forecasts/Bris**. See the [Data access](Data-access) page for information on how to download data.
+The files are available through
+[https://thredds.met.no/thredds/catalog/metno.html](https://thredds.met.no/thredds/catalog/metno.html)
+) under the folder called **Other forecasts/Bris**. See the [Data access](Data-access) page for information on how to download data.
 
 Filename | Update freq | Members | Lead times | Variables
 -- | -- | -- | -- | --
