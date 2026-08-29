@@ -2,7 +2,6 @@
 
 [Overview](#overview)<br>
 [Available data streams](#available-data-streams)<br>
-[Domains](#domains)<br>
 [Files](#files)<br>
 [Parameters](#parameters)<br>
 [Known data issues](#known-data-issues)<br>
