@@ -14,13 +14,13 @@ Bris is MET Norway's operational data-driven weather prediction model. Given ini
 
 Data from Bris is available in real-time and in our archive. The **real-time stream** contains the most recently produced (last 3 days) forecasts. Data in this folder is produced redundantly in two separate datahalls to ensure high availability.
 
-At the moment, we have not set up archiving of operational runs. We have plans to rerun Bris in the past. THese will be available in the **rerun archive**.
+At the moment, we have not set up archiving of operational runs. We have plans to rerun Bris in the past. These will be available in the **rerun archive**.
 
 The various data streams are summarized as follows:
 
 * **Bris operational real-time**:
     * Availability: last 3 days
-    * Forecasts runs every 3 hours
+    * Forecasts runs updated every 3 hours
 * **Bris rerun archive**:
     * Not available yet
     * Planned availability: 2020.02.01 - now
