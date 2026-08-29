@@ -51,8 +51,8 @@ Bris is a full 3D atmospheric model, which includes surface parameters as well a
 | cloud_area_fraction | Fraction of sky covered by cloud. | 1|
 | dew_point_temperature_2m | Instantaneous dew point temperature at 2 m. | K|
 | high_type_cloud_area_fraction | TODO. | 1|
-| integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time** | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
-| integral_of_surface_downwelling_<br>longwave_flux_in_air_wrt_time** | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
+| integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time* | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
+| integral_of_surface_downwelling_<br>longwave_flux_in_air_wrt_time* | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
 | land_area_fraction | Fraction of each grid cell that is land (not sea) |1|
 | low_type_cloud_area_fraction | TODO. | 1|
 | medium_type_cloud_area_fraction | TODO. | 1|
@@ -63,8 +63,6 @@ Bris is a full 3D atmospheric model, which includes surface parameters as well a
 | y_wind_10m | 10 minute average y-component of wind speed at 10m. |m/s|
 
 (*) ["integral_of_Y_wrt_X"](https://cfconventions.org/Data/cf-standard-names/28/build/cf-standard-name-table.html) means int Y dX. The data variable should have an axis for X specifying the limits of the integral as bounds. "wrt" means with respect to. The surface called "surface" means the lower boundary of the atmosphere. "shortwave" means shortwave radiation. Downwelling radiation is radiation from above. It does not mean "net downward". Surface downwelling shortwave is the sum of direct and diffuse solar radiation incident on the surface, and is sometimes called "global radiation". When thought of as being incident on a surface, a radiative flux is sometimes called "irradiance". In addition, it is identical with the quantity measured by a cosine-collector light-meter and sometimes called "vector irradiance". In accordance with common usage in geophysical disciplines, "flux" implies per unit area, called "flux density" in physics.
-
-(**) The model data sources for these variables are clearly identified in the attributes as `source_longwave_flux` and `source_shortwave_flux`
 
 ### Pressure-level parameters
 
