@@ -29,11 +29,9 @@ The various data streams are summarized as follows:
     * Planned availability: 2020.02.01 - now
     * Forecasts available at 00Z, 06Z, 12Z, and 18Z.
 
-## Domains
+## Files
 
 Bris is run for two domains: Nordic (same as the [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset) domain) and Arctic (same as the [AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset) domain).
-
-## Files
 
 The files are available through [https://thredds.met.no/thredds/metno.html](https://thredds.met.no/thredds/metno.html) under the folder called **Other forecasts/Bris**. See the [Data access](Data-access) page for information on how to download data.
 
