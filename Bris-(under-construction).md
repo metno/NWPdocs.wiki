@@ -49,8 +49,6 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 ## Parameters
 
 ### Surface parameters
-* Surface variables: 2m temperature, 2m dewpoint, 10m winds components, MSLP, surface pressure, clouds (low, medium, high, total), short and longwave downwelling radiation, precipitation amount
-* Pressure level variables: geopotential height, wind components (u, v, w), temperature, specific humidity. These variables are available on model levels  500, 700, 850, and 925 hPa.
 
 |NetCDF name |Description|Units|
 |------------|-----------|-----|
@@ -77,6 +75,8 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nor
 (**) The model data sources for these variables are clearly identified in the attributes as `source_longwave_flux` and `source_shortwave_flux`
 
 ### Pressure-level parameters
+
+These variables are available on model levels  500, 700, 850, and 925 hPa.
 
 |NetCDF name |Description|Units|
 |------------|-----------|-----|
