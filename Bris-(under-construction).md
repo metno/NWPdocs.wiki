@@ -13,11 +13,7 @@
 
 Bris is a machine-learned weather forecasting model that, given initial conditions from an NWP system, simulates the atmosphere forward in time. The model is trained on historical NWP analyses. The operational version of Bris closely resembles the work presented in Nordhagen et al. (2025). The model has a stretched grid, with high resolution (2.5 km) over a focus area and lower resolution (31 km) elsewhere.
 
-Bris is run with two grid configurations. One instance has high resolution over the Nordics, and is initialized with MEPS and IFS analyses. A separate model has high resolution over the Arctic, and is initialized with Arome Arctic and IFS analyses. In the future, a single model with high resolution over both regions will be used operationally.
 
-Bris is an auto-regressive model with a 6-hour timestep. This means it advances the weather based on the previous time step.  Bris uses graph neural networks (GNN), a flexible approach that allows the grid in the model to vary arbitrarily. The model first encodes the 100 weather parameters on the input grid to a hidden grid at a coarsers resolution (around 8 km over the focus area, and 100 km elsewhere on the globe). The gridpoints in the hidden mesh communicate with each other such that weather can propagate. Finally, the latent space parameters are decoded back to the output grid producing the same physical variables that went into the model. This completes one 6-hour timestep. To produce hourly output, Bris includes a temporal interpolator. This is also an ML model that is very similar in structure as the 6-hour Bris forecaster. The interpolator takes two timesteps 6-hours apart, and outputs values in between at an hourly resolution.
-
-The model has 6 parameters on 13 pressure levels: u/v wind speed, temperature, specific humidity, geopotential, vertical wind speed and 12 surface/single-level parameters: skin temperature, 2m temperature, 2m dewpoint temperature, 10 m winds, surface pressure, mean sea-level pressure, .low/medium/high/total cloud area fraction, and total column integrated water. Additionally, it has 3 diagnostic variables (output variables that are not used as input variables to the model): precipitation amount and short/long downwelling radiation.
 
 ## Available data streams
 
