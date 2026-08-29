@@ -8,7 +8,7 @@
 
 ## Overview
 
-Bris is MET Norway's operational data-driven weather prediction model. Given initial conditions from an NWP system, Bris simulates the atmosphere forward in time. The model is trained on historical NWP analyses. The operational version of Bris closely resembles the work presented in Nordhagen et al. (2025). The model has a stretched grid, with high resolution (2.5 km) over our Nordic and Arctic focus areas and lower resolution (31 km) elsewhere.
+Bris is MET Norway's operational data-driven weather prediction model. Given initial conditions from an NWP system, Bris simulates the atmosphere forward in time. The model is trained on historical NWP analyses. The operational version of Bris closely resembles the work presented in [Nordhagen et al. (2025)](https://arxiv.org/abs/2511.23043). The model has a stretched grid, with high resolution (2.5 km) over our Nordic and Arctic focus areas and lower resolution (31 km) elsewhere.
 
 ## Available data streams
 
