@@ -23,6 +23,7 @@ Bris produces output for two domains:
 The files are available through
 [https://thredds.met.no/thredds/catalog/metno.html](https://thredds.met.no/thredds/catalog/metno.html) under the folder called **Other products/Bris**. See the [Data access](Data-access) page for information on how to download data.
 
+Three types of files are produced:
 Filename | Update freq | Members | Lead times | Variables
 -- | -- | -- | -- | --
 bris_det_2_5km_\<domain\>_\<timestamp\>.nc | 3h | 1 | Hourly to 114h | Surface + Pressure levels
