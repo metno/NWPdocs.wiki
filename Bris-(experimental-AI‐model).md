@@ -83,7 +83,7 @@ These variables are available on model levels  500, 700, 850, and 925 hPa.
 
 M. S. Ingstad, M. C. A. Clare, O. Ersland, V. Gahlen, H. H. Haugen, O. Miralles, E. M. Nordhagen, T. N. Nipen, I. A. Seierstad, J. B. Bremnes, M. Maier-Gerber, Z. B. Bouallègue, H. Cook, C. Lessig, G. Mertes, C. O'Brien, F. Pinault, A. P. Nemesio, and M. Chantry, 2026: HourGlass: A Probabilistic Data-Driven Temporal Downscaler for Global and Regional Weather Forecasting. Preprint on arXiv, [arXiv:2607.11457](https://arxiv.org/abs/2607.11457).
 
-E. M. Nordhagen, H. H. Haugen, A. F. S. Salihi, M. S. Ingstad, T. N. Nipen, I. A. Seierstad, I.-L. Frogner, M. C. A. Clare, S. Lang, M. Chantry, P. Dueben, and J. Kristiansen, 2025: High-Resolution Probabilistic Data-Driven Weather Modeling with a Stretched Grid. Preprint on arXiv, [arXiv:2511.23043](https://arxiv.org/abs/2511.23043)
+E. M. Nordhagen, H. H. Haugen, A. F. S. Salihi, M. S. Ingstad, T. N. Nipen, I. A. Seierstad, I.-L. Frogner, M. C. A. Clare, S. Lang, M. Chantry, P. Dueben, and J. Kristiansen, 2025: High-Resolution Probabilistic Data-Driven Weather Modeling with a Stretched Grid. Preprint on arXiv, [arXiv:2511.23043](https://arxiv.org/abs/2511.23043).
 
 ## More information
 
