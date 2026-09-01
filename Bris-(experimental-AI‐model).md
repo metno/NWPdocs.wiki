@@ -4,7 +4,7 @@ Last update: September 1, 2026
 
 ## Overview
 
-Bris is MET Norway's operational data-driven weather prediction model. Unlike physics-based models such as MEPS, Bris is a neural network trained on historical gridded NWP analyses. By learning the transitions from one analysis to the next, Bris can predict the weather forward in time. Due to its computational efficiency, one advantage of the model is that it provides an ensemble of seamless high-resolution (2.5 km) forecasts 10 days into the future. The model is still under development, however we are looking for feedback from interested users.
+Bris is MET Norway's operational data-driven weather prediction model. Unlike physics-based models such as MEPS, Bris is a neural network trained on historical gridded NWP analyses. By learning the transitions from one analysis to the next, Bris can predict the weather forward in time. Due to its computational efficiency, one advantage of the model is that it provides an ensemble of seamless high-resolution (2.5 km) forecasts 10 days into the future. **The model is still under development, however we are looking for feedback from interested users.**
 
 The operational version of Bris closely resembles the work presented in [Nordhagen et al. (2025)](https://arxiv.org/abs/2511.23043) and [Ingstad et al. (2026)](https://arxiv.org/abs/2607.11457). Bris is a global model with a stretched grid, where the grid has high resolution (2.5 km) over our Nordic and Arctic focus areas and lower resolution (31 km) elsewhere.
 
