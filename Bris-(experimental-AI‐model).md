@@ -16,22 +16,16 @@ At the moment, we have not set up archiving of operational runs. This will be ad
 
 ## Files
 
-Bris produces output for two domains:
-* Nordic. This is the same grid as the [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset) domain, except that a band of 50 grid points is removed around the whole domain
-* Arctic. This is the same as the [AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset) domain, except that a band of  50 grid points is removed around the whole domain
-
-The files are available through
+At the moment, we have made available Bris output for the Nordic domain. This is the same grid as the [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset) domain, except that a band of 50 grid points is removed around the whole domain. The files are available through
 [https://thredds.met.no/thredds/catalog/metno.html](https://thredds.met.no/thredds/catalog/metno.html) under the folder called **Other products/Bris**. See the [Data access](Data-access) page for information on how to download data.
 
 Two types of files are produced:
 Filename | Update freq | Members | Lead times
 -- | -- | -- | -- |
-bris_ens_2_5km_\<domain\>_\<timestamp\>.nc | 3h | 16 | Hourly to 90h
-bris_ens_2_5km_6h_\<domain\>_\<timestamp\>.nc | 12h | 30 | 6-hourly to 258h
+bris_ens_2_5km_nordic_\<timestamp\>.nc | 3h | 16 | Hourly to 90h
+bris_ens_2_5km_6h_nordic_\<timestamp\>.nc | 12h | 30 | 6-hourly to 258h
 
-where:
-* timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
-* domain is one of "nordic" or "arctic".
+where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
 
 An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nordic_latest/bris_ens_2_5km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/bris_nordic_latest/bris_ens_2_5km_nordic_20200601T12Z.nc.
 
