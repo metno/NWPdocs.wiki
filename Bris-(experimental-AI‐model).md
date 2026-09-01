@@ -50,12 +50,12 @@ Bris is a full 3D atmospheric model, which includes surface parameters as well a
 | altitude | Altitude above sea-level of each grid cell |m|
 | cloud_area_fraction | Fraction of sky covered by cloud. | 1|
 | dew_point_temperature_2m | Instantaneous dew point temperature at 2 m. | K|
-| high_type_cloud_area_fraction | TODO. | 1|
+| high_type_cloud_area_fraction | Cloud cover higher than 5000m above the ground | 1 |
 | integral_of_surface_downwelling_<br>shortwave_flux_in_air_wrt_time* | The time integral of incoming solar radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
 | integral_of_surface_downwelling_<br>longwave_flux_in_air_wrt_time* | The time integral of long wave radiation at the surface over the hour leading up to the timestamp. The units are therefore W/m^2 s. |W s m⁻²|
 | land_area_fraction | Fraction of each grid cell that is land (not sea) |1|
-| low_type_cloud_area_fraction | TODO. | 1|
-| medium_type_cloud_area_fraction | TODO. | 1|
+| low_type_cloud_area_fraction | Cloud cover lower than 2000m above the ground | 1|
+| medium_type_cloud_area_fraction | Cloud cover between 2000 and 5000m above the ground | 1|
 | precipitation_amount_acc | Precipitation accumulated from the beginning of the forecast.|mm|
 | relative_humidity_2m | Instantaneous relative humidity at 2 m. |1|
 | surface_air_pressure | Instantaneous air pressure at surface. | pa|
