@@ -16,7 +16,7 @@ At the moment, we have not set up archiving of operational runs. This will be ad
 
 ## Files
 
-Bris is run for two domains:
+Bris produces output for two domains:
 * Nordic. This is the same grid as the [MEPS](https://github.com/metno/NWPdocs/wiki/MEPS-dataset) domain, except that a band of 50 grid points is removed around the whole domain
 * Arctic. This is the same as the [AROME Arctic](https://github.com/metno/NWPdocs/wiki/AROME-Arctic-dataset) domain, except that a band of  50 grid points is removed around the whole domain
 
