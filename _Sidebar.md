@@ -4,6 +4,6 @@
 * [[MEPS AA archive strategy]]
 * [[AROME Arctic dataset]]
 * [[MET Nordic dataset]]
-* [[Bris]]
+* [[Bris (experimental AI‐model)]]
 * [[Examples]]
 * [[FAQ]]
