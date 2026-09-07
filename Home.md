@@ -7,7 +7,7 @@ We run two weather forecasting systems at MET Norway: The MetCoOp Ensemble Predi
 
 The second modelling system run by MET Norway is [**AROME-Arctic**](AROME-Arctic-dataset), which covers Svalbard and surrounding areas (the blue box in the map below). AROME-Arctic has 2.5 km grid spacing and 65 vertical levels, and provides 1 ensemble member per hour, with an unperturbed control member every three hours.
 
-Finally, we provide [**MET Nordic dataset**](MET-Nordic-dataset) (also known as the post-processed products), which includes a limited number of surface variables taken from MEPS but that have been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. MET Nordic covers the red box below. This product is produced on a grid with 1 km grid spacing and provides reference to as the MET Nordic Analysis and  MET Nordic forecast datasets.
+The [**MET Nordic dataset**](MET-Nordic-dataset) (also known as the post-processed products) includes a limited number of surface variables taken from MEPS but has been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. MET Nordic covers the red box below. This product is produced on a grid with 1 km grid spacing and provides reference to as the MET Nordic Analysis and  MET Nordic forecast datasets.
 
 <a href="images/domainsshort.png"><img src="images/domainsshort.png" alt="drawing" width="200px"/></a>
 
