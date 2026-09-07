@@ -9,7 +9,7 @@ The second modelling system run by MET Norway is [**AROME-Arctic**](AROME-Arctic
 
 The [**MET Nordic dataset**](MET-Nordic-dataset) (also known as the post-processed products) includes a limited number of surface variables taken from MEPS but has been statistically adjusted based on available observations collected in real-time. These products form the basis of the forecasts on Yr and are considered our best forecast estimate for the parameters they provide. MET Nordic covers the red box below. This product is produced on a grid with 1 km grid spacing and provides reference to as the MET Nordic Analysis and  MET Nordic forecast datasets.
 
-Finally, we provide a data stream for MET Norway's experimental [AI-based weather model Bris]().
+Finally, we provide a data stream for MET Norway's experimental [**AI-based weather model Bris**](Bris-%28experimental-AI%E2%80%90model%29).
 
 <a href="images/domainsshort.png"><img src="images/domainsshort.png" alt="drawing" width="200px"/></a>
 
