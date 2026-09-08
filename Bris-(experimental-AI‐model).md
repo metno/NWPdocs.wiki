@@ -27,7 +27,7 @@ bris_ens_2_5km_6h_nordic_\<timestamp\>.nc | 12h | 30 | 6-hourly to 258h
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
 
-An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/bris_nordic_latest/bris_ens_2_5km_nordic_20200601T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/bris_nordic_latest/bris_ens_2_5km_nordic_20200601T12Z.nc.
+An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc.
 
 ## Parameters
 
