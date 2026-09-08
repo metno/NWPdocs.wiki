@@ -1,4 +1,4 @@
-Last update: September 1, 2026
+Last update: September 8, 2026
 
 [Overview](#overview) &#8226; [Available data streams](#available-data-streams) &#8226; [Files](#files) &#8226; [Parameters](#parameters) &#8226; [Known data issues](#known-data-issues) &#8226; [References](#references) &#8226; [More information](#more-information)
 
@@ -27,7 +27,9 @@ bris_ens_2_5km_6h_nordic_\<timestamp\>.nc | 12h | 30 | 6-hourly to 258h
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
 
-An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc. An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc.
+An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc.
+
+An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc.
 
 ## Parameters
 
