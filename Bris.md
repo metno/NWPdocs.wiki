@@ -23,7 +23,7 @@ At the moment, we have made available Bris output for the Nordic domain. This is
 
 Two types of files are produced:
 Filename | Update freq | Delay | Members | Lead times
--- | -- | -- | -- |
+-- | -- | -- | -- | -- |
 bris_ens_2_5km_nordic_\<timestamp\>.nc | 3h | 2h 10m | 16 | Hourly to 90h
 bris_ens_2_5km_6h_nordic_\<timestamp\>.nc | 12h | 7h 30m | 30 | 6-hourly to 258h
 
