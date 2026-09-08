@@ -22,10 +22,10 @@ At the moment, we have made available Bris output for the Nordic domain. This is
 [https://thredds.met.no/thredds/catalog/metno.html](https://thredds.met.no/thredds/catalog/metno.html) under the folder called **Other products/Bris**. See the [Data access](Data-access) page for information on how to download data.
 
 Two types of files are produced:
-Filename | Update freq | Members | Lead times
+Filename | Update freq | Delay | Members | Lead times
 -- | -- | -- | -- |
-bris_ens_2_5km_nordic_\<timestamp\>.nc | 3h | 16 | Hourly to 90h
-bris_ens_2_5km_6h_nordic_\<timestamp\>.nc | 12h | 30 | 6-hourly to 258h
+bris_ens_2_5km_nordic_\<timestamp\>.nc | 3h | 2h 10m | 16 | Hourly to 90h
+bris_ens_2_5km_6h_nordic_\<timestamp\>.nc | 12h | 7h 30m | 30 | 6-hourly to 258h
 
 where timestamp = {year}{month}{day}T{hour}Z (UTC or Zulu Time Zone), e.g. 20200601T12Z; Year is a 4-digit number (e.g. 2022); month  is a 2-digit number (e.g. 02 for February); and day is a 2-digit number
 
