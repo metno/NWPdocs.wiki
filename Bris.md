@@ -1,5 +1,7 @@
 Last update: September 8, 2026
 
+**Bris is an experimental AI-based model under development. We are looking for feedback from interested users.**
+
 [Overview](#overview) &#8226; [Available data streams](#available-data-streams) &#8226; [Files](#files) &#8226; [Parameters](#parameters) &#8226; [Known data issues](#known-data-issues) &#8226; [References](#references) &#8226; [More information](#more-information)
 
 ## Overview
