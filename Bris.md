@@ -33,6 +33,8 @@ An example of a HTTPS URL is: https://thredds.met.no/thredds/fileServer/brisnord
 
 An example OpenDAP URL is: https://thredds.met.no/thredds/dodsC/brisnordiclatest/bris_ens_2_5km_nordic_20260908T12Z.nc.
 
+The hourly model runs for 00Z are initialized using 00Z MEPS and 18Z IFS forecasts. The 6h model runs for 00Z are initialized using 00Z MEPS and 00Z IFS analyses.
+
 ## Parameters
 
 Bris is a full 3D atmospheric model, which includes surface parameters as well as parameters on pressure levels. At the moment, we do not output all parameters in the model, focusing instead of parameters frequently requested by end users. These are described below.
